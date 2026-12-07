@@ -7,7 +7,7 @@
   const BANKS = { fed: "Fed", ecb: "ECB", boe: "BoE" };
   const DATA = "data/";
   const state = { data: {}, news: null, alerts: null, meta: null, selected: null, colorBy: "stance", seating: "stance",
-                  voterYear: "now", view: "table", newsFilter: "all", newsQuery: "", newsOutlet: "", newsLimit: 25 };
+                  voterYear: "now", view: "table", newsFilter: "all", newsQuery: "", newsOutlet: "", newsLimit: 25, newsMarkets: false };
 
   // ------------------------------------------------------------------ helpers
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -712,6 +712,8 @@
     const N = state.news || { items: {}, clusters: [] };
     const items = N.items || {};
     let clusters = (N.clusters || []).filter((c) => c.banks.includes(BANK));
+    const nMarket = clusters.filter((c) => c.flags.market).length;
+    if (!state.newsMarkets) clusters = clusters.filter((c) => !c.flags.market);
     const outlets = [...new Set(clusters.flatMap((c) => c.outlets))].sort();
     const counts = { all: clusters.length, scoop: clusters.filter((c) => c.flags.scoop).length, single: clusters.filter((c) => c.flags.single).length,
       wide: clusters.filter((c) => c.flags.wide).length, official: clusters.filter((c) => c.flags.official).length };
@@ -721,8 +723,10 @@
     const q = state.newsQuery.trim().toLowerCase();
     if (q) clusters = clusters.filter((c) => c.items.some((id) => (items[id]?.title || "").toLowerCase().includes(q)));
     const filters = el("div", { class: "filters" },
-      seg([["all", `All (${counts.all})`], ["scoop", `Scoops (${counts.scoop})`], ["single", `One source only (${counts.single})`], ["wide", `Widely covered (${counts.wide})`], ["official", `Official (${counts.official})`]], f,
+      seg([["all", `All (${counts.all})`], ["scoop", `Scoops (${counts.scoop})`], ["single", `One outlet only (${counts.single})`], ["wide", `Widely covered (${counts.wide})`], ["official", `Official (${counts.official})`]], f,
         (v) => { state.newsFilter = v; state.newsLimit = 25; renderNews(); }),
+      nMarket ? el("label", { class: "check" }, el("input", { type: "checkbox", checked: state.newsMarkets, onchange: (e) => { state.newsMarkets = e.target.checked; renderNews(); } }),
+        `Market wraps (${nMarket})`) : null,
       el("select", { "aria-label": "Outlet", onchange: (e) => { state.newsOutlet = e.target.value; renderNews(); } },
         el("option", { value: "", text: "All outlets" }), ...outlets.map((o) => el("option", { value: o, selected: o === state.newsOutlet, text: o }))),
       el("input", { type: "search", placeholder: "Search headlines", value: state.newsQuery, "aria-label": "Search headlines",
@@ -752,7 +756,7 @@
     const srcStatus = Object.entries(N.sources || {});
     const okSrc = srcStatus.filter(([, v]) => typeof v === "number").length;
     host.replaceChildren(filters, panel,
-      el("div", { class: "source-line" }, `Headlines from ${okSrc} of ${srcStatus.length} feeds: official ${BANKS[BANK]} releases, outlet RSS feeds (FT, WSJ, CNBC, MarketWatch, investingLive, Guardian, BBC, NYT, Politico, Central Banking and others) and Bing News searches covering Reuters and Bloomberg. Stories are grouped when headlines from different outlets describe the same event. "One source only" means no other monitored outlet has the story yet. Updated ${ago(N.generated)}.`));
+      el("div", { class: "source-line" }, `Headlines from ${okSrc} of ${srcStatus.length} feeds: official ${BANKS[BANK]} releases, outlet RSS feeds (FT, WSJ, CNBC, MarketWatch, investingLive, Guardian, BBC, NYT, Politico, Central Banking and others) and Bing News searches covering Reuters and Bloomberg. Stories are grouped when headlines from different outlets describe the same event. "Only … so far" marks a story from a major outlet that no other monitored outlet has carried in the 2 to 36 hours since. Market wraps, where stocks, bonds or currencies are the subject and the central bank is background, are hidden unless ticked. Updated ${ago(N.generated)}.`));
   }
 
   // ------------------------------------------------------------------ statement

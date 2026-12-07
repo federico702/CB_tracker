@@ -66,6 +66,9 @@ BING_QUERIES = [
     ("boe", '"Bank of England" OR BoE'),
     ("boe", '"Bank of England" site:reuters.com'),
     ("boe", '"Bank of England" site:bloomberg.com'),
+    ("fed", 'Fed "interest rates" OR "rate hike" OR "rate cut"'),
+    ("ecb", 'ECB "interest rates" OR "rate hike" OR "rate cut"'),
+    ("boe", '"Bank of England" "interest rates" OR "rate hike" OR "rate cut"'),
 ]
 
 OUTLETS = {
@@ -87,13 +90,24 @@ OUTLETS = {
 }
 MAJOR = {"Reuters", "Bloomberg", "Financial Times", "WSJ", "MNI", "CNBC", "MarketWatch", "AP",
          "New York Times", "The Guardian", "BBC", "Politico Europe", "The Economist", "Handelsblatt",
-         "Les Echos", "Il Sole 24 Ore", "Barron's", "Washington Post", "Axios", "Politico"}
+         "Les Echos", "Il Sole 24 Ore", "Barron's", "Washington Post", "Axios", "Politico", "NBC News", "CBS News",
+         "ABC News", "CNN", "USA TODAY", "Fox Business", "The Times", "The Telegraph", "Nikkei Asia"}
 OFFICIAL = {"Federal Reserve", "ECB", "Bank of England"}
 
 SCOOP = re.compile(
-    r"\b(?:sources? (?:say|said|says|tell|told)|sources?:|according to (?:people|sources|officials)|"
-    r"people (?:familiar|with knowledge|close to)|exclusive|insiders?|officials say|policymakers (?:see|say|signal|expect|want)|"
-    r"governors see|MNI (?:BRIEF|SOURCES|EXCLUSIVE)|-sources\b|scoop)", re.I)
+    r"\b(?:sources? (?:say|said|says|tell|told)|sources?:|according to (?:people|sources)|"
+    r"people (?:familiar|with (?:direct )?knowledge|close to)|exclusive|insiders? (?:say|said)|"
+    r"MNI (?:BRIEF|SOURCES|EXCLUSIVE)|-\s?sources\b|scoop)", re.I)
+# market wraps: the asset is the subject and the central bank is context
+MARKET_RX = re.compile(
+    r"\b(?:stocks?|shares|equities|futures|gold|silver|oil|crude|dollar|greenback|yen|euro(?! ?zone| area)|sterling|pound|"
+    r"ringgit|rupee|yuan|won|peso|lira|franc|bitcoin|crypto\w*|ether(?:eum)?|treasur(?:y|ies)|bonds?|yields?|gilts?|bunds?|"
+    r"nasdaq|dow|s&p|ftse|dax|stoxx|nikkei|hang seng|wall st(?:reet)?|nvidia|broadcom|tesla|coinbase|circle|"
+    r"mortgage rates?|house prices|housing market)\b", re.I)
+NON_LATIN = re.compile(r"[\u0400-\u04ff\u0590-\u06ff\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+FOREIGN_WORDS = re.compile(r"\b(?:der|die|das|und|für|mit|auf|nicht|zinsen?|el|los|las|por|para|del|una|les|des|pour|sur|"
+                           r"avec|taux|il|della|degli|nella|tassi|per|che|na|nie|och|för|het|een|van de)\b", re.I)
+ENGLISH_WORDS = re.compile(r"\b(?:the|to|of|and|in|on|for|as|at|with|is|are|says|said|will|after|over|from|by|rate|rates)\b", re.I)
 
 BANK_RX = {
     "fed": re.compile(r"\b(?:Fed|FOMC|Federal Reserve|Powell|Warsh|Fed's|Fed’s|Beige Book|dot plot|fed funds|"
@@ -149,6 +163,30 @@ def _outlet(url: str, fallback: str | None) -> str:
         f = re.sub(r"\.com$", "", f) if f.lower() in ("bloomberg.com", "reuters.com") else f
         return f
     return host
+
+
+def _english(title: str) -> bool:
+    if NON_LATIN.search(title) or len(_tokens(title)) < 2:
+        return False
+    if re.search(r"[äöüßÄÖÜ]", title) and not ENGLISH_WORDS.search(title):
+        return False
+    foreign = len(FOREIGN_WORDS.findall(title))
+    return not (foreign >= 2 and foreign > len(ENGLISH_WORDS.findall(title)))
+
+
+_URL_DATE = re.compile(r"/(20\d\d)[/-]?(0[1-9]|1[0-2])[/-]?(0[1-9]|[12]\d|3[01])(?:/|-|$)")
+
+
+def _url_date(url: str):
+    """Publication date written into the link, if any. Search engines sometimes
+    resurface old articles with a fresh date; the URL tells the truth."""
+    m = _URL_DATE.search(urlparse(url).path or "")
+    if not m:
+        return None
+    try:
+        return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=timezone.utc)
+    except ValueError:
+        return None
 
 
 def _iid(url: str, title: str) -> str:
@@ -263,30 +301,118 @@ def tag(item: dict, member_idx: list[dict]) -> None:
     item["banks"] = sorted(banks)
     item["members"] = sorted(set(members))
     item["scoop"] = bool(SCOOP.search(text))
+    mk = MARKET_RX.search(text)
+    first_bank = min((m.start() for rx in BANK_RX.values() for m in [rx.search(text)] if m), default=len(text))
+    item["market"] = bool(mk) and mk.start() < first_bank and not members and item["kind"] != "official"
     t = tone_score(text)
     item["tone"] = t if t["score"] is not None else None
 
 
 # --------------------------------------------------------------------------- clustering
-def _tokens(title: str) -> list[str]:
-    toks = re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", norm(title).replace("%", " pct"))
-    return [t for t in toks if t not in STOP and len(t) > 1]
+# words that only say which bank a story is about: every story of that bank shares them
+BANKWORDS = set("fed federal reserve fomc ecb european central bank boe england governing council mpc".split())
+STOP |= set("sees see seen set sets ahead next last first another back top per vs via against despite".split())
+# headline paraphrases collapse onto one token
+SYN = {}
+for _canon, _words in {
+    "HIKE": "hike hikes hiking hiked raise raises raising raised rise rises increase increases tighten tightening lift lifts",
+    "CUT": "cut cuts cutting lower lowers lowering reduce ease easing",
+    "RATE": "rate rates interest",
+    "JOBS": "jobs job payrolls payroll employment hiring labor labour",
+    "INFL": "inflation prices cpi pce",
+    "CHAIR": "chair chairman chairwoman president governor head",
+    "CALL": "call called calls phone reached spoke",
+    "DECISION": "decision meeting",
+    "PRAISE": "praise praised laud lauds hails",
+    "DEMAND": "demands demand urges urge presses wants",
+    "ECONOMISTS": "economists economist",
+    "POLL": "poll survey",
+    "BIG": "giant huge big",
+}.items():
+    for _w in _words.split():
+        SYN[_w] = _canon
 
 
-def cluster(items: list[dict], threshold: float = 0.42, window_h: float = 36.0) -> list[list[int]]:
+def _stem(t: str) -> str:
+    if t in SYN:
+        return SYN[t]
+    if len(t) > 4 and t.endswith("ies"):
+        t = t[:-3] + "y"
+    elif len(t) > 3 and t.endswith("s") and not t.endswith("ss"):
+        t = t[:-1]
+    return SYN.get(t, t)
+
+
+def _tokens(text: str) -> list[str]:
+    s = re.sub(r"(\d),(\d{3})", r"\1\2", text or "")
+    s = norm(s).replace("%", " pct ")
+    toks = re.findall(r"[a-z0-9]+(?:\.[0-9]+)?", s)
+    return [_stem(t) for t in toks if t not in STOP and len(t) > 1 and t not in BANKWORDS]
+
+
+def cluster(items: list[dict], names: set[str] | None = None, corpus: list[dict] | None = None,
+            threshold: float = 0.28, window_h: float = 36.0, follow_h: float = 96.0, follow_sim: float = 0.5,
+            summary_weight: float = 0.45) -> list[list[int]]:
+    """Group headlines about the same story. Cosine similarity on IDF-weighted
+    title words (plus a lighter dose of the summary), with paraphrases folded
+    together. Two headlines join when they are close in time, share a bank and
+    share at least one informative word that is not just a person's name; a
+    shared figure (6,000 jobs) or two rare shared words lower the bar, and a very
+    close match can join a story days later (report, then confirmation)."""
+    names = names or set()
     docs = [_tokens(i["title"]) for i in items]
+    sdocs = [_tokens((i.get("summary") or "")[:240]) for i in items]
+    # word rarity is judged against the whole archive, so that the words of a big
+    # story do not become "common" just because everyone ran it this week
     df = Counter()
-    for d in docs:
-        df.update(set(d))
-    n = len(docs)
+    for i in (corpus or items):
+        df.update(set(_tokens(i["title"])) | set(_tokens((i.get("summary") or "")[:240])))
+    n = max(len(corpus or items), 1)
+    idf = {t: math.log((n + 1) / (c + 0.5)) for t, c in df.items()}
     vecs = []
-    for d in docs:
-        tf = Counter(d)
-        v = {t: (1 + math.log(c)) * math.log((n + 1) / (df[t] + 0.5)) for t, c in tf.items()}
-        norm_ = math.sqrt(sum(x * x for x in v.values())) or 1.0
-        vecs.append({t: x / norm_ for t, x in v.items()})
+    for d, s in zip(docs, sdocs):
+        v = {t: (1 + math.log(c)) * idf[t] for t, c in Counter(d).items()}
+        for t, c in Counter(s).items():
+            v[t] = v.get(t, 0.0) + summary_weight * (1 + math.log(c)) * idf[t]
+        nn = math.sqrt(sum(x * x for x in v.values())) or 1.0
+        vecs.append({t: x / nn for t, x in v.items()})
     times = [parse_dt(i.get("published")) or now_utc() for i in items]
-    parent = list(range(n))
+    rare_cut, strong_cut = max(2, n // 5), max(2, n // 10)
+    inv = defaultdict(set)
+    for k, d in enumerate(docs):
+        for t in d:
+            if df[t] <= rare_cut:
+                inv[t].add(k)
+    pairs = []
+    m = len(items)
+    for a in range(m):
+        cand = set()
+        for t in docs[a]:
+            cand |= inv.get(t, set())
+        for b in cand:
+            if b <= a:
+                continue
+            gap = abs((times[a] - times[b]).total_seconds()) / 3600
+            if gap > follow_h or not set(items[a]["banks"]) & set(items[b]["banks"]):
+                continue
+            off_a, off_b = items[a].get("kind") == "official", items[b].get("kind") == "official"
+            if off_a and off_b:
+                continue  # each official release is its own document
+            shared = set(docs[a]) & set(docs[b])
+            anchors = [t for t in shared if df[t] <= rare_cut and t not in names]
+            if len(shared) < 2 or not anchors:
+                continue
+            strong = [t for t in anchors if df[t] <= strong_cut]
+            nums = [t for t in anchors if t.isdigit() and len(t) >= 3 and not (len(t) == 4 and t[:2] in ("19", "20"))]
+            need = threshold if gap <= window_h else follow_sim
+            if gap <= window_h and (len(strong) >= 2 or nums):
+                need = min(need, 0.18 if nums else 0.22)
+            if off_a or off_b:
+                need = max(need, 0.35)
+            sim = sum(x * vecs[b].get(t, 0.0) for t, x in vecs[a].items())
+            if sim >= need:
+                pairs.append((sim, a, b))
+    parent = list(range(m))
 
     def find(x):
         while parent[x] != x:
@@ -294,34 +420,52 @@ def cluster(items: list[dict], threshold: float = 0.42, window_h: float = 36.0) 
             x = parent[x]
         return x
 
-    order = sorted(range(n), key=lambda k: times[k])
-    inv = defaultdict(list)
-    for k, v in enumerate(vecs):
-        for t in v:
-            inv[t].append(k)
-    for a in order:
-        cand = set()
-        for t in vecs[a]:
-            if df[t] <= max(3, n // 4):
-                cand.update(inv[t])
-        for b in cand:
-            if b <= a or find(a) == find(b):
-                continue
-            if abs((times[a] - times[b]).total_seconds()) > window_h * 3600:
-                continue
-            if not set(items[a]["banks"]) & set(items[b]["banks"]):
-                continue
-            sim = sum(x * vecs[b].get(t, 0.0) for t, x in vecs[a].items())
-            if sim >= threshold:
-                parent[find(b)] = find(a)
+    for _, a, b in sorted(pairs, reverse=True):
+        parent[find(b)] = find(a)
     groups = defaultdict(list)
-    for k in range(n):
+    for k in range(m):
         groups[find(k)].append(k)
     return list(groups.values())
 
 
 # --------------------------------------------------------------------------- pipeline
-def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int = 5, members_by_bank: dict | None = None) -> dict:
+OFFICIAL_BANK = {"Federal Reserve": "fed", "ECB": "ecb", "Bank of England": "boe"}
+
+
+def _keep(it: dict) -> bool:
+    if not _english(it["title"]):
+        return False
+    if it["kind"] == "official" and OFFICIAL_NOISE.search(it["title"]):
+        return False
+    return True
+
+
+TIER1 = {"Reuters", "Bloomberg", "Financial Times", "WSJ", "AP", "MNI"}
+KNOWN = set(OUTLETS.values()) | {"NBC News", "CBS News", "ABC News", "USA TODAY", "Newsweek", "Fox News", "Bloomberg Law",
+                                  "Seeking Alpha", "Morningstar", "Kiplinger", "The Atlantic", "Time", "NPR", "Nikkei Asia"}
+
+
+def _lead(members: list[dict]) -> dict:
+    """The headline that best sums up a story: the one sharing most words with the
+    rest of the group, with wires and major papers preferred."""
+    if len(members) == 1:
+        return members[0]
+    toks = [set(_tokens(it["title"])) for it in members]
+    freq = Counter(t for s in toks for t in s)
+
+    def score(k):
+        s = toks[k]
+        central = sum(freq[t] - 1 for t in s) / (len(s) or 1) / (len(members) - 1)
+        src = members[k]["source"]
+        bonus = 0.35 if src in TIER1 else 0.2 if src in MAJOR else 0.1 if src in KNOWN else 0.0
+        fact_check = 0.2 if re.match(r"(?i)(fact focus|fact check|explainer|analysis|view)\b", members[k]["title"]) else 0.0
+        return 0.5 * central + bonus - fact_check
+
+    return members[max(range(len(members)), key=score)]
+
+
+def run(http: Http, member_idx: list[dict], keep_days: int = 21, show_days: int = 5,
+        members_by_bank: dict | None = None) -> dict:
     now = now_utc()
     archive_path = DATA / "state" / "news_archive.json"
     archive = load_json(archive_path, {"items": {}})
@@ -329,38 +473,43 @@ def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int =
     raw, status = fetch_all(http, extra)
     new_ids = []
     for it in raw:
-        if it["kind"] == "official" and OFFICIAL_NOISE.search(it["title"]):
-            continue
-        tag(it, member_idx)
-        if not it["banks"]:
+        if not _keep(it):
             continue
         iid = _iid(it["url"], it["title"])
         if iid in archive["items"]:
-            old = archive["items"][iid]
-            old["banks"] = sorted(set(old.get("banks", [])) | set(it["banks"]))
-            old["members"] = sorted(set(old.get("members", [])) | set(it["members"]))
             continue
         it["id"] = iid
         it["first_seen"] = iso(now)
         it["published"] = it["published"] or it["first_seen"]
-        # a feed date far in the future is clamped to first-seen
         pub = parse_dt(it["published"])
+        # a feed date far in the future is clamped to first-seen; an old article
+        # resurfaced with a fresh date keeps the date in its link
         if pub and pub > now + timedelta(hours=2):
             it["published"] = it["first_seen"]
-        it.pop("banks_hint", None)
+        ud = _url_date(it["url"])
+        if ud and pub and (pub - ud) > timedelta(days=3):
+            it["published"] = iso(ud)
         archive["items"][iid] = it
         new_ids.append(iid)
-    # drop old and exact duplicates (same outlet + same normalised title)
+    # re-tag everything with the current rules and roster (tags are never stale),
+    # then drop old items, untagged items and exact duplicates
     cutoff = now - timedelta(days=keep_days)
     seen_keys, kept = set(), {}
     for iid, it in sorted(archive["items"].items(), key=lambda kv: kv[1].get("published") or ""):
-        if (parse_dt(it.get("published")) or now) < cutoff:
+        if (parse_dt(it.get("published")) or now) < cutoff or not _keep(it):
+            continue
+        if it["kind"] == "official" and not it.get("banks_hint"):
+            it["banks_hint"] = [OFFICIAL_BANK[it["source"]]] if it["source"] in OFFICIAL_BANK else []
+        it.setdefault("banks_hint", [])
+        tag(it, member_idx)
+        if not it["banks"]:
             continue
         key = (it["source"], norm(it["title"]))
         if key in seen_keys:
             continue
         seen_keys.add(key)
         kept[iid] = it
+    new_ids = [i for i in new_ids if i in kept]
     archive["items"] = kept
     save_json(archive_path, archive, indent=None)
 
@@ -368,7 +517,12 @@ def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int =
     items = [it for it in kept.values() if (parse_dt(it.get("published")) or now) >= show_cut]
     items.sort(key=lambda it: it.get("published") or "", reverse=True)
     items = items[:900]
-    groups = cluster(items)
+    names = {"trump"}
+    for m in member_idx:
+        names.add(m["surname"])
+        for f in m["full"]:
+            names.update(f.split())
+    groups = cluster(items, names, corpus=list(kept.values()))
     clusters = []
     for g in groups:
         members = sorted((items[k] for k in g), key=lambda it: it.get("published") or "")
@@ -377,32 +531,46 @@ def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int =
             if it["source"] not in outlets:
                 outlets.append(it["source"])
         media_outlets = [o for o in outlets if o not in OFFICIAL]
-        lead = next((it for it in members if it["source"] in OFFICIAL), None) or \
-            next((it for it in members if it["source"] in MAJOR), None) or members[0]
+        official = any(it["source"] in OFFICIAL for it in members)
+        lead = next((it for it in members if it["source"] in OFFICIAL), None) or _lead(members)
         first = members[0]
         age_h = (now - (parse_dt(first.get("published")) or now)).total_seconds() / 3600
         banks = sorted({b for it in members for b in it["banks"]})
         cid = hashlib.sha1("|".join(sorted(it["id"] for it in members)).encode()).hexdigest()[:10]
+        # "only one outlet so far" is news when that outlet is a major one; for
+        # small sites it is the norm and would flag almost everything
+        single = len(media_outlets) == 1 and media_outlets[0] in MAJOR and not official and 2 <= age_h <= 36
         flags = {
-            "official": any(it["source"] in OFFICIAL for it in members),
+            "official": official,
             "scoop": any(it["scoop"] for it in members),
-            "single": len(media_outlets) == 1 and not any(it["source"] in OFFICIAL for it in members) and age_h >= 2,
+            "single": single,
             "wide": len(set(media_outlets)) >= 3,
+            "market": all(it.get("market") for it in members),
         }
         clusters.append({
             "id": cid, "banks": banks, "lead": lead["id"], "items": [it["id"] for it in members],
             "outlets": outlets, "n_outlets": len(set(media_outlets)), "first_outlet": first["source"],
             "first_published": first.get("published"), "latest": members[-1].get("published"),
             "members": sorted({m for it in members for m in it["members"]}), "flags": flags,
-            "major_single": flags["single"] and media_outlets[0] in MAJOR if media_outlets else False,
+            "major_single": single,
         })
     clusters.sort(key=lambda c: c["latest"] or "", reverse=True)
-    pub_items = {it["id"]: {k: it.get(k) for k in ("id", "title", "url", "source", "published", "banks", "members", "scoop", "tone", "kind")}
-                 for it in items}
+    # each policymaker's latest headlines come from the whole archive (three weeks),
+    # since most of them are not in the news every day
+    by_member = defaultdict(list)
+    for it in sorted(kept.values(), key=lambda it: it.get("published") or "", reverse=True):
+        for m in it.get("members") or []:
+            if len(by_member[m]) < 8:
+                by_member[m].append(it["id"])
+    fields = ("id", "title", "url", "source", "published", "banks", "members", "scoop", "tone", "kind", "market")
+    shown = {it["id"] for it in items}
+    pub_items = {iid: {k: kept[iid].get(k) for k in fields}
+                 for iid in shown | {i for ids in by_member.values() for i in ids}}
     return {
         "generated": iso(now),
         "sources": status,
         "items": pub_items,
         "clusters": clusters,
+        "by_member": dict(by_member),
         "new_ids": new_ids,
     }

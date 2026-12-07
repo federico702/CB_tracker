@@ -3,8 +3,7 @@ with researched profiles, votes, speeches with tone, news mentions, decisions,
 statement redline, projections and upcoming changes."""
 from __future__ import annotations
 
-import re
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, timedelta
 
 from . import boe, ecb, fed, tone
 from .common import CURATED, DATA, Http, iso, load_json, norm, now_utc, parse_dt, save_json
@@ -78,11 +77,14 @@ def _speech_items(http, st, items, members, text_fn, max_new=8):
         if url not in cache and new < max_new and url:
             try:
                 txt = text_fn(http, url)
-                cache[url] = tone.score(txt, min_policy_terms=6) if txt else tone.score(it.get("title", ""), min_policy_terms=1)
             except Exception:  # noqa: BLE001
-                cache[url] = tone.score(it.get("title", ""), min_policy_terms=1)
+                txt = None
+            if txt:
+                cache[url] = tone.score(txt, min_policy_terms=6)
             new += 1
-        it = {**it, "member": m["id"], "tone": cache.get(url) or tone.score(it.get("title", ""), min_policy_terms=1)}
+        # a speech whose text has not been read yet (or could not be) carries no
+        # tone at all, rather than a verdict drawn from its title
+        it = {**it, "member": m["id"], "tone": cache.get(url)}
         out.append(it)
     # keep the cache bounded
     if len(cache) > 600:
@@ -92,7 +94,11 @@ def _speech_items(http, st, items, members, text_fn, max_new=8):
 
 
 def _member_news(news: dict, member_id: str, limit=8):
-    items = [it for it in (news.get("items") or {}).values() if member_id in (it.get("members") or [])]
+    pool = news.get("items") or {}
+    if news.get("by_member") is not None:
+        items = [pool[i] for i in news["by_member"].get(member_id, []) if i in pool]
+    else:
+        items = [it for it in pool.values() if member_id in (it.get("members") or [])]
     items.sort(key=lambda it: it.get("published") or "", reverse=True)
     return [{k: it.get(k) for k in ("title", "url", "source", "published", "tone", "scoop")} for it in items[:limit]]
 

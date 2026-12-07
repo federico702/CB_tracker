@@ -198,6 +198,7 @@ svg.roundtable { display: block; width: 100%; height: auto; }
 .list li:first-child { border-top: 0; }
 .list .meta { display: block; font-size: 12px; color: var(--ink-2); margin-top: 2px; }
 .tone { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; color: var(--ink-2); }
+.meta .tone { margin-left: 6px; }
 .tone i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 .months { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; margin-top: 4px; }
 .months span { font-size: 10.5px; text-align: center; padding: 3px 0; border-radius: 3px; background: var(--rule); color: var(--ink-2); }
@@ -261,6 +262,8 @@ svg.chart { display: block; width: 100%; height: auto; overflow: visible; }
 .kpi .d { font-size: 12px; color: var(--ink-2); }
 
 /* ------------------------------------------------------------------ news */
+.filters .check { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.filters .check input { accent-color: var(--accent); width: 15px; height: 15px; }
 .filters { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 12px; }
 .filters input[type="search"] { border: 1px solid var(--rule-2); background: var(--surface); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; min-width: 220px; color: var(--ink); }
 .filters select { border: 1px solid var(--rule-2); background: var(--surface); border-radius: 999px; padding: 5px 10px; font: inherit; font-size: 13px; color: var(--ink); }

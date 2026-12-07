@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank of England | CB Tracker</title>
+<meta name="description" content="Bank of England: market-implied rate path, committee members with stance, votes and terms, and a cross-source news feed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='9' ry='6' fill='none' stroke='%232f6b4f' stroke-width='2'/%3E%3Cg fill='%232f6b4f'%3E%3Ccircle cx='16' cy='4' r='2.5'/%3E%3Ccircle cx='5' cy='9' r='2.5'/%3E%3Ccircle cx='27' cy='9' r='2.5'/%3E%3Ccircle cx='5' cy='23' r='2.5'/%3E%3Ccircle cx='27' cy='23' r='2.5'/%3E%3Ccircle cx='16' cy='28' r='2.5'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body data-bank="boe">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="9" ry="6" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><circle cx="16" cy="4" r="2.4"/><circle cx="5" cy="9" r="2.4"/><circle cx="27" cy="9" r="2.4"/><circle cx="5" cy="23" r="2.4"/><circle cx="27" cy="23" r="2.4"/><circle cx="16" cy="28" r="2.4"/></g></svg>
+      CB Tracker
+    </a>
+    <nav class="banktabs" id="banktabs" aria-label="Central banks"></nav>
+    <div class="freshness" id="freshness"></div>
+  </div>
+  <nav class="subnav" aria-label="Sections">
+    <a href="#sec-committee">Committee</a>
+    <a href="#sec-pricing">Market pricing</a>
+    <a href="#sec-news">News</a>
+    <a href="#sec-statement">Statement</a>
+    <a href="#sec-projections">Projections</a>
+    <a href="#sec-decisions">Decisions</a>
+    <a href="#sec-changes">Changes ahead</a>
+    <a href="#sec-alerts">Alerts</a>
+  </nav>
+</header>
+<main>
+  <div class="masthead" id="masthead"><div class="muted">Loading…</div></div>
+
+  <section id="sec-committee" aria-labelledby="h-committee">
+    <div class="section-head"><div><h2 id="h-committee">Who sits at the table</h2>
+      <p>The nine members of the Monetary Policy Committee, all of whom vote at every meeting. Colour shows where each sits between dove and hawk. Click a seat for their vote record, term, speeches and news.</p></div></div>
+    <div id="committee"></div>
+    <div id="votes" style="margin-top:22px"></div>
+  </section>
+
+  <section id="sec-pricing" aria-labelledby="h-pricing">
+    <div class="section-head"><div><h2 id="h-pricing">Market pricing</h2>
+      <p>What futures imply for each upcoming meeting, and how that path has shifted.</p></div></div>
+    <div id="pricing-body"></div>
+  </section>
+
+  <section id="sec-news" aria-labelledby="h-news">
+    <div class="section-head"><div><h2 id="h-news">News</h2>
+      <p>Headlines from official releases, newswires and the financial press, grouped by story. Flags mark scoops, stories only one outlet has so far, and stories everyone is running.</p></div></div>
+    <div id="news-body"></div>
+  </section>
+
+  <div class="two">
+    <section id="sec-statement" aria-labelledby="h-statement">
+      <div class="section-head"><div><h2 id="h-statement">Statement redline</h2>
+        <p>Latest Monetary Policy Summary against the one before it.</p></div></div>
+      <div id="statement-body"></div>
+    </section>
+    <section id="sec-projections" aria-labelledby="h-projections">
+      <div class="section-head"><div><h2 id="h-projections">Projections</h2>
+        <p>The central projection from the latest Monetary Policy Report, with the previous Report's figures.</p></div></div>
+      <div id="projections-body"></div>
+    </section>
+  </div>
+
+  <div class="two">
+    <section id="sec-decisions" aria-labelledby="h-decisions">
+      <div class="section-head"><div><h2 id="h-decisions">Decisions</h2><p>Recent rate decisions with vote splits and dissents.</p></div></div>
+      <div id="decisions-body"></div>
+    </section>
+    <section id="sec-changes" aria-labelledby="h-changes">
+      <div class="section-head"><div><h2 id="h-changes">Changes ahead</h2><p>Meetings, rotations, departures and appointments.</p></div></div>
+      <div id="changes-body"></div>
+    </section>
+  </div>
+
+  <section id="sec-alerts" aria-labelledby="h-alerts">
+    <div class="section-head"><div><h2 id="h-alerts">Alerts</h2><p>What the tracker has pushed for this bank.</p></div></div>
+    <div id="alerts-body"></div>
+  </section>
+</main>
+<footer id="footer"></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

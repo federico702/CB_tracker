@@ -1,0 +1,195 @@
+{
+ "bank": "boe",
+ "asof": "2026-12-07",
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current MPC (first hike since 2023 in Nov 2026). Individual votes come from the BoE's official voting-history spreadsheet.",
+ "members": [
+  {
+   "id": "boe-bailey",
+   "name": "Andrew Bailey",
+   "surname": "Bailey",
+   "aliases": [
+    "Andrew Bailey",
+    "Governor Bailey"
+   ],
+   "ambiguous": true,
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Governor",
+   "since": "2020-03-16",
+   "term_end": "2028-03-15",
+   "stance": 0.0,
+   "blurb": "Swing vote at the centre of the committee: held through the summer, then backed the November 2026 hike. Markets price another hike on 17 Dec while many economists expect a pause, so his signal is the one to watch.",
+   "notes": []
+  },
+  {
+   "id": "boe-breeden",
+   "name": "Sarah Breeden",
+   "surname": "Breeden",
+   "aliases": [],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Financial Stability",
+   "since": "2023-11-01",
+   "term_end": "2028-10-31",
+   "stance": -0.5,
+   "blurb": "Voted for cuts in Nov 2025 and Feb 2026, before the energy shock fed through. Now says a December hike is in play but not assured, and focuses on how far the Iran energy shock spills into wider prices.",
+   "notes": []
+  },
+  {
+   "id": "boe-lombardelli",
+   "name": "Clare Lombardelli",
+   "surname": "Lombardelli",
+   "aliases": [],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Monetary Policy",
+   "since": "2024-07-01",
+   "term_end": "2029-06-30",
+   "stance": 0.5,
+   "blurb": "Dissented against the Aug and Dec 2025 cuts; has voted with the majority in 2026. Sees a greater risk of second-round inflation and says a December rise is in play.",
+   "notes": []
+  },
+  {
+   "id": "boe-ramsden",
+   "name": "Dave Ramsden",
+   "surname": "Ramsden",
+   "aliases": [
+    "Dave Ramsden",
+    "Sir Dave Ramsden"
+   ],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Markets and Banking",
+   "since": "2017-09-04",
+   "term_end": "2027-09-03",
+   "stance": -1.0,
+   "blurb": "Voted for cuts in Jun 2025, Nov 2025 and Feb 2026; with the majority since the energy shock. Leaves in September 2027.",
+   "notes": [
+    "Leaves Sep 2027"
+   ]
+  },
+  {
+   "id": "boe-pill",
+   "name": "Huw Pill",
+   "surname": "Pill",
+   "aliases": [
+    "Huw Pill"
+   ],
+   "ambiguous": true,
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Chief Economist",
+   "since": "2021-09-06",
+   "term_end": "2027-09-05",
+   "stance": 1.5,
+   "blurb": "Voted for a hike at every meeting from April to September 2026 before the committee moved in November. Argues action is needed to protect credibility, though after the hike he said rates are not far from a 'good place'.",
+   "notes": [
+    "Leaves Sep 2027"
+   ]
+  },
+  {
+   "id": "boe-mann",
+   "name": "Catherine L Mann",
+   "surname": "Mann",
+   "aliases": [
+    "Catherine Mann",
+    "Catherine L. Mann"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2021-09-01",
+   "term_end": "2027-08-31",
+   "stance": 2.0,
+   "blurb": "The committee's most hawkish member: voted for hikes in July and September and for a 50bp move in November. Wants more action and less talk on inflation. Term ends Aug 2027.",
+   "notes": [
+    "Term ends Aug 2027"
+   ]
+  },
+  {
+   "id": "boe-greene",
+   "name": "Megan Greene",
+   "surname": "Greene",
+   "aliases": [
+    "Megan Greene"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2023-07-05",
+   "term_end": "2029-07-04",
+   "stance": 1.5,
+   "blurb": "Dissented for a hike in June, July and September 2026 and now says the Bank is behind the curve unless the war ends; flags wage risks.",
+   "notes": [
+    "Reappointed to Jul 2029"
+   ]
+  },
+  {
+   "id": "boe-dhingra",
+   "name": "Swati Dhingra",
+   "surname": "Dhingra",
+   "aliases": [],
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2022-08-09",
+   "term_end": "2028-08-08",
+   "stance": -1.5,
+   "blurb": "Long-standing dove: dissented for cuts through 2025 and as late as Feb 2026. Went along with the November hike but is the likeliest vote against further tightening.",
+   "notes": []
+  },
+  {
+   "id": "boe-taylor",
+   "name": "Alan Taylor",
+   "surname": "Taylor",
+   "aliases": [
+    "Alan Taylor"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2024-09-02",
+   "term_end": "2027-09-01",
+   "stance": -1.5,
+   "blurb": "Dovish external: voted for faster cuts through 2025 and for a cut in Feb 2026, then with the majority as inflation rose. Not seeking a second term (leaves Sep 2027).",
+   "notes": [
+    "Not seeking a second term"
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-17",
+   "type": "meeting",
+   "text": "MPC decision (markets price ~80% odds of a hike)"
+  },
+  {
+   "date": "2027-02-04",
+   "type": "meeting",
+   "text": "MPC decision with February Monetary Policy Report"
+  },
+  {
+   "date": "2027-08-31",
+   "type": "term",
+   "text": "Catherine Mann's term ends"
+  },
+  {
+   "date": "2027-09-01",
+   "type": "term",
+   "text": "Alan Taylor leaves (not seeking a second term)"
+  },
+  {
+   "date": "2027-09-03",
+   "type": "term",
+   "text": "Dave Ramsden's term ends"
+  },
+  {
+   "date": "2027-09-05",
+   "type": "term",
+   "text": "Huw Pill's term ends: four of nine members turn over within a week"
+  }
+ ]
+}

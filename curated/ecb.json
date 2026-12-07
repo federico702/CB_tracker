@@ -1,0 +1,549 @@
+{
+ "bank": "ecb",
+ "asof": "2026-12-07",
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current Governing Council (hikes in Jun and Sep 2026). The ECB does not publish individual votes: placements rest on public statements.",
+ "members": [
+  {
+   "id": "ecb-lagarde",
+   "name": "Christine Lagarde",
+   "surname": "Lagarde",
+   "aliases": [],
+   "seat": "eb",
+   "country": "FR",
+   "institution": "ECB",
+   "role": "President",
+   "since": "2019-11-01",
+   "term_end": "2027-10-31",
+   "leaving": "2027-02-07",
+   "stance": 0.0,
+   "blurb": "Consensus-builder who has steered two 2026 hikes in response to the Middle East energy shock. Announced in October she will leave on 7 February 2027, nine months early, and has been picked to chair the World Economic Forum.",
+   "notes": [
+    "Leaves 7 Feb 2027; Pablo Hernández de Cos nominated as successor"
+   ]
+  },
+  {
+   "id": "ecb-vujcic",
+   "name": "Boris Vujčić",
+   "surname": "Vujčić",
+   "aliases": [
+    "Boris Vujcic",
+    "Vujcic"
+   ],
+   "seat": "eb",
+   "country": "HR",
+   "institution": "ECB",
+   "role": "Vice-President",
+   "since": "2026-06-01",
+   "term_end": "2034-05-31",
+   "stance": 1.0,
+   "blurb": "Former Croatian governor (2012-26), Vice-President since June 2026. Has hinted at further hikes (Kurier interview, late Nov) and is pushing AI adoption as a productivity story for the euro area.",
+   "notes": []
+  },
+  {
+   "id": "ecb-lane",
+   "name": "Philip R. Lane",
+   "surname": "Lane",
+   "aliases": [
+    "Philip Lane"
+   ],
+   "ambiguous": true,
+   "seat": "eb",
+   "country": "IE",
+   "institution": "ECB",
+   "role": "Chief Economist",
+   "since": "2019-06-01",
+   "term_end": "2027-05-31",
+   "stance": 0.0,
+   "blurb": "Chief economist; frames a 25bp December hike as 'prudent' with the inflation peak still ahead in early 2027, while arguing bond markets show no sign of unanchored expectations, which argues against over-reacting.",
+   "notes": [
+    "Term ends 31 May 2027; Markus Brunnermeier nominated to take over as chief economist"
+   ]
+  },
+  {
+   "id": "ecb-schnabel",
+   "name": "Isabel Schnabel",
+   "surname": "Schnabel",
+   "aliases": [],
+   "seat": "eb",
+   "country": "DE",
+   "institution": "ECB",
+   "role": "Executive Board (market operations)",
+   "since": "2020-01-01",
+   "term_end": "2027-12-31",
+   "leaving": "2027-01-03",
+   "stance": 1.5,
+   "blurb": "The Board's best-known hawk. Leaves on 3 January 2027 to become IMF Financial Counsellor, almost a year before her term ends; Laurence Boone is nominated to take over market operations.",
+   "notes": [
+    "Leaves 3 Jan 2027 for the IMF"
+   ]
+  },
+  {
+   "id": "ecb-cipollone",
+   "name": "Piero Cipollone",
+   "surname": "Cipollone",
+   "aliases": [],
+   "seat": "eb",
+   "country": "IT",
+   "institution": "ECB",
+   "role": "Executive Board (digital euro, payments)",
+   "since": "2023-11-01",
+   "term_end": "2031-10-31",
+   "stance": -1.0,
+   "blurb": "Runs the digital euro project; historically on the dovish side of the Board on rates, warning about over-tightening into weak growth. Recent communication is mostly about payments sovereignty.",
+   "notes": []
+  },
+  {
+   "id": "ecb-elderson",
+   "name": "Frank Elderson",
+   "surname": "Elderson",
+   "aliases": [],
+   "seat": "eb",
+   "country": "NL",
+   "institution": "ECB",
+   "role": "Executive Board; Vice-Chair of Supervision",
+   "since": "2020-12-15",
+   "term_end": "2028-12-14",
+   "stance": 0.0,
+   "blurb": "Supervision and climate portfolio; rarely comments on the rate path, so placed at the centre.",
+   "notes": [
+    "Low volume of rate commentary"
+   ]
+  },
+  {
+   "id": "ecb-nagel",
+   "name": "Joachim Nagel",
+   "surname": "Nagel",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "DE",
+   "institution": "Deutsche Bundesbank",
+   "role": "President",
+   "since": "2022-01-01",
+   "term_end": "2029-12-31",
+   "stance": 2.0,
+   "blurb": "Leading hawk: called a December hike almost certain, says inflation is still too high and that rates may have to rise to a level that squeezes growth.",
+   "notes": []
+  },
+  {
+   "id": "ecb-moulin",
+   "name": "Emmanuel Moulin",
+   "surname": "Moulin",
+   "aliases": [],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "FR",
+   "institution": "Banque de France",
+   "role": "Governor",
+   "since": "2026-06-02",
+   "term_end": "2032-06-01",
+   "stance": 0.5,
+   "blurb": "Former French Treasury chief and Élysée secretary-general, governor since June 2026 after Villeroy left early. Says a December hike is probably necessary with inflation at 3.7%; also pushes joint EU borrowing.",
+   "notes": []
+  },
+  {
+   "id": "ecb-panetta",
+   "name": "Fabio Panetta",
+   "surname": "Panetta",
+   "aliases": [
+    "Fabio Panetta"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "IT",
+   "institution": "Banca d'Italia",
+   "role": "Governor",
+   "since": "2023-11-01",
+   "term_end": "2029-10-31",
+   "stance": 0.0,
+   "blurb": "Traditional dove who has moved to the centre: says inflation must not be allowed to take root and that more hikes may be needed, while warning on growth and payments fragmentation.",
+   "notes": []
+  },
+  {
+   "id": "ecb-escriva",
+   "name": "José Luis Escrivá",
+   "surname": "Escrivá",
+   "aliases": [
+    "Jose Luis Escriva",
+    "Escriva"
+   ],
+   "seat": "ncb",
+   "country": "ES",
+   "institution": "Banco de España",
+   "role": "Governor",
+   "since": "2024-09-11",
+   "term_end": "2030-09-10",
+   "stance": -0.5,
+   "blurb": "Former Spanish minister; recent public remarks focus on payments and tokenised markets rather than rates. Placed slightly dovish on his past record (lower-confidence).",
+   "notes": [
+    "Low volume of recent rate commentary"
+   ]
+  },
+  {
+   "id": "ecb-sleijpen",
+   "name": "Olaf Sleijpen",
+   "surname": "Sleijpen",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "NL",
+   "institution": "De Nederlandsche Bank",
+   "role": "President",
+   "since": "2025-07-01",
+   "term_end": "2032-06-30",
+   "stance": 0.5,
+   "blurb": "Succeeded Klaas Knot in 2025. Recent speeches stress financial-stability risks and differences across euro countries; DNB traditionally leans hawkish (lower-confidence placement).",
+   "notes": []
+  },
+  {
+   "id": "ecb-wunsch",
+   "name": "Pierre Wunsch",
+   "surname": "Wunsch",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "BE",
+   "institution": "Nationale Bank van België / Banque nationale de Belgique",
+   "role": "Governor",
+   "since": "2019-01-01",
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Long-standing hawkish-leaning voice; latest remarks centre on banking resilience and capital buffers.",
+   "notes": []
+  },
+  {
+   "id": "ecb-kocher",
+   "name": "Martin Kocher",
+   "surname": "Kocher",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "AT",
+   "institution": "Oesterreichische Nationalbank",
+   "role": "Governor",
+   "since": "2025-09-01",
+   "term_end": "2031-08-31",
+   "stance": 1.5,
+   "blurb": "Says another hike is needed, that the ECB must not fall behind the curve, and that November's inflation dip changes nothing.",
+   "notes": []
+  },
+  {
+   "id": "ecb-rehn",
+   "name": "Olli Rehn",
+   "surname": "Rehn",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "FI",
+   "institution": "Suomen Pankki - Finlands Bank",
+   "role": "Governor",
+   "since": "2018-07-01",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Usually among the doves, but now says the Council may conclude a December hike is warranted.",
+   "notes": []
+  },
+  {
+   "id": "ecb-stournaras",
+   "name": "Yannis Stournaras",
+   "surname": "Stournaras",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "GR",
+   "institution": "Bank of Greece",
+   "role": "Governor",
+   "since": "2014-06-20",
+   "term_end": null,
+   "stance": -0.5,
+   "blurb": "Veteran dove who nonetheless puts high odds on a December hike. Likely to push for a pause afterwards.",
+   "notes": []
+  },
+  {
+   "id": "ecb-makhlouf",
+   "name": "Gabriel Makhlouf",
+   "surname": "Makhlouf",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "IE",
+   "institution": "Central Bank of Ireland",
+   "role": "Governor",
+   "since": "2019-09-01",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Leaning towards a December hike and sees upside inflation risks; has publicly backed Philip Lane as a strong candidate for the presidency.",
+   "notes": []
+  },
+  {
+   "id": "ecb-kazaks",
+   "name": "Mārtiņš Kazāks",
+   "surname": "Kazāks",
+   "aliases": [
+    "Martins Kazaks",
+    "Kazaks"
+   ],
+   "seat": "ncb",
+   "country": "LV",
+   "institution": "Latvijas Banka",
+   "role": "Governor",
+   "since": "2019-12-21",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Pragmatic centrist; no strong recent public positioning found on the December decision (lower-confidence placement).",
+   "notes": [
+    "Low volume of recent rate commentary"
+   ]
+  },
+  {
+   "id": "ecb-simkus",
+   "name": "Gediminas Šimkus",
+   "surname": "Šimkus",
+   "aliases": [
+    "Gediminas Simkus",
+    "Simkus"
+   ],
+   "seat": "ncb",
+   "country": "LT",
+   "institution": "Lietuvos bankas",
+   "role": "Chairman of the Board",
+   "since": "2021-04-07",
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Calls a hike prudent as inflation broadens and says December may not be enough, but sees no rush to move again straight after. Supports higher minimum reserves for banks.",
+   "notes": []
+  },
+  {
+   "id": "ecb-kazimir",
+   "name": "Peter Kažimír",
+   "surname": "Kažimír",
+   "aliases": [
+    "Peter Kazimir",
+    "Kazimir"
+   ],
+   "seat": "ncb",
+   "country": "SK",
+   "institution": "Národná banka Slovenska",
+   "role": "Governor",
+   "since": "2019-06-01",
+   "term_end": null,
+   "stance": 1.5,
+   "blurb": "Says the ECB will have to raise rates again and that markets may be underestimating how much is needed.",
+   "notes": []
+  },
+  {
+   "id": "ecb-dolenc",
+   "name": "Primož Dolenc",
+   "surname": "Dolenc",
+   "aliases": [
+    "Primoz Dolenc"
+   ],
+   "seat": "ncb",
+   "country": "SI",
+   "institution": "Banka Slovenije",
+   "role": "Governor",
+   "since": "2026-03-01",
+   "term_end": "2032-02-29",
+   "stance": 1.5,
+   "blurb": "Governor since March 2026 after a year as acting governor. Argues the two hikes so far are not enough.",
+   "notes": []
+  },
+  {
+   "id": "ecb-zigman",
+   "name": "Ante Žigman",
+   "surname": "Žigman",
+   "aliases": [
+    "Ante Zigman",
+    "Zigman"
+   ],
+   "seat": "ncb",
+   "country": "HR",
+   "institution": "Hrvatska narodna banka",
+   "role": "Governor",
+   "since": "2026-06-19",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Succeeded Vujčić at the Croatian central bank in June 2026; sees a 'rather big chance' of a December hike.",
+   "notes": []
+  },
+  {
+   "id": "ecb-kaasik",
+   "name": "Ülo Kaasik",
+   "surname": "Kaasik",
+   "aliases": [
+    "Ulo Kaasik"
+   ],
+   "seat": "ncb",
+   "country": "EE",
+   "institution": "Eesti Pank",
+   "role": "Governor",
+   "since": "2026-06-07",
+   "term_end": "2033-06-06",
+   "stance": 1.5,
+   "blurb": "Former deputy governor, governor since June 2026 (seven-year term). Says the latest data show rates must rise further.",
+   "notes": []
+  },
+  {
+   "id": "ecb-radev",
+   "name": "Dimitar Radev",
+   "surname": "Radev",
+   "aliases": [
+    "Dimitar Radev"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "BG",
+   "institution": "Българска народна банка (Bulgarian National Bank)",
+   "role": "Governor",
+   "since": "2026-01-01",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "On the Council since Bulgaria joined the euro in January 2026. Calls another hike a real possibility if inflation pressure persists.",
+   "notes": [
+    "'Since' = joined the Governing Council"
+   ]
+  },
+  {
+   "id": "ecb-patsalides",
+   "name": "Christodoulos Patsalides",
+   "surname": "Patsalides",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "CY",
+   "institution": "Central Bank of Cyprus",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Warns that a lasting energy shock is feeding inflation and complicating policy alongside AI-driven change.",
+   "notes": [
+    "Governor since 2024"
+   ]
+  },
+  {
+   "id": "ecb-santos-pereira",
+   "name": "Álvaro Santos Pereira",
+   "surname": "Santos Pereira",
+   "aliases": [
+    "Alvaro Santos Pereira",
+    "Santos Pereira"
+   ],
+   "seat": "ncb",
+   "country": "PT",
+   "institution": "Banco de Portugal",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Ex-OECD chief economist; says energy-driven inflation pressure is significant and rising.",
+   "notes": [
+    "Governor since 2025"
+   ]
+  },
+  {
+   "id": "ecb-reinesch",
+   "name": "Gaston Reinesch",
+   "surname": "Reinesch",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "LU",
+   "institution": "Banque centrale du Luxembourg",
+   "role": "Governor",
+   "since": "2013-01-01",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Low public profile on monetary policy; no recent positioning found, placed at the centre.",
+   "notes": [
+    "No recent rate commentary found"
+   ]
+  },
+  {
+   "id": "ecb-demarco",
+   "name": "Alexander Demarco",
+   "surname": "Demarco",
+   "aliases": [
+    "Alexander Demarco"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "MT",
+   "institution": "Central Bank of Malta",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Low public profile on monetary policy; no recent positioning found, placed at the centre.",
+   "notes": [
+    "No recent rate commentary found"
+   ]
+  }
+ ],
+ "incoming": [
+  {
+   "id": "ecb-decos",
+   "name": "Pablo Hernández de Cos",
+   "surname": "de Cos",
+   "aliases": [
+    "Pablo Hernandez de Cos",
+    "Hernandez de Cos",
+    "De Cos"
+   ],
+   "role": "President-designate",
+   "starts": "2027-02-07",
+   "term_end": "2035-02",
+   "stance": -0.5,
+   "blurb": "BIS General Manager and Bank of Spain governor 2018-24. Picked by euro-area leaders on 26 Nov to succeed Lagarde; seen by markets as a moderate dove who backs the current 'measured' response to the energy shock. European Parliament hearing 7 Dec."
+  },
+  {
+   "id": "ecb-boone",
+   "name": "Laurence Boone",
+   "surname": "Boone",
+   "aliases": [
+    "Laurence Boone"
+   ],
+   "role": "Executive Board nominee (market operations)",
+   "starts": null,
+   "term_end": null,
+   "stance": null,
+   "blurb": "French nominee to replace Schnabel on the Executive Board; expected to take over market operations. European Parliament hearing 7 Dec."
+  },
+  {
+   "id": "ecb-brunnermeier",
+   "name": "Markus Brunnermeier",
+   "surname": "Brunnermeier",
+   "aliases": [
+    "Markus Brunnermeier"
+   ],
+   "role": "Executive Board nominee (chief economist)",
+   "starts": "2027-06-01",
+   "term_end": null,
+   "stance": null,
+   "blurb": "Princeton economist, German nominee expected to succeed Lane as chief economist when Lane's term ends on 31 May 2027. European Parliament hearing 7 Dec."
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-07",
+   "type": "appointment",
+   "text": "European Parliament hearings for de Cos, Boone and Brunnermeier"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "meeting",
+   "text": "Monetary policy meeting with new Eurosystem staff projections"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "departure",
+   "text": "Isabel Schnabel leaves the Executive Board for the IMF"
+  },
+  {
+   "date": "2027-02-07",
+   "type": "departure",
+   "text": "Christine Lagarde steps down; Pablo Hernández de Cos takes over"
+  },
+  {
+   "date": "2027-05-31",
+   "type": "term",
+   "text": "Philip Lane's term ends; Brunnermeier expected as chief economist"
+  },
+  {
+   "date": "monthly",
+   "type": "rotation",
+   "text": "NCB voting rights rotate every month (published schedule)"
+  }
+ ]
+}

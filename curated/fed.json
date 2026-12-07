@@ -1,0 +1,409 @@
+{
+ "bank": "fed",
+ "asof": "2026-12-07",
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current FOMC (tightening cycle that began Sep 2026)",
+ "members": [
+  {
+   "id": "fed-warsh",
+   "name": "Kevin Warsh",
+   "surname": "Warsh",
+   "aliases": [
+    "Chair Warsh",
+    "Kevin Warsh"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Chair",
+   "since": "2026-05-22",
+   "term_end": "2040-01-31",
+   "leadership_term_end": "2030-05-21",
+   "stance": 1.0,
+   "blurb": "Replaced Powell as Chair in May 2026 and has led the Committee into a tightening cycle (first hike Sep 2026), openly at odds with President Trump's calls for big cuts. His early-December remarks pushed December hike odds close to 100%. Long-standing inflation hawk and balance-sheet sceptic; also stresses AI-driven productivity.",
+   "notes": [
+    "Fed Board member 2006-2011",
+    "Chairs the FOMC; votes every meeting"
+   ]
+  },
+  {
+   "id": "fed-jefferson",
+   "name": "Philip N. Jefferson",
+   "surname": "Jefferson",
+   "aliases": [
+    "Philip Jefferson"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Vice Chair",
+   "since": "2022-05-23",
+   "term_end": "2036-01-31",
+   "leadership_term_end": "2027-09-12",
+   "stance": 0.0,
+   "blurb": "Consensus vice chair who has voted with the majority at every 2025-26 meeting. In November he flagged AI investment as adding to inflation pressure and said inflation must be back at 2% before any rethink of the target.",
+   "notes": [
+    "Vice Chair term ends Sep 2027"
+   ]
+  },
+  {
+   "id": "fed-bowman",
+   "name": "Michelle W. Bowman",
+   "surname": "Bowman",
+   "aliases": [
+    "Michelle Bowman"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Vice Chair for Supervision",
+   "since": "2018-11-26",
+   "term_end": "2034-01-31",
+   "leadership_term_end": "2029-06-08",
+   "stance": -0.5,
+   "blurb": "Focused on bank supervision and deregulation (Basel endgame rewrite). Leaned dovish on the labour market in 2025 but has voted with the majority through the 2026 hikes; says little publicly on rates. The Fed's inspector general is reviewing a blackout-period dinner (Nov 2026).",
+   "notes": [
+    "Low volume of rate commentary: placement is lower-confidence"
+   ]
+  },
+  {
+   "id": "fed-barr",
+   "name": "Michael S. Barr",
+   "surname": "Barr",
+   "aliases": [
+    "Michael Barr"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2022-07-19",
+   "term_end": "2032-01-31",
+   "stance": 0.5,
+   "blurb": "Former Vice Chair for Supervision. Has backed the hikes and argued in November that inflation calls for further policy adjustment; also warns that regulatory rollbacks and Fed downsizing raise financial-stability risks.",
+   "notes": []
+  },
+  {
+   "id": "fed-cook",
+   "name": "Lisa D. Cook",
+   "surname": "Cook",
+   "aliases": [
+    "Lisa Cook",
+    "Governor Cook"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2022-05-23",
+   "term_end": "2038-01-31",
+   "stance": 1.5,
+   "blurb": "Dissented in October 2026 in favour of a hike and has said tightening could extend beyond December. Remains in office after the Supreme Court (Jun 2026, 5-4) blocked her removal pending litigation; the White House held a further hearing in November, so her seat is still contested.",
+   "notes": [
+    "Legal challenge to removal still ongoing"
+   ]
+  },
+  {
+   "id": "fed-powell",
+   "name": "Jerome H. Powell",
+   "surname": "Powell",
+   "aliases": [
+    "Jerome Powell",
+    "Jay Powell"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor (former Chair)",
+   "since": "2012-05-25",
+   "term_end": "2028-01-31",
+   "stance": 0.0,
+   "blurb": "Chair from 2018 until May 2026; stayed on as a governor and votes with the majority. Speaks mostly on Fed independence rather than the rate path.",
+   "notes": [
+    "Chair Feb 2018 - May 2026"
+   ]
+  },
+  {
+   "id": "fed-waller",
+   "name": "Christopher J. Waller",
+   "surname": "Waller",
+   "aliases": [
+    "Christopher Waller",
+    "Chris Waller"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2020-12-18",
+   "term_end": "2030-01-31",
+   "stance": 2.0,
+   "blurb": "Biggest turn on the Committee: dissented for a cut in January 2026, but by November was floating a half-point December hike to 'shock' inflation expectations. Now at the hawkish edge on the size of moves.",
+   "notes": [
+    "Dissented for a cut in Jan 2026"
+   ]
+  },
+  {
+   "id": "fed-williams",
+   "name": "John C. Williams",
+   "surname": "Williams",
+   "aliases": [
+    "John Williams"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "New York",
+   "institution": "Federal Reserve Bank of New York",
+   "role": "President; FOMC Vice Chair (permanent voter)",
+   "since": "2018-06-18",
+   "term_end": "2031-02-28",
+   "stance": 0.5,
+   "blurb": "Permanent voter and leadership voice. Says inflation remains too high and further hikes are possible; usually signals where the core of the Committee is heading.",
+   "notes": []
+  },
+  {
+   "id": "fed-hammack",
+   "name": "Beth M. Hammack",
+   "surname": "Hammack",
+   "aliases": [
+    "Beth Hammack"
+   ],
+   "seat": "president",
+   "district": "Cleveland",
+   "institution": "Federal Reserve Bank of Cleveland",
+   "role": "President",
+   "since": "2024-08-21",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Most frequent hawkish dissenter of 2026: against the easing bias (Apr), for a hike (Jul) and for a hike again (Oct). Favours a steady pace of 25bp hikes and links the AI data-centre boom to inflation.",
+   "notes": [
+    "Voter in 2026, alternate in 2027"
+   ]
+  },
+  {
+   "id": "fed-kashkari",
+   "name": "Neel Kashkari",
+   "surname": "Kashkari",
+   "aliases": [],
+   "seat": "president",
+   "district": "Minneapolis",
+   "institution": "Federal Reserve Bank of Minneapolis",
+   "role": "President",
+   "since": "2016-01-01",
+   "term_end": "2031-02-28",
+   "stance": 1.0,
+   "blurb": "Dissented against the easing bias in April and for a hike in July 2026. Argues markets expect more hikes than officials currently pencil in.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ]
+  },
+  {
+   "id": "fed-logan",
+   "name": "Lorie K. Logan",
+   "surname": "Logan",
+   "aliases": [
+    "Lorie Logan"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Dallas",
+   "institution": "Federal Reserve Bank of Dallas",
+   "role": "President",
+   "since": "2022-08-22",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Joined the April and July 2026 hawkish dissents. Ex-New York Fed markets chief: focuses on Treasury-market plumbing and argues US oil output cannot plug the global supply gap.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ]
+  },
+  {
+   "id": "fed-paulson",
+   "name": "Anna Paulson",
+   "surname": "Paulson",
+   "aliases": [
+    "Anna Paulson"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Philadelphia",
+   "institution": "Federal Reserve Bank of Philadelphia",
+   "role": "President",
+   "since": "2025-07-01",
+   "term_end": "2031-02-28",
+   "stance": 0.5,
+   "blurb": "Leaned dovish in 2025 but now says the Fed has more tightening to do and is open to back-to-back hikes at a deliberate pace. Has voted with the majority all year.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ]
+  },
+  {
+   "id": "fed-goolsbee",
+   "name": "Austan D. Goolsbee",
+   "surname": "Goolsbee",
+   "aliases": [
+    "Austan Goolsbee"
+   ],
+   "seat": "president",
+   "district": "Chicago",
+   "institution": "Federal Reserve Bank of Chicago",
+   "role": "President",
+   "since": "2023-01-09",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Dissented against the December 2025 cut. Warns that stubborn inflation could force more aggressive hikes and has not ruled out a larger December move. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ]
+  },
+  {
+   "id": "fed-barkin",
+   "name": "Thomas I. Barkin",
+   "surname": "Barkin",
+   "aliases": [
+    "Tom Barkin",
+    "Thomas Barkin"
+   ],
+   "seat": "president",
+   "district": "Richmond",
+   "institution": "Federal Reserve Bank of Richmond",
+   "role": "President",
+   "since": "2018-01-01",
+   "term_end": "2031-02-28",
+   "stance": -0.5,
+   "blurb": "Accepts the inflation fight is not over but wants policy moved 'with care'; one of the more cautious voices on the pace of hikes. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ]
+  },
+  {
+   "id": "fed-daly",
+   "name": "Mary C. Daly",
+   "surname": "Daly",
+   "aliases": [
+    "Mary Daly"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "San Francisco",
+   "institution": "Federal Reserve Bank of San Francisco",
+   "role": "President",
+   "since": "2018-10-01",
+   "term_end": "2031-02-28",
+   "stance": 0.0,
+   "blurb": "Supports hiking but with a 'measured', thoughtful approach; says how much tightening, and when, is not yet decided. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ]
+  },
+  {
+   "id": "fed-musalem",
+   "name": "Alberto G. Musalem",
+   "surname": "Musalem",
+   "aliases": [
+    "Alberto Musalem"
+   ],
+   "seat": "president",
+   "district": "St. Louis",
+   "institution": "Federal Reserve Bank of St. Louis",
+   "role": "President",
+   "since": "2024-04-02",
+   "term_end": "2031-02-28",
+   "stance": 2.0,
+   "blurb": "Among the most hawkish presidents: said in November that up to four more hikes may be needed in the coming months. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ]
+  },
+  {
+   "id": "fed-schmid",
+   "name": "Jeffrey R. Schmid",
+   "surname": "Schmid",
+   "aliases": [
+    "Jeff Schmid",
+    "Jeffrey Schmid"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Kansas City",
+   "institution": "Federal Reserve Bank of Kansas City",
+   "role": "President",
+   "since": "2023-08-21",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Dissented against the December 2025 cut. Says inflation is running too hot and warns against treating the oil shock as transitory. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ]
+  },
+  {
+   "id": "fed-collins",
+   "name": "Susan M. Collins",
+   "surname": "Collins",
+   "aliases": [
+    "Susan Collins"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Boston",
+   "institution": "Federal Reserve Bank of Boston",
+   "role": "President",
+   "since": "2022-07-01",
+   "term_end": "2031-02-28",
+   "stance": 0.0,
+   "blurb": "Backs a steady, gradual path of hikes and sees risks on both sides; highlights housing costs as an inflation and hiring problem. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ]
+  },
+  {
+   "id": "fed-venable",
+   "name": "Cheryl Venable",
+   "surname": "Venable",
+   "aliases": [
+    "Cheryl Venable"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Atlanta",
+   "institution": "Federal Reserve Bank of Atlanta",
+   "role": "Interim President (First VP)",
+   "since": "2026-03-01",
+   "term_end": null,
+   "stance": null,
+   "blurb": "First VP and COO running the Atlanta Fed since Raphael Bostic retired (Feb 2026) while the search for a permanent president continues. No public policy views on record. Atlanta holds a voting seat in 2027.",
+   "notes": [
+    "Interim: no stance placement",
+    "Atlanta votes in 2027"
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-09",
+   "type": "meeting",
+   "text": "FOMC decision with new SEP and dot plot"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "rotation",
+   "text": "Voter rotation: Chicago (Goolsbee), Richmond (Barkin), Atlanta (president TBD) and San Francisco (Daly) replace Cleveland, Philadelphia, Dallas and Minneapolis"
+  },
+  {
+   "date": "pending",
+   "type": "vacancy",
+   "text": "Atlanta Fed presidential search ongoing; Cheryl Venable interim"
+  },
+  {
+   "date": "pending",
+   "type": "legal",
+   "text": "Lisa Cook removal litigation still ongoing after Jun 2026 Supreme Court ruling"
+  },
+  {
+   "date": "2027-09-12",
+   "type": "term",
+   "text": "Jefferson's term as Vice Chair ends"
+  },
+  {
+   "date": "2028-01-31",
+   "type": "term",
+   "text": "Powell's Board term ends"
+  }
+ ]
+}

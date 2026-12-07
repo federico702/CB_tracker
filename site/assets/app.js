@@ -126,9 +126,10 @@
     tabs.replaceChildren(...Object.entries(BANKS).map(([k, label]) => {
       const b = state.data[k];
       const n = nextPriced(b);
-      const s = n ? `${fmtDay(n.date, false)}: ${sign(n.move_bp)}bp priced` : (b && b.policy ? b.policy.label || "" : "");
-      return el("a", { href: `${k}.html`, "aria-current": k === BANK ? "page" : null },
-        el("span", { class: "t", text: label }), el("span", { class: "s", text: s }));
+      const s = n ? el("span", { class: "s" }, `${fmtDay(n.date, false)} `, el("b", { text: `${sign(n.move_bp)}bp` }), el("span", { class: "w", text: " priced" }))
+        : el("span", { class: "s", text: b && b.policy ? b.policy.label || "" : "" });
+      return el("a", { href: `${k}.html`, "aria-current": k === BANK ? "page" : null, title: n ? `${label}: ${sign(n.move_bp)}bp priced for ${fmtDay(n.date)}` : label },
+        el("span", { class: "t", text: label }), s);
     }));
     const f = $("#freshness");
     const last = state.meta && (state.meta.run_finished || state.meta.run_started);
@@ -165,16 +166,31 @@
   }
   const DISTRICT_CODE = { "New York": "NY", Boston: "BOS", Philadelphia: "PHI", Cleveland: "CLE", Richmond: "RIC", Atlanta: "ATL",
     Chicago: "CHI", "St. Louis": "STL", Minneapolis: "MIN", "Kansas City": "KC", Dallas: "DAL", "San Francisco": "SF" };
-  function seatCode(m) {
+  function baseCode(m) {
     if (BANK === "fed" && m.seat === "president") return DISTRICT_CODE[m.district] || "?";
     if (BANK === "ecb" && m.seat === "ncb" && m.country) return m.country;
     const first = (m.name || "").split(/\s+/)[0] || "";
     const sur = m.surname || (m.name || "").split(/\s+/).slice(-1)[0] || "";
-    return (first[0] || "") + (sur.replace(/^(de|van|von)\s+/i, "")[0] || "").toUpperCase();
+    return ((first[0] || "") + (sur.replace(/^(de|van|von)\s+/i, "")[0] || "")).toUpperCase();
+  }
+  function seatCode(m) {
+    // initials that collide (Michelle Bowman, Michael Barr) take the surname's second letter
+    const members = (state.data && state.data[BANK] && state.data[BANK].members) || [];
+    const code = baseCode(m);
+    if (members.filter((o) => baseCode(o) === code).length < 2) return code;
+    const sur = (m.surname || (m.name || "").split(/\s+/).slice(-1)[0] || "").replace(/^(de|van|von)\s+/i, "");
+    return code + (sur[1] || "").toLowerCase();
   }
   function shortName(m) {
     const s = m.surname || (m.name || "").split(" ").slice(-1)[0];
     return s.length > 13 ? s.slice(0, 12) + "." : s;
+  }
+  function labelLines(m, narrow) {
+    // a long two-word surname wraps onto two lines on phones instead of being cut
+    const s = m.surname || (m.name || "").split(" ").slice(-1)[0];
+    if (!narrow) return [shortName(m)];
+    if (s.length > 11 && s.includes(" ")) return s.split(/\s+/, 2);
+    return [s.length > 12 ? s.slice(0, 11) + "." : s];
   }
   function isVoter(m) {
     if (BANK === "fed") return state.voterYear === "next" ? !!m.voter_next_year : !!m.voter;
@@ -227,27 +243,61 @@
     for (let k = 1; k <= 3; k++) g.append(sv("ellipse", { cx, cy, rx: rx * (0.93 + k * 0.022), ry: ry * (0.93 + k * 0.022), "stroke-width": "0.5" }));
     return g;
   }
+  const NARROW = window.matchMedia("(max-width: 600px)");
+  NARROW.addEventListener("change", () => { const b = state.data && state.data[BANK]; if (b) renderCommittee(b); });
   function renderTable(b) {
     const members = (b.members || []).slice();
     if (!members.length) return el("div", { class: "empty", text: "No committee data yet." });
-    const W = 900, H = 600, cx = W / 2, cy = H / 2 + 6;
     const n = members.length;
-    const trx = n > 20 ? 262 : n > 12 ? 248 : 222, tryy = n > 20 ? 148 : n > 12 ? 142 : 132;
-    const seatR = n > 20 ? 19 : n > 12 ? 22 : 30;
-    const ring = seatR + 30;
+    const narrow = NARROW.matches;
+    let W, H, cx, cy, trx, tryy, seatR, ring;
+    if (!narrow) {
+      W = 900; H = 600; cx = W / 2; cy = H / 2 + 6;
+      trx = n > 20 ? 262 : n > 12 ? 248 : 222; tryy = n > 20 ? 148 : n > 12 ? 142 : 132;
+      seatR = n > 20 ? 19 : n > 12 ? 22 : 30; ring = seatR + 30;
+    } else {
+      // phones: a tall table, members down both sides, so names stay legible without zooming
+      W = 380; cx = W / 2;
+      seatR = n > 20 ? 16 : n > 12 ? 18 : 24; ring = seatR + 20;
+      const longest = Math.max(...members.map((m) => labelLines(m, true).reduce((a, l) => Math.max(a, l.length), 0)));
+      const room = Math.min(Math.max(longest * 6.7, 44), 84) + seatR + 12;
+      trx = Math.max(W / 2 - room - 4 - ring, 48);
+      tryy = n > 20 ? 318 : n > 12 ? 250 : 165;
+      H = 2 * (tryy + ring) + 120; cy = H / 2 + 8;
+    }
     const head = headOf(members);
     const ordered = seatOrder(members, head);
     const pos = ellipsePoints(trx + ring, tryy + ring, ordered.length);
-    const svg = sv("svg", { class: "roundtable", viewBox: `0 0 ${W} ${H}`, role: "group", "aria-label": `${b.name} committee seating` });
+    const svg = sv("svg", { class: "roundtable" + (narrow ? " narrow" : ""), viewBox: `0 0 ${W} ${H}`, role: "group", "aria-label": `${b.name} committee seating` });
     svg.append(sv("ellipse", { cx, cy, rx: trx, ry: tryy, fill: css("--accent-wash"), stroke: css("--rule-2"), "stroke-width": "1" }));
     svg.append(rosette(cx, cy, trx, tryy));
     const p = b.policy || {};
     const nx = nextPriced(b);
-    svg.append(sv("text", { x: cx, y: cy - 8, "text-anchor": "middle", class: "tablecenter-big", text: p.label || "" }));
-    svg.append(sv("text", { x: cx, y: cy + 18, "text-anchor": "middle", class: "tablecenter-small",
-      text: p.instrument ? p.instrument : "" }));
-    if (nx) svg.append(sv("text", { x: cx, y: cy + 38, "text-anchor": "middle", class: "tablecenter-small",
-      text: `${fmtDay(nx.date, false)}: ${sign(nx.vs_current_bp ?? nx.move_bp)}bp priced` }));
+    if (!narrow) {
+      svg.append(sv("text", { x: cx, y: cy - 8, "text-anchor": "middle", class: "tablecenter-big", text: p.label || "" }));
+      svg.append(sv("text", { x: cx, y: cy + 18, "text-anchor": "middle", class: "tablecenter-small",
+        text: p.instrument ? p.instrument : "" }));
+      if (nx) svg.append(sv("text", { x: cx, y: cy + 38, "text-anchor": "middle", class: "tablecenter-small",
+        text: `${fmtDay(nx.date, false)}: ${sign(nx.vs_current_bp ?? nx.move_bp)}bp priced` }));
+    } else {
+      // stack the centre text so it fits the narrow table
+      const label = p.label || "";
+      const parts = label.includes("–") ? [label.split("–")[0] + "–", label.split("–")[1]] : [label];
+      const big = Math.min(30, (trx * 1.7) / (Math.max(...parts.map((x) => x.length)) * 0.56));
+      let y = cy - (parts.length - 1) * big * 0.5 - 22;
+      parts.forEach((t) => { svg.append(sv("text", { x: cx, y, "text-anchor": "middle", class: "tablecenter-big", style: `font-size:${big.toFixed(1)}px`, text: t })); y += big * 1.05; });
+      const inst = p.instrument || "";
+      const small = inst.split(/\s+/);
+      const half = Math.ceil(small.length / 2);
+      (inst.length <= 14 ? [inst] : [small.slice(0, half).join(" "), small.slice(half).join(" ")]).filter(Boolean).forEach((t) => {
+        svg.append(sv("text", { x: cx, y: y - 4, "text-anchor": "middle", class: "tablecenter-small", text: t })); y += 15;
+      });
+      if (nx) {
+        y += 8;
+        svg.append(sv("text", { x: cx, y, "text-anchor": "middle", class: "tablecenter-small", text: fmtDay(nx.date, false) }));
+        svg.append(sv("text", { x: cx, y: y + 15, "text-anchor": "middle", class: "tablecenter-small strong", text: `${sign(nx.vs_current_bp ?? nx.move_bp)}bp priced` }));
+      }
+    }
     ordered.forEach((m, i) => {
       const [px, py, t] = pos[i];
       const x = cx + px, y = cy + py;
@@ -271,15 +321,19 @@
       if (isHead) g.append(sv("path", { d: `M${x - 7} ${y - seatR - 9} l3.5 -6 3.5 4 3.5 -4 3.5 6 z`, fill: css("--accent"), "aria-hidden": "true" }));
       // label outward
       const nxv = Math.cos(t), nyv = Math.sin(t);
-      const topBottom = Math.abs(nxv) < 0.55;
+      const topBottom = Math.abs(nxv) < (narrow ? 0.35 : 0.55);
       const extra = topBottom && i % 2 === 1 ? 13 : 0;
       const dist = seatR + 10 + extra;
       let lx = x + nxv * dist, ly = y + nyv * dist;
       let anchor = nxv < -0.3 ? "end" : nxv > 0.3 ? "start" : "middle";
-      if (topBottom) { ly += nyv < 0 ? -2 : 10; }
-      else { ly += 4; }
+      if (narrow && !topBottom) { lx = x + Math.sign(nxv) * (seatR + 7); ly = y; anchor = nxv < 0 ? "end" : "start"; }
+      const lines = labelLines(m, narrow);
+      if (topBottom) { ly += nyv < 0 ? -2 - (lines.length - 1) * 13 : 10; }
+      else { ly += 4 - (lines.length - 1) * 6.5; }
       if (isHead) { ly -= 10; }
-      g.append(sv("text", { x: lx, y: ly, "text-anchor": anchor, class: "seat-label", fill: voter ? css("--ink") : css("--ink-2"), text: shortName(m) }));
+      const lab = sv("text", { x: lx, y: ly, "text-anchor": anchor, class: "seat-label", fill: voter ? css("--ink") : css("--ink-2") });
+      lines.forEach((l, k) => lab.append(sv("tspan", { x: lx, dy: k ? 13 : 0, text: l })));
+      g.append(lab);
       g.addEventListener("click", () => selectMember(m.id));
       g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectMember(m.id); } });
       const tipFn = () => [el("div", { class: "tv", text: m.name }), el("div", { text: m.official_role || m.role || "" }),

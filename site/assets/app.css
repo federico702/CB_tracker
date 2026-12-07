@@ -99,13 +99,14 @@ button { font: inherit; color: inherit; }
 .topbar-inner { max-width: 1320px; margin: 0 auto; padding: 0 20px; display: flex; align-items: stretch; gap: 20px; min-height: 56px; }
 .brand { display: flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 18px; text-decoration: none; white-space: nowrap; }
 .brand svg { width: 22px; height: 22px; }
-.banktabs { display: flex; gap: 2px; align-items: stretch; overflow-x: auto; scrollbar-width: none; }
+.banktabs { display: flex; gap: 2px; align-items: stretch; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1 1 auto; }
 .banktabs a {
   display: flex; flex-direction: column; justify-content: center; gap: 1px;
   padding: 6px 14px; text-decoration: none; border-bottom: 2px solid transparent; min-width: 120px;
 }
 .banktabs a .t { font-weight: 600; font-size: 14px; }
 .banktabs a .s { font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+.banktabs a .s b { font-weight: 500; color: var(--ink); }
 .banktabs a[aria-current="page"] { border-bottom-color: var(--accent); }
 .banktabs a:hover .t { text-decoration: underline; text-decoration-color: var(--rule-2); }
 .freshness { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); white-space: nowrap; }
@@ -117,7 +118,7 @@ button { font: inherit; color: inherit; }
 .subnav a:hover { color: var(--ink); }
 
 /* ------------------------------------------------------------------ page */
-main { max-width: 1320px; margin: 0 auto; padding: 8px 20px 64px; }
+main { max-width: 1320px; margin: 0 auto; padding: 8px 20px 64px; overflow-x: clip; }
 section { margin-top: 40px; scroll-margin-top: 110px; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--accent-ink); margin: 0; }
 h2 { font-size: 26px; line-height: 1.2; letter-spacing: -0.005em; }
@@ -320,9 +321,9 @@ footer a { color: var(--ink-2); }
 
 /* ------------------------------------------------------------------ responsive */
 @media (max-width: 1080px) {
-  .committee { grid-template-columns: 1fr; }
+  .committee { grid-template-columns: minmax(0, 1fr); }
   .member-panel { position: static; max-height: none; }
-  .pricing, .two { grid-template-columns: 1fr; }
+  .pricing, .two { grid-template-columns: minmax(0, 1fr); }
   .masthead { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 720px) {
@@ -332,8 +333,19 @@ footer a { color: var(--ink-2); }
   .kpi + .kpi { border-left: 0; border-top: 1px solid var(--rule); }
   .story { grid-template-columns: 1fr; gap: 4px; }
   .freshness .label { display: none; }
-  .banktabs a { min-width: 92px; padding: 6px 10px; }
+  .freshness { display: none; }
+  .brand span.word { display: none; }
+  .topbar-inner { gap: 8px; padding: 0 12px; }
+  .banktabs a { min-width: 0; padding: 6px 8px; }
+  .banktabs a .s { font-size: 11px; }
+  .banktabs a .s .w { display: none; }
+  .banktabs a { flex: 1 1 0; }
+  svg.roundtable.narrow .seat-label { font-size: 12.5px; }
+  svg.roundtable.narrow .seat-code { font-size: 10.5px; }
+  svg.roundtable.narrow .tablecenter-small { font-size: 11.5px; }
+  svg.roundtable.narrow .tablecenter-small.strong { fill: var(--ink); font-weight: 600; }
   main { padding: 4px 12px 48px; }
+  .table-tools { padding: 10px 10px 0; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .seat .disc { transition: fill .35s ease, stroke .15s ease; }

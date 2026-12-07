@@ -42,6 +42,11 @@ def _mark(st, key):
     st.setdefault("_last", {})[key] = iso(now_utc())
 
 
+def _fl(name: str) -> tuple[str, str]:
+    parts = norm(name).split()
+    return (parts[0], parts[-1]) if parts else ("", "")
+
+
 def _match(name: str, pool: list[dict]) -> dict | None:
     n = norm(name)
     for p in pool:
@@ -59,7 +64,8 @@ def _match(name: str, pool: list[dict]) -> dict | None:
 
 def _speech_items(http, st, items, members, text_fn, max_new=8):
     """Attach speeches to members and score their full text (new ones only)."""
-    cache = st.setdefault("speech_tone", {})
+    st.pop("speech_tone", None)  # v1 cache scored off-topic speeches; drop it
+    cache = st.setdefault("speech_tone_v2", {})
     out = []
     new = 0
     for it in sorted(items, key=lambda x: x.get("date") or "", reverse=True):
@@ -72,11 +78,11 @@ def _speech_items(http, st, items, members, text_fn, max_new=8):
         if url not in cache and new < max_new and url:
             try:
                 txt = text_fn(http, url)
-                cache[url] = tone.score(txt) if txt else tone.score(it.get("title", ""))
+                cache[url] = tone.score(txt, min_policy_terms=6) if txt else tone.score(it.get("title", ""), min_policy_terms=1)
             except Exception:  # noqa: BLE001
-                cache[url] = tone.score(it.get("title", ""))
+                cache[url] = tone.score(it.get("title", ""), min_policy_terms=1)
             new += 1
-        it = {**it, "member": m["id"], "tone": cache.get(url) or tone.score(it.get("title", ""))}
+        it = {**it, "member": m["id"], "tone": cache.get(url) or tone.score(it.get("title", ""), min_policy_terms=1)}
         out.append(it)
     # keep the cache bounded
     if len(cache) > 600:
@@ -186,8 +192,8 @@ def build_fed(http: Http, news: dict, implied: dict | None, force=False) -> dict
             if c:
                 official.append({"name": c["name"], "seat": "president", "district": district, "fallback": True})
     year = comp.get("year") or now_utc().year
-    voters_now = {norm(x["name"]) for x in comp.get("members", [])}
-    alt_now = {norm(x["name"]) for x in comp.get("alternates", [])}
+    voters_now = {_fl(x["name"]) for x in comp.get("members", [])}
+    alt_now = {_fl(x["name"]) for x in comp.get("alternates", [])}
     rot = comp.get("rotation", {})
     next_year = str(int(year) + 1)
     next_banks = set((rot.get(next_year) or {}).get("members", []))
@@ -215,7 +221,7 @@ def build_fed(http: Http, news: dict, implied: dict | None, force=False) -> dict
             m["leadership_term_end"] = o["leadership_term_end"]
         if o.get("took_office") and not m.get("since"):
             m["since"] = o["took_office"]
-        nn = norm(o["name"])
+        nn = _fl(o["name"])
         is_voter = nn in voters_now or (m["seat"] == "board")
         if m.get("district") == "New York":
             is_voter = True
@@ -227,7 +233,7 @@ def build_fed(http: Http, news: dict, implied: dict | None, force=False) -> dict
                 ((c.get("seat") == "board" and board) or (c.get("seat") == "president" and c.get("district") in pres_by_bank))]
 
     # ---- votes per member from statements
-    roster = {norm(x["name"]) for x in comp.get("members", [])}
+    roster = {_fl(x["name"]) for x in comp.get("members", [])}
     decisions = []
     votes_by_member: dict[str, list] = {}
     for d in sorted(stmts):
@@ -249,7 +255,7 @@ def build_fed(http: Http, news: dict, implied: dict | None, force=False) -> dict
                 hit = any(k.split()[-1] == nn.split()[-1] and k.split()[0] == nn.split()[0] for k in vf)
                 v = {"date": d, "vote": "for" if hit else "nv"}
             elif same_year_roster:
-                v = {"date": d, "vote": "for" if nn in same_year_roster else "nv"}
+                v = {"date": d, "vote": "for" if _fl(m["name"]) in same_year_roster else "nv"}
             else:
                 v = {"date": d, "vote": "unknown"}
             v["action"] = s.get("action")

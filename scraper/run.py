@@ -35,8 +35,9 @@ def main(force: bool = False) -> int:
     meta = {"run_started": iso(now), "modules": {}}
 
     # ---------------- news
-    idx = news.build_member_index(build.member_index_input())
-    news_out = _timed(meta, "news", news.run, http, idx)
+    people = build.member_index_input()
+    idx = news.build_member_index(people)
+    news_out = _timed(meta, "news", news.run, http, idx, members_by_bank=people)
     if news_out is None:
         news_out = load_json(DATA / "news.json", {"items": {}, "clusters": []})
     else:

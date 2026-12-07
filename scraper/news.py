@@ -52,7 +52,6 @@ FEEDS = [
     ("politico_eu", "https://www.politico.eu/section/economy/feed/", "Politico Europe", (), "feed"),
     ("euronews_biz", "https://www.euronews.com/rss?level=vertical&name=business", "Euronews", (), "feed"),
     ("centralbanking", "https://www.centralbanking.com/feeds/rss/category/central-banks", "Central Banking", (), "feed"),
-    ("bruegel", "https://www.bruegel.org/rss.xml", "Bruegel", (), "feed"),
 ]
 
 BING_QUERIES = [
@@ -178,7 +177,29 @@ def _parse_feed(content: bytes, name: str, label: str | None, banks_hint, kind: 
     return out
 
 
-def fetch_all(http: Http) -> tuple[list[dict], dict]:
+MEMBER_QUERIES_PER_RUN = 9
+BANK_WORD = {"fed": "Fed", "ecb": "ECB", "boe": '"Bank of England"'}
+
+
+def member_queries(members_by_bank: dict, state: dict) -> list[tuple[str, str]]:
+    """Round-robin Bing searches for individual policymakers, so that every
+    member's latest remarks are picked up every few hours (official feeds only
+    cover Fed governors, ECB Executive Board and BoE speeches)."""
+    people = []
+    for bank, ms in members_by_bank.items():
+        for m in ms:
+            parts = [p for p in m["name"].split() if not re.fullmatch(r"[A-Z]\.?", p)]
+            simple = " ".join(parts)
+            people.append((bank, f'"{simple}" {BANK_WORD[bank]}'))
+    if not people:
+        return []
+    start = state.get("member_cursor", 0) % len(people)
+    picked = [people[(start + i) % len(people)] for i in range(min(MEMBER_QUERIES_PER_RUN, len(people)))]
+    state["member_cursor"] = (start + len(picked)) % len(people)
+    return picked
+
+
+def fetch_all(http: Http, extra_queries: list[tuple[str, str]] | None = None) -> tuple[list[dict], dict]:
     items, status = [], {}
     for name, url, label, banks, kind in FEEDS:
         try:
@@ -187,7 +208,7 @@ def fetch_all(http: Http) -> tuple[list[dict], dict]:
             status[name] = len(got)
         except Exception as e:  # noqa: BLE001
             status[name] = f"error: {str(e)[:80]}"
-    for i, (bank, q) in enumerate(BING_QUERIES):
+    for i, (bank, q) in enumerate(BING_QUERIES + (extra_queries or [])):
         name = f"bing_{bank}_{i}"
         try:
             url = BING + _q(q)
@@ -239,12 +260,6 @@ def tag(item: dict, member_idx: list[dict]) -> None:
         if hit:
             members.append(m["id"])
             banks.add(m["bank"])
-    if not banks and item["kind"] == "search":
-        # Bing results matched our query but not the title rules: keep only if the
-        # summary clearly names the bank
-        for b, rx in BANK_RX.items():
-            if rx.search(item.get("summary") or ""):
-                banks.add(b)
     item["banks"] = sorted(banks)
     item["members"] = sorted(set(members))
     item["scoop"] = bool(SCOOP.search(text))
@@ -306,11 +321,12 @@ def cluster(items: list[dict], threshold: float = 0.42, window_h: float = 36.0) 
 
 
 # --------------------------------------------------------------------------- pipeline
-def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int = 5) -> dict:
+def run(http: Http, member_idx: list[dict], keep_days: int = 7, show_days: int = 5, members_by_bank: dict | None = None) -> dict:
     now = now_utc()
     archive_path = DATA / "state" / "news_archive.json"
     archive = load_json(archive_path, {"items": {}})
-    raw, status = fetch_all(http)
+    extra = member_queries(members_by_bank or {}, archive)
+    raw, status = fetch_all(http, extra)
     new_ids = []
     for it in raw:
         if it["kind"] == "official" and OFFICIAL_NOISE.search(it["title"]):

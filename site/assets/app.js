@@ -361,6 +361,7 @@
     if (window.matchMedia("(max-width: 1080px)").matches) $("#member-panel").scrollIntoView({ behavior: "smooth", block: "start" });
   }
   function toneChip(t) {
+    if (t && t.off_topic) return el("span", { class: "tone faint", title: "Few monetary-policy terms, so not scored", text: "Not about rates" });
     if (!t || t.score == null) return null;
     const s = t.score * 2;
     return el("span", { class: "tone", title: `Keyword tone ${sign(t.score, 2)} (hawk ${t.hawk}, dove ${t.dove})` },

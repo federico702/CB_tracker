@@ -51,20 +51,29 @@ DOVE = [
     (r"\btransitory\b|\btemporary\b|one-?off", 0.8),
     (r"weak(?:er|ening)? (?:growth|demand|activity|economy)", 1.0),
     (r"recession", 1.0),
-    (r"(?:no|little) (?:need|urgency|rush) (?:to|for)", 1.2),
+    (r"(?:no|little) (?:need|urgency|rush) (?:to|for)|not in a (?:rush|hurry)", 1.2),
     (r"(?:accommodative|support(?:ing)? the economy)", 0.8),
     (r"financial stability risks?|market stress", 0.4),
 ]
+MP_TERMS = re.compile(
+    r"\b(?:inflation|interest rates?|policy rates?|federal funds|bank rate|deposit (?:facility )?rate|monetary policy|"
+    r"rate (?:hike|cut|increase|decrease)s?|tighten\w*|eas(?:e|ing) policy|price stability|basis points?|"
+    r"FOMC|Governing Council|Monetary Policy Committee)\b", re.I)
 NEG = re.compile(r"\b(?:no|not|never|without|n't|against|nor|rule out|ruled out|oppose\w*)\b(?:\W+\w+){0,3}\W*$", re.I)
 
 _H = [(re.compile(p, re.I), w) for p, w in HAWK]
 _D = [(re.compile(p, re.I), w) for p, w in DOVE]
 
 
-def score(text: str) -> dict:
-    """Return {'score': -1..1 | None, 'hawk': x, 'dove': y, 'hits': n}."""
+def score(text: str, min_policy_terms: int = 0) -> dict:
+    """Return {'score': -1..1 | None, 'hawk': x, 'dove': y, 'hits': n, 'policy_terms': k}.
+    With min_policy_terms > 0, text that barely mentions monetary policy (a speech
+    on payments or supervision, say) gets score None so it cannot skew the tone."""
     if not text:
-        return {"score": None, "hawk": 0.0, "dove": 0.0, "hits": 0}
+        return {"score": None, "hawk": 0.0, "dove": 0.0, "hits": 0, "policy_terms": 0}
+    k = len(MP_TERMS.findall(text))
+    if min_policy_terms and k < min_policy_terms:
+        return {"score": None, "hawk": 0.0, "dove": 0.0, "hits": 0, "policy_terms": k, "off_topic": True}
     h = d = 0.0
     hits = 0
     for patterns, sign in ((_H, 1), (_D, -1)):
@@ -78,7 +87,9 @@ def score(text: str) -> dict:
                     d += w
                 hits += 1
     tot = h + d
-    return {"score": round((h - d) / tot, 3) if tot else None, "hawk": round(h, 2), "dove": round(d, 2), "hits": hits}
+    if min_policy_terms and hits < 3:
+        return {"score": None, "hawk": round(h, 2), "dove": round(d, 2), "hits": hits, "policy_terms": k, "off_topic": True}
+    return {"score": round((h - d) / tot, 3) if tot else None, "hawk": round(h, 2), "dove": round(d, 2), "hits": hits, "policy_terms": k}
 
 
 def aggregate(items: list[dict], now: datetime | None = None, half_life_days: float = 30.0, window_days: int = 120) -> dict | None:

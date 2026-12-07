@@ -1,0 +1,317 @@
+{
+ "run_utc": "2026-12-07T08:14:58Z",
+ "results": {
+  "rp_fed": {
+   "status": 403,
+   "err": "HTTP Error 403: Forbidden",
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><m",
+   "url": "https://rateprobability.com/api/latest"
+  },
+  "rp_ecb": {
+   "status": 403,
+   "err": "HTTP Error 403: Forbidden",
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><m",
+   "url": "https://rateprobability.com/api/ecb/latest"
+  },
+  "rp_boe": {
+   "status": 403,
+   "err": "HTTP Error 403: Forbidden",
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><m",
+   "url": "https://rateprobability.com/api/boe/latest"
+  },
+  "cbwatch": {
+   "status": 200,
+   "final_url": "https://centralbank.watch/",
+   "bytes": 60139,
+   "ctype": "text/html; charset=utf-8",
+   "head": "<!doctype html><html lang=en-us dir=ltr><head><meta name=generator content=\"Hugo 0.159.0\"><meta charset=UTF-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><title>Central Bank Rate Change Probabilities 2026 | Interest Rat",
+   "ms": 1057,
+   "url": "https://centralbank.watch/"
+  },
+  "fed_fomc": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+   "bytes": 97815,
+   "ctype": "text/html",
+   "head": "\ufeff<!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n    <head>\r\n        <meta charset=\"utf-8\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\r\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, mi",
+   "ms": 241,
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
+  },
+  "fed_cal": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "bytes": 168464,
+   "ctype": "text/html",
+   "head": "\ufeff<!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n    <head>\r\n        <meta charset=\"utf-8\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\r\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, mi",
+   "ms": 138,
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "fed_board": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm",
+   "bytes": 82713,
+   "ctype": "text/html",
+   "head": "\ufeff<!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n    <head>\r\n        <meta charset=\"utf-8\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\r\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, mi",
+   "ms": 147,
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm"
+  },
+  "fed_atl": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-atlanta.htm",
+   "bytes": 100598,
+   "ctype": "text/html",
+   "head": "\ufeff<!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n    <head>\r\n        <meta charset=\"utf-8\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\r\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, mi",
+   "ms": 170,
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-atlanta.htm"
+  },
+  "fed_press_mon": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+   "bytes": 9683,
+   "ctype": "text/xml",
+   "head": "\ufeff<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<rss version=\"2.0\">\r\n    <channel>\r\n        <title>FRB: Press Release - Monetary Policy</title>\r\n        <link><![CDATA[https://www.federalreserve.gov/feeds/feeds.htm]]></link>\r\n        <descripti",
+   "ms": 48,
+   "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
+  },
+  "fed_speeches": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/feeds/speeches.xml",
+   "bytes": 10021,
+   "ctype": "text/xml",
+   "head": "\ufeff<?xml version=\"1.0\" encoding=\"utf-8\" ?>\r\n<rss version=\"2.0\">\r\n    <channel>\r\n        <title>FRB: Speeches</title>\r\n        <link><![CDATA[https://www.federalreserve.gov/feeds/feeds.htm]]></link>\r\n        <description><![CDATA[Speeches of",
+   "ms": 55,
+   "url": "https://www.federalreserve.gov/feeds/speeches.xml"
+  },
+  "fed_sep": {
+   "status": 200,
+   "final_url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm",
+   "bytes": 243512,
+   "ctype": "text/html",
+   "head": "\ufeff<!doctype html>\r\n<html lang=\"en\" class=\"no-js\">\r\n    <head>\r\n        <meta charset=\"utf-8\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\r\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, mi",
+   "ms": 176,
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm"
+  },
+  "ecb_govc": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/ecb/decisions/govc/html/index.en.html",
+   "bytes": 110807,
+   "ctype": "text/html; charset=UTF-8",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n        <meta charset=\"utf-8\">        \n        <link rel=\"preload\" href=\"/shared/dist/fonts/opensans_fixed/OpenSans-Regular.woff2\" as=\"font\" crossorigin>\n        <link rel=\"preload\" href=\"/shared/dist",
+   "ms": 1046,
+   "url": "https://www.ecb.europa.eu/ecb/decisions/govc/html/index.en.html"
+  },
+  "ecb_voting": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/ecb/decisions/govc/html/votingrights.en.html",
+   "bytes": 120178,
+   "ctype": "text/html; charset=UTF-8",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n        <meta charset=\"utf-8\">        \n        <link rel=\"preload\" href=\"/shared/dist/fonts/opensans_fixed/OpenSans-Regular.woff2\" as=\"font\" crossorigin>\n        <link rel=\"preload\" href=\"/shared/dist",
+   "ms": 960,
+   "url": "https://www.ecb.europa.eu/ecb/decisions/govc/html/votingrights.en.html"
+  },
+  "ecb_press_rss": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/rss/press.html",
+   "bytes": 5729,
+   "ctype": "application/rss+xml",
+   "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\"><channel>\n\t\t\t\t<title>ECB - European Central Bank</title><link>https://www.ecb.europa.eu/</link><description>Latest releases on the ECB websit",
+   "ms": 471,
+   "url": "https://www.ecb.europa.eu/rss/press.html"
+  },
+  "ecb_blog_rss": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/rss/blog.html",
+   "bytes": 5785,
+   "ctype": "application/rss+xml",
+   "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<rss version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\"><channel>\n\t\t\t\t<title>ECB - European Central Bank</title><link>https://www.ecb.europa.eu/</link><description>Latest releases on the ECB websit",
+   "ms": 478,
+   "url": "https://www.ecb.europa.eu/rss/blog.html"
+  },
+  "ecb_mopo_inc": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html",
+   "bytes": 35731,
+   "ctype": "text/html; charset=UTF-8",
+   "head": "\n<dt isoDate=\"2026-10-29\"><div class=\"date\">29 October 2026</div></dt><dd><div class=\"title\"><a href=\"/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html\"  >Monetary policy decisions</a></div><div class=\"ecb-langSelector\"><span class=\"",
+   "ms": 623,
+   "url": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "ecb_proj": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/press/projections/html/index.en.html",
+   "bytes": 107950,
+   "ctype": "text/html; charset=UTF-8",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n        <meta charset=\"utf-8\">        \n        <link rel=\"preload\" href=\"/shared/dist/fonts/opensans_fixed/OpenSans-Regular.woff2\" as=\"font\" crossorigin>\n        <link rel=\"preload\" href=\"/shared/dist",
+   "ms": 1040,
+   "url": "https://www.ecb.europa.eu/press/projections/html/index.en.html"
+  },
+  "ecb_cal": {
+   "status": 200,
+   "final_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+   "bytes": 106203,
+   "ctype": "text/html; charset=UTF-8",
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n        <meta charset=\"utf-8\">        \n        <link rel=\"preload\" href=\"/shared/dist/fonts/opensans_fixed/OpenSans-Regular.woff2\" as=\"font\" crossorigin>\n        <link rel=\"preload\" href=\"/shared/dist",
+   "ms": 929,
+   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "boe_mpc": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/about/people/monetary-policy-committee",
+   "bytes": 83560,
+   "ctype": "text/html; charset=utf-8",
+   "head": "\r\n<!DOCTYPE html>\r\n<!--[if IE 9]><html lang=\"en\" class=\"ie9 no-js\"><![endif]-->\r\n<!--[if !IE]><!-->\r\n<html lang=\"en\" class=\"no-js menu-closed\">\r\n<!--<![endif]-->\r\n<head>\r\n\t<!-- 7lf4g -->\r\n\t\r\n\t<link rel=\"preload\" as=\"style\" href=\"/styles/boe",
+   "ms": 300,
+   "url": "https://www.bankofengland.co.uk/about/people/monetary-policy-committee"
+  },
+  "boe_news": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/rss/news",
+   "bytes": 25453,
+   "ctype": "text/xml; charset=utf-8",
+   "head": "<rss xmlns:a10=\"http://www.w3.org/2005/Atom\" version=\"2.0\"><channel><title>News</title><link>https://www.bankofengland.co.uk/rss/news</link><description>News</description><language>en</language><ttl>60</ttl><item><guid isPermaLink=\"false\">{",
+   "ms": 58,
+   "url": "https://www.bankofengland.co.uk/rss/news"
+  },
+  "boe_speeches": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/rss/speeches",
+   "bytes": 22007,
+   "ctype": "text/xml; charset=utf-8",
+   "head": "<rss xmlns:a10=\"http://www.w3.org/2005/Atom\" version=\"2.0\"><channel><title>Speeches</title><link>https://www.bankofengland.co.uk/rss/speeches</link><description>Speeches</description><language>en</language><ttl>60</ttl><item><guid isPermaLi",
+   "ms": 70,
+   "url": "https://www.bankofengland.co.uk/rss/speeches"
+  },
+  "boe_pubs": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/rss/publications",
+   "bytes": 23597,
+   "ctype": "text/xml; charset=utf-8",
+   "head": "<rss xmlns:a10=\"http://www.w3.org/2005/Atom\" version=\"2.0\"><channel><title>Publications</title><link>https://www.bankofengland.co.uk/rss/publications</link><description>Publications</description><language>en</language><ttl>60</ttl><item><gu",
+   "ms": 231,
+   "url": "https://www.bankofengland.co.uk/rss/publications"
+  },
+  "boe_votes_xlsx": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/mpcvoting.xlsx",
+   "bytes": 114861,
+   "ctype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "head": "PK\u0003\u0004\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000]6\ufffd1\ufffd\u0001\u0000\u0000\ufffd\u0007\u0000\u0000\u0013\u0000\b\u0002[Content_Types].xml \ufffd\u0004\u0002(\ufffd\u0000\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+   "ms": 280,
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/mpcvoting.xlsx"
+  },
+  "boe_mps": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+   "bytes": 109097,
+   "ctype": "text/html; charset=utf-8",
+   "head": "\r\n<!DOCTYPE html>\r\n<!--[if IE 9]><html lang=\"en\" class=\"ie9 no-js\"><![endif]-->\r\n<!--[if !IE]><!-->\r\n<html lang=\"en\" class=\"no-js menu-closed\">\r\n<!--<![endif]-->\r\n<head>\r\n\t<!-- 001BHO -->\r\n\t\r\n\t<link rel=\"preload\" as=\"style\" href=\"/styles/bo",
+   "ms": 253,
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
+  },
+  "boe_mpr": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
+   "bytes": 4115452,
+   "ctype": "text/html; charset=utf-8",
+   "head": "\r\n<!DOCTYPE html>\r\n<!--[if IE 9]><html lang=\"en\" class=\"ie9 no-js\"><![endif]-->\r\n<!--[if !IE]><!-->\r\n<html lang=\"en\" class=\"no-js menu-closed\">\r\n<!--<![endif]-->\r\n<head>\r\n\t<!-- 000TZE -->\r\n\t\r\n\t<link rel=\"preload\" as=\"style\" href=\"/styles/bo",
+   "ms": 1932,
+   "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026"
+  },
+  "boe_dates": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "bytes": 83445,
+   "ctype": "text/html; charset=utf-8",
+   "head": "\r\n<!DOCTYPE html>\r\n<!--[if IE 9]><html lang=\"en\" class=\"ie9 no-js\"><![endif]-->\r\n<!--[if !IE]><!-->\r\n<html lang=\"en\" class=\"no-js menu-closed\">\r\n<!--<![endif]-->\r\n<head>\r\n\t<!-- 000TZE -->\r\n\t\r\n\t<link rel=\"preload\" as=\"style\" href=\"/styles/bo",
+   "ms": 374,
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "boe_bio": {
+   "status": 200,
+   "final_url": "https://www.bankofengland.co.uk/about/people/megan-greene/biography",
+   "bytes": 79678,
+   "ctype": "text/html; charset=utf-8",
+   "head": "\r\n<!DOCTYPE html>\r\n<!--[if IE 9]><html lang=\"en\" class=\"ie9 no-js\"><![endif]-->\r\n<!--[if !IE]><!-->\r\n<html lang=\"en\" class=\"no-js menu-closed\">\r\n<!--<![endif]-->\r\n<head>\r\n\t<!-- 92jdp -->\r\n\t\r\n\t<link rel=\"preload\" as=\"style\" href=\"/styles/boe",
+   "ms": 99,
+   "url": "https://www.bankofengland.co.uk/about/people/megan-greene/biography"
+  },
+  "gn_fed": {
+   "status": 503,
+   "err": "HTTP Error 503: Service Unavailable",
+   "head": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</style></head><body><div><table><tr><td><b",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Federal+Reserve%22+OR+FOMC+when:1d"
+  },
+  "gn_ecb_reuters": {
+   "status": 503,
+   "err": "HTTP Error 503: Service Unavailable",
+   "head": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</style></head><body><div><table><tr><td><b",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=ECB+site:reuters.com+when:2d"
+  },
+  "gn_boe_bbg": {
+   "status": 503,
+   "err": "HTTP Error 503: Service Unavailable",
+   "head": "<html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</style></head><body><div><table><tr><td><b",
+   "url": "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Bank+of+England%22+site:bloomberg.com+when:2d"
+  },
+  "il_cb": {
+   "status": 200,
+   "final_url": "https://investinglive.com/feed/centralbank",
+   "bytes": 137152,
+   "ctype": "application/rss+xml",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"\n     xmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n     xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n     xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n     xmlns:atom=\"",
+   "ms": 88,
+   "url": "https://investinglive.com/feed/centralbank"
+  },
+  "il_all": {
+   "status": 200,
+   "final_url": "https://investinglive.com/feed/",
+   "bytes": 146653,
+   "ctype": "application/rss+xml",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"\n     xmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n     xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n     xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n     xmlns:atom=\"",
+   "ms": 53,
+   "url": "https://investinglive.com/feed/"
+  },
+  "fxstreet": {
+   "status": 403,
+   "err": "HTTP Error 403: Forbidden",
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><m",
+   "url": "https://www.fxstreet.com/rss/news"
+  },
+  "cnbc_econ": {
+   "status": 200,
+   "final_url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+   "bytes": 20149,
+   "ctype": "application/xml",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss xmlns:metadata=\"http://search.cnbc.com/rss/2.0/modules/siteContentMetadata\" version=\"2.0\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:cnbc=\"http://cnbc.com/rss/elements/1.0/\">  <channel>    <ato",
+   "ms": 325,
+   "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"
+  },
+  "mw_top": {
+   "status": 200,
+   "final_url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+   "bytes": 8288,
+   "ctype": "application/xml; charset=utf-8",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" version=\"2.0\"\n>\n<channel>\n<title>MarketWatch.com - ",
+   "ms": 26,
+   "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+  },
+  "wsj_markets": {
+   "status": 200,
+   "final_url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+   "bytes": 12752,
+   "ctype": "application/rss+xml;charset=UTF-8",
+   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\t\t<rss xmlns:wsj=\"http://dowjones.net/rss/\" xmlns:dj=\"http://dowjones.net/rss/\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" version=\"2.0\">\n<channel",
+   "ms": 96,
+   "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+  },
+  "cbanking": {
+   "status": 200,
+   "final_url": "https://www.centralbanking.com/feeds/rss/category/central-banks",
+   "bytes": 7467,
+   "ctype": "application/rss+xml; charset=utf-8",
+   "head": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003\u035d\ufffdv\ufffdXv\ufffd\ufffd\ufffd\u0014X^\u0759\ufffdaR\ufffd\ufffdfT\ufffde\ufffdv-\ufffd\ufffd\u054ee\ufffd\ufffd\ufffd\f$\u000fIX \ufffd\ufffdE*\u0568g\u0019e\ufffdI2\ufffd+\ufffd\u0015\ufffd~\ufffd~\ufffd|\ufffd>\u0000I\ufffdb\ufffd\u0017\ufffd\ufffdj\ufffd-\ufffd\"p\ufffd\ufffd\ufffd}\ufffd\ufffd\ufffd'\u007f\ufffde\ufffd\u0004\ufffd.\ufffd\ufffdt\ufffd\ufffd\ufffd\ufffd'\ufffdG\ufffd\ufffd\ufffd\ufffdA<\u001d}\ufffd\ufffd,\ufffd\ufffd\ufffdG\u007f|\ufffd\ufffdI\ufffd\ufffd\u0001\u007f9\u037bQ\ufffdN\ufffd\u007f4.\ufffdY\ufffd\u057a\ufffd\ufffdzr\ufffd\ufffd$\ufffdF\ufffdN\ufffd}\ufffdz\ufffd?>Z\\\ufffd\ufffd\ufffd\u007f\u0017\u0004'\ufffdq4\ufffd\ufffdD?\ufffd.\ufffdM\ufffd\ufffdE\ufffd\ufffd\ufffd\ufffdGQR\ufffdl\u001a\u0015\ufffdQP\\\ufffd\u001c/\ufffdfI\u070f\n\ufffd\ufffd\ufffd\ufffd\u007f\ufffd\u018f\ufffdq\ufffd\ufffd\ufffdyu\u3f9b\u0016",
+   "ms": 217,
+   "url": "https://www.centralbanking.com/feeds/rss/category/central-banks"
+  }
+ }
+}

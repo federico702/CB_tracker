@@ -1,0 +1,19 @@
+name: fixtures
+on:
+  push:
+    paths: ["probe/fixtures.py", ".github/workflows/fixtures.yml"]
+  workflow_dispatch:
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python probe/fixtures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixtures
+          path: fixtures/
+          retention-days: 3

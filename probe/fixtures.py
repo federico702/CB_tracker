@@ -56,15 +56,6 @@ URLS = {
     "boe_bio_pill.html": BOE + "/about/people/huw-pill/biography",
     # News
     "bing_fed.xml": BING + "%22Federal+Reserve%22+OR+FOMC",
-    "bing_ecb_reuters.xml": BING + "ECB+site%3Areuters.com",
-    "bing_boe.xml": BING + "%22Bank+of+England%22",
-    "il_cb.xml": "https://investinglive.com/feed/centralbank",
-    "ft_cb.xml": "https://www.ft.com/central-banks?format=rss",
-    "wsj_markets.xml": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
-    "cnbc_econ.xml": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
-    "mw_pulse.xml": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
-    "guardian_econ.xml": "https://www.theguardian.com/business/economics/rss",
-    "cbanking.xml": "https://www.centralbanking.com/feeds/rss/category/central-banks",
 }
 
 

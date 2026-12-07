@@ -154,7 +154,7 @@
         fact("Last decision", last.date ? `${actionWord}${last.move_bp ? " " + sign(last.move_bp) + "bp" : ""}` : "–",
           last.date ? `${fmtDay(last.date)}${last.tally ? ", vote " + last.tally : ""}` : ""),
         fact("Next meeting", nm.date ? fmtDay(nm.date) : "–", nm.date ? untilText(nm.date) + (nm.sep || nm.mpr ? (BANK === "fed" ? ", with dot plot" : ", with forecasts") : "") : ""),
-        fact("Priced for that meeting", n ? `${sign(n.vs_current_bp != null ? n.vs_current_bp : n.move_bp)}bp` : "–",
+        fact("Priced for that meeting", n ? `${sign(n.move_bp != null ? n.move_bp : n.vs_current_bp)}bp` : "–",
           n ? `${pct(n.move_prob)} odds of a ${n.direction === "cut" ? "cut" : n.direction === "hike" ? "hike" : "move"}` : "")));
     function fact(k, v, dd) { return el("div", { class: "fact" }, el("div", { class: "k", text: k }), el("div", { class: "v num", text: v }), el("div", { class: "d", text: dd })); }
   }
@@ -278,7 +278,7 @@
       svg.append(sv("text", { x: cx, y: cy + 18, "text-anchor": "middle", class: "tablecenter-small",
         text: p.instrument ? p.instrument : "" }));
       if (nx) svg.append(sv("text", { x: cx, y: cy + 38, "text-anchor": "middle", class: "tablecenter-small",
-        text: `${fmtDay(nx.date, false)}: ${sign(nx.vs_current_bp ?? nx.move_bp)}bp priced` }));
+        text: `${fmtDay(nx.date, false)}: ${sign(nx.move_bp ?? nx.vs_current_bp)}bp priced` }));
     } else {
       // stack the centre text so it fits the narrow table
       const label = p.label || "";
@@ -295,7 +295,7 @@
       if (nx) {
         y += 8;
         svg.append(sv("text", { x: cx, y, "text-anchor": "middle", class: "tablecenter-small", text: fmtDay(nx.date, false) }));
-        svg.append(sv("text", { x: cx, y: y + 15, "text-anchor": "middle", class: "tablecenter-small strong", text: `${sign(nx.vs_current_bp ?? nx.move_bp)}bp priced` }));
+        svg.append(sv("text", { x: cx, y: y + 15, "text-anchor": "middle", class: "tablecenter-small strong", text: `${sign(nx.move_bp ?? nx.vs_current_bp)}bp priced` }));
       }
     }
     ordered.forEach((m, i) => {

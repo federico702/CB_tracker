@@ -8,6 +8,10 @@ on:
         description: "Refresh every module now (ignore cadences)"
         type: boolean
         default: false
+      test_alert:
+        description: "Send a test alert to the configured phone/email channels"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["scraper/**", "site/**", "curated/**", "requirements.txt", ".github/workflows/update.yml"]
@@ -54,7 +58,7 @@ jobs:
           ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
           ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python -m scraper.run ${{ (github.event_name == 'push' || inputs.force) && '--force' || '' }}
+        run: python -m scraper.run ${{ (github.event_name == 'push' || inputs.force) && '--force' || '' }} ${{ inputs.test_alert && '--test-alert' || '' }}
 
       - name: Save state to the data branch (single commit, no history growth)
         run: |

@@ -27,10 +27,12 @@ The site is static (GitHub Pages). A GitHub Actions workflow runs `python -m scr
 
 ## Alerts (optional)
 
-Add repository secrets under **Settings → Secrets and variables → Actions**:
+Add repository secrets under **Settings → Secrets and variables → Actions → New repository secret**:
 
-- **Phone push via ntfy**: `NTFY_TOPIC` = a long random topic name. Install the ntfy app (iOS/Android) and subscribe to the same topic.
-- **Email**: `SMTP_HOST`, `SMTP_PORT` (587), `SMTP_USER`, `SMTP_PASSWORD`, `ALERT_EMAIL_TO`, optionally `ALERT_EMAIL_FROM`. For iCloud use `smtp.mail.me.com` with an app-specific password; for Gmail use `smtp.gmail.com` with an app password.
+- **Email**: `SMTP_USER` = your address and `SMTP_PASSWORD` = an app-specific password. That is all for iCloud, Gmail, Outlook and Yahoo: the server is worked out from the address and alerts go to the same address. For iCloud, create the password at account.apple.com → Sign-In and Security → App-Specific Passwords. For Gmail, use an app password (needs 2-step verification). Other providers: also set `SMTP_HOST` (and `SMTP_PORT` if not 587). `ALERT_EMAIL_TO` sends to a different address.
+- **Phone push via ntfy**: `NTFY_TOPIC` = a long random topic name. Install the ntfy app (iOS/Android) and subscribe to the same topic. Anyone who knows the topic name can read it, so make it hard to guess.
+
+To check the setup: **Actions → update → Run workflow**, tick "Send a test alert", run. The Alerts section of the site shows which channels are on.
 
 Alerts fire on: "sources say" scoops, a move of 7bp or more in next-meeting pricing (`ALERT_PRICING_BP` to change), new rate decisions, and roster changes. The first run only sets baselines.
 

@@ -52,6 +52,7 @@ FEEDS = [
     ("politico_eu", "https://www.politico.eu/section/economy/feed/", "Politico Europe", (), "feed"),
     ("euronews_biz", "https://www.euronews.com/rss?level=vertical&name=business", "Euronews", (), "feed"),
     ("centralbanking", "https://www.centralbanking.com/feeds/rss/category/central-banks", "Central Banking", (), "feed"),
+    ("sky_business", "https://feeds.skynews.com/feeds/rss/business.xml", "Sky News", (), "feed"),
 ]
 
 BING_QUERIES = [
@@ -87,6 +88,7 @@ OUTLETS = {
     "thetimes.co.uk": "The Times", "independent.co.uk": "The Independent", "irishtimes.com": "The Irish Times",
     "rte.ie": "RTE", "dw.com": "DW", "lemonde.fr": "Le Monde", "elpais.com": "El País",
     "investing.com": "Investing.com", "finance.yahoo.com": "Yahoo Finance", "yahoo.com": "Yahoo Finance",
+    "news.sky.com": "Sky News", "nbcnews.com": "NBC News", "usatoday.com": "USA TODAY", "cbsnews.com": "CBS News",
 }
 MAJOR = {"Reuters", "Bloomberg", "Financial Times", "WSJ", "MNI", "CNBC", "MarketWatch", "AP",
          "New York Times", "The Guardian", "BBC", "Politico Europe", "The Economist", "Handelsblatt",

@@ -29,7 +29,7 @@ def _timed(meta, name, fn, *a, **kw):
         return None
 
 
-def main(force: bool = False) -> int:
+def main(force: bool = False, test_alert: bool = False) -> int:
     http = Http(min_interval=1.0)
     now = now_utc()
     meta = {"run_started": iso(now), "modules": {}}
@@ -74,6 +74,15 @@ def main(force: bool = False) -> int:
     delivery = alerts.deliver(new_alerts) if new_alerts else {}
     alerts.log(new_alerts, delivery)
     meta["modules"].setdefault("alerts", {})["sent"] = len(new_alerts)
+    if test_alert:
+        # manual check that the phone and email channels work; not logged as an alert
+        res = alerts.deliver([{
+            "bank": "fed", "type": "test", "title": "CB Tracker test alert",
+            "body": "Alerts are set up. You will hear from the tracker when next-meeting pricing moves 7bp or more, "
+                    "a rate decision lands, a committee seat changes or a sources-say story breaks.",
+            "url": alerts.SITE_URL or None}])
+        meta["modules"]["alerts"]["test"] = res
+        print("test alert:", res)
 
     # ---------------- write
     for b, v in banks.items():
@@ -102,5 +111,6 @@ def main(force: bool = False) -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--test-alert", action="store_true")
     args = ap.parse_args()
-    raise SystemExit(main(force=args.force))
+    raise SystemExit(main(force=args.force, test_alert=args.test_alert))

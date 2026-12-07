@@ -107,6 +107,26 @@ def detect(banks: dict, news: dict) -> list[dict]:
     return final
 
 
+SMTP_BY_DOMAIN = {
+    "icloud.com": "smtp.mail.me.com", "me.com": "smtp.mail.me.com", "mac.com": "smtp.mail.me.com",
+    "gmail.com": "smtp.gmail.com", "googlemail.com": "smtp.gmail.com",
+    "outlook.com": "smtp-mail.outlook.com", "hotmail.com": "smtp-mail.outlook.com", "live.com": "smtp-mail.outlook.com",
+    "yahoo.com": "smtp.mail.yahoo.com",
+}
+
+
+def email_settings() -> tuple[str | None, str | None]:
+    """(SMTP host, recipient). Only SMTP_USER and SMTP_PASSWORD are required: the
+    server follows from the address for iCloud, Gmail, Outlook and Yahoo, and the
+    alerts go to that same address unless ALERT_EMAIL_TO says otherwise."""
+    user = (os.environ.get("SMTP_USER") or "").strip()
+    host = (os.environ.get("SMTP_HOST") or "").strip() or SMTP_BY_DOMAIN.get(user.rpartition("@")[2].lower())
+    to = (os.environ.get("ALERT_EMAIL_TO") or "").strip() or user or None
+    if not (host and to and (user or os.environ.get("SMTP_HOST"))):
+        return None, None
+    return host, to
+
+
 def deliver(alerts: list[dict]) -> dict:
     res = {"ntfy": None, "email": None}
     if not alerts:
@@ -127,7 +147,7 @@ def deliver(alerts: list[dict]) -> dict:
             except requests.RequestException:
                 pass
         res["ntfy"] = ok
-    host, to = os.environ.get("SMTP_HOST"), os.environ.get("ALERT_EMAIL_TO")
+    host, to = email_settings()
     if host and to:
         try:
             msg = EmailMessage()
@@ -140,7 +160,7 @@ def deliver(alerts: list[dict]) -> dict:
             if SITE_URL:
                 lines.append(f"\nTracker: {SITE_URL}")
             msg.set_content("\n\n".join(lines))
-            port = int(os.environ.get("SMTP_PORT", "587"))
+            port = int(os.environ.get("SMTP_PORT") or "587")
             with smtplib.SMTP(host, port, timeout=30) as s:
                 s.starttls()
                 if os.environ.get("SMTP_USER"):
@@ -160,5 +180,5 @@ def log(alerts: list[dict], delivery: dict) -> None:
         hist["alerts"].insert(0, {**{k: a.get(k) for k in ("bank", "type", "title", "body", "url")}, "time": ts,
                                   "delivered": {k: bool(v) for k, v in delivery.items()}})
     hist["alerts"] = hist["alerts"][:200]
-    hist["channels"] = {"ntfy": bool(os.environ.get("NTFY_TOPIC")), "email": bool(os.environ.get("SMTP_HOST") and os.environ.get("ALERT_EMAIL_TO"))}
+    hist["channels"] = {"ntfy": bool(os.environ.get("NTFY_TOPIC")), "email": bool(email_settings()[0])}
     save_json(path, hist)

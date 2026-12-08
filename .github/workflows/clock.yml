@@ -1,0 +1,40 @@
+name: clock
+# GitHub's own cron is best-effort and on this repo it fires only a few times a day.
+# This job is the reliable clock: it starts an update every 30 minutes for ~5.5 hours,
+# then starts a fresh copy of itself. The hourly schedule only restarts the chain if
+# it ever breaks; the concurrency group keeps a single chain running.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/clock.yml"]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start an update every 30 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for i in $(seq 1 11); do
+            gh workflow run update.yml -R "$REPO" --ref main || echo "dispatch failed, will retry next tick"
+            sleep 1800
+          done
+      - name: Hand over to a fresh clock
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run clock.yml -R "${{ github.repository }}" --ref main

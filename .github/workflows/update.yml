@@ -77,6 +77,9 @@ jobs:
           cp -r site/. _site/
           cp data/*.json _site/data/
           touch _site/.nojekyll
+          # stamp asset links with the commit so browsers fetch new code right after a deploy
+          V=$(git rev-parse --short HEAD)
+          sed -i "s#assets/app.css\"#assets/app.css?v=$V\"#; s#assets/app.js\"#assets/app.js?v=$V\"#" _site/*.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

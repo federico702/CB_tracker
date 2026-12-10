@@ -200,7 +200,7 @@ svg.roundtable { display: block; width: 100%; height: auto; }
 .tone { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; color: var(--ink-2); }
 .meta .tone { margin-left: 6px; }
 .tone i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-.months { display: grid; grid-template-columns: repeat(12, 1fr); gap: 3px; margin-top: 4px; }
+.months { display: grid; grid-template-columns: repeat(auto-fit, minmax(30px, 1fr)); gap: 3px; margin-top: 4px; }
 .months span { font-size: 10.5px; text-align: center; padding: 3px 0; border-radius: 3px; background: var(--rule); color: var(--ink-2); }
 .months span.on { background: var(--ink); color: var(--surface); }
 .months span.now { outline: 2px solid var(--accent); outline-offset: 1px; }

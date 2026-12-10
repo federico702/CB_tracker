@@ -467,10 +467,12 @@
     if (m.seat || m.since || m.term_end) body.append(tb);
     // votes
     if (BANK === "ecb") {
-      const vb = el("div", { class: "mp-block" }, el("h4", { text: "Voting rights this year" }));
+      const vb = el("div", { class: "mp-block" }, el("h4", { text: "Votes at this year's policy meetings" }));
       if (m.vote_months) {
-        const now = new Date().getUTCMonth();
-        vb.append(el("div", { class: "months" }, ...MONTHS.map((mo, i) => el("span", { class: (m.vote_months[i] ? "on" : "") + (i === now ? " now" : ""), title: `${mo}: ${m.vote_months[i] ? "votes" : "no vote"}`, text: mo[0] }))));
+        const today = new Date().toISOString().slice(0, 10);
+        const ms = ecbMeetings(state.data[BANK]);
+        const nextD = (ms.find((x) => x.date >= today) || {}).date;
+        vb.append(el("div", { class: "months" }, ...ms.map((x) => el("span", { class: (m.vote_months[x.month] ? "on" : "") + (x.date === nextD ? " now" : ""), title: `${fmtDay(x.date)}: ${m.vote_months[x.month] ? "votes" : "no vote"}`, text: MONTHS[x.month].slice(0, 3) }))));
       }
       vb.append(el("div", { class: "faint", style: "font-size:12px;margin-top:6px", text: "The ECB does not publish individual votes, so stance rests on public statements." }));
       body.append(vb);
@@ -500,19 +502,28 @@
     pane.replaceChildren(head, body);
   }
 
+  // the monetary policy meetings of this year (rotation is monthly, but only these months matter)
+  function ecbMeetings(b) {
+    const y = String(new Date().getUTCFullYear());
+    const ds = [...(b.decisions || []).map((d) => d.date), ...(b.calendar || []).map((c) => c.date)]
+      .filter((d) => d && d.startsWith(y));
+    return [...new Set(ds)].sort().map((d) => ({ date: d, month: +d.slice(5, 7) - 1 }));
+  }
   function renderVotesBlock(b) {
     const host = $("#votes");
     if (BANK === "ecb") {
       const rot = b.members.filter((m) => m.seat === "ncb");
-      const now = new Date().getUTCMonth();
+      const today = new Date().toISOString().slice(0, 10);
+      const ms = ecbMeetings(b);
+      const nextD = (ms.find((x) => x.date >= today) || {}).date;
       const tbl = el("table", { class: "matrix" },
-        el("thead", {}, el("tr", {}, el("th", { text: "NCB governor" }), ...MONTHS.map((mo, i) => el("th", { text: mo, style: i === now ? `color:${css("--ink")}` : "" })))),
+        el("thead", {}, el("tr", {}, el("th", { text: "NCB governor" }), ...ms.map((x) => el("th", { text: fmtDay(x.date, false), style: x.date === nextD ? `color:${css("--ink")}` : (x.date < today ? `color:${css("--ink-3")}` : "") })))),
         el("tbody", {}, ...rot.map((m) => el("tr", {},
           el("td", {}, el("button", { class: "linklike", style: "all:unset;cursor:pointer", onclick: () => selectMember(m.id), text: `${m.name} (${m.country || ""})` })),
-          ...MONTHS.map((mo, i) => el("td", { title: `${mo}: ${m.vote_months && m.vote_months[i] ? "votes" : "no vote"}` },
-            el("span", { class: "vm " + (m.vote_months && m.vote_months[i] ? "for" : "nv") })))))));
-      host.replaceChildren(el("div", { class: "section-head" }, el("div", {}, el("h3", { text: `Voting rotation, ${new Date().getUTCFullYear()}` }),
-        el("p", { text: "Executive Board members vote at every meeting. Governors of the five largest economies share four votes and the other sixteen share eleven, rotating monthly (grey dot = votes that month)." }))),
+          ...ms.map((x) => { const v = m.vote_months && m.vote_months[x.month]; return el("td", { title: `${fmtDay(x.date)}: ${v ? "votes" : "no vote"}` },
+            el("span", { class: "vm " + (v ? "for" : "nv") })); })))));
+      host.replaceChildren(el("div", { class: "section-head" }, el("div", {}, el("h3", { text: `Voting rotation at ${new Date().getUTCFullYear()} policy meetings` }),
+        el("p", { text: "Executive Board members vote at every meeting. Governors of the five largest economies share four votes and the other sixteen share eleven. The rotation runs monthly, so only the months with a monetary policy meeting are shown (grey dot = votes at that meeting)." }))),
         el("div", { class: "panel", style: "overflow-x:auto;padding:4px 12px 10px" }, tbl),
         el("div", { class: "source-line" }, "Source: ", el("a", { href: "https://www.ecb.europa.eu/ecb/decisions/govc/html/votingrights.en.html", target: "_blank", rel: "noopener", text: "ECB, rotation of voting rights" })));
       return;

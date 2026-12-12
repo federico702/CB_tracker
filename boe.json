@@ -1,0 +1,2791 @@
+{
+ "bank": "boe",
+ "name": "Bank of England",
+ "updated": "2026-12-12T18:11:50Z",
+ "policy": {
+  "label": "4.00%",
+  "rate": 4.0,
+  "instrument": "Bank Rate",
+  "last_decision": {
+   "date": "2026-11-05",
+   "action": "hike",
+   "rate": 4.0,
+   "prev_rate": 3.75,
+   "move_bp": 25,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    }
+   ]
+  },
+  "next_meeting": {
+   "date": "2026-12-17",
+   "mpr": false
+  }
+ },
+ "voting": {
+  "note": "All nine MPC members vote at every meeting; individual votes are published with the minutes."
+ },
+ "implied": {
+  "source": "centralbank.watch",
+  "source_url": "https://centralbank.watch/bank-of-england/",
+  "license": "CC BY 4.0",
+  "compare_url": "https://rateprobability.com/boe",
+  "as_of": "2026-12-11",
+  "fetched": "2026-12-12T18:11:53Z",
+  "current": 4.0,
+  "headline": "Markets price 64 bp of tightening in total — about 2.6 hikes — across the next 9 meetings.",
+  "total_bp": 64.0,
+  "meetings": [
+   {
+    "date": "2026-12-17",
+    "move_prob": 75.4,
+    "move_bp": 18.8,
+    "direction": "hike",
+    "level": 4.19,
+    "p_higher": 75.4,
+    "p_same": 24.7,
+    "p_lower": 0.0,
+    "vs_current_bp": 19.0
+   },
+   {
+    "date": "2027-02-04",
+    "move_prob": 59.4,
+    "move_bp": 14.8,
+    "direction": "hike",
+    "level": 4.34,
+    "p_higher": 90.0,
+    "p_same": 10.0,
+    "p_lower": 0.0,
+    "vs_current_bp": 34.0
+   },
+   {
+    "date": "2027-03-18",
+    "move_prob": 44.3,
+    "move_bp": 11.1,
+    "direction": "hike",
+    "level": 4.45,
+    "p_higher": 94.4,
+    "p_same": 5.6,
+    "p_lower": 0.0,
+    "vs_current_bp": 45.0
+   },
+   {
+    "date": "2027-04-29",
+    "move_prob": 47.6,
+    "move_bp": 11.9,
+    "direction": "hike",
+    "level": 4.57,
+    "p_higher": 97.1,
+    "p_same": 2.9,
+    "p_lower": 0.0,
+    "vs_current_bp": 57.0
+   },
+   {
+    "date": "2027-06-17",
+    "move_prob": 32.7,
+    "move_bp": 8.2,
+    "direction": "hike",
+    "level": 4.65,
+    "p_higher": 98.0,
+    "p_same": 2.0,
+    "p_lower": 0.0,
+    "vs_current_bp": 65.0
+   },
+   {
+    "date": "2027-07-29",
+    "move_prob": 13.3,
+    "move_bp": 3.3,
+    "direction": "hike",
+    "level": 4.68,
+    "p_higher": 98.3,
+    "p_same": 1.7,
+    "p_lower": 0.0,
+    "vs_current_bp": 68.0
+   },
+   {
+    "date": "2027-09-16",
+    "move_prob": 2.0,
+    "move_bp": 0.5,
+    "direction": "hold",
+    "level": 4.69,
+    "p_higher": 98.3,
+    "p_same": 1.7,
+    "p_lower": 0.0,
+    "vs_current_bp": 69.0
+   },
+   {
+    "date": "2027-11-04",
+    "move_prob": 2.3,
+    "move_bp": 0.6,
+    "direction": "hike",
+    "level": 4.69,
+    "p_higher": 98.4,
+    "p_same": 1.6,
+    "p_lower": 0.0,
+    "vs_current_bp": 69.0
+   },
+   {
+    "date": "2027-12-16",
+    "move_prob": 21.7,
+    "move_bp": -5.4,
+    "direction": "cut",
+    "level": 4.64,
+    "p_higher": 95.9,
+    "p_same": 3.7,
+    "p_lower": 0.4,
+    "vs_current_bp": 64.0
+   }
+  ],
+  "paths": {
+   "today": [
+    {
+     "date": "2026-12-17",
+     "rate": 4.1884,
+     "lower": 4.0806,
+     "upper": 4.2961,
+     "mean_change_bp": 18.8,
+     "modal_change_bp": 25.0,
+     "modal_prob": 75.4
+    },
+    {
+     "date": "2027-02-04",
+     "rate": 4.3368,
+     "lower": 4.1735,
+     "upper": 4.5002,
+     "mean_change_bp": 33.7,
+     "modal_change_bp": 25.0,
+     "modal_prob": 45.2
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 4.4477,
+     "lower": 4.2425,
+     "upper": 4.6529,
+     "mean_change_bp": 44.8,
+     "modal_change_bp": 50.0,
+     "modal_prob": 45.0
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 4.5667,
+     "lower": 4.3265,
+     "upper": 4.8069,
+     "mean_change_bp": 56.7,
+     "modal_change_bp": 50.0,
+     "modal_prob": 37.7
+    },
+    {
+     "date": "2027-06-17",
+     "rate": 4.6485,
+     "lower": 4.3812,
+     "upper": 4.9158,
+     "mean_change_bp": 64.9,
+     "modal_change_bp": 75.0,
+     "modal_prob": 33.7
+    },
+    {
+     "date": "2027-07-29",
+     "rate": 4.6818,
+     "lower": 4.4013,
+     "upper": 4.9622,
+     "mean_change_bp": 68.2,
+     "modal_change_bp": 75.0,
+     "modal_prob": 33.4
+    },
+    {
+     "date": "2027-09-16",
+     "rate": 4.6867,
+     "lower": 4.4041,
+     "upper": 4.9694,
+     "mean_change_bp": 68.7,
+     "modal_change_bp": 75.0,
+     "modal_prob": 33.3
+    },
+    {
+     "date": "2027-11-04",
+     "rate": 4.6924,
+     "lower": 4.4073,
+     "upper": 4.9775,
+     "mean_change_bp": 69.2,
+     "modal_change_bp": 75.0,
+     "modal_prob": 33.2
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 4.6382,
+     "lower": 4.3351,
+     "upper": 4.9413,
+     "mean_change_bp": 63.8,
+     "modal_change_bp": 75.0,
+     "modal_prob": 30.3
+    }
+   ],
+   "one_week": [
+    {
+     "date": "2026-12-17",
+     "rate": 4.2047,
+     "lower": 4.1084,
+     "upper": 4.301,
+     "mean_change_bp": 20.5,
+     "modal_change_bp": 25.0,
+     "modal_prob": 81.9
+    },
+    {
+     "date": "2027-02-04",
+     "rate": 4.3685,
+     "lower": 4.2155,
+     "upper": 4.5214,
+     "mean_change_bp": 36.8,
+     "modal_change_bp": 50.0,
+     "modal_prob": 53.6
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 4.5212,
+     "lower": 4.3256,
+     "upper": 4.7167,
+     "mean_change_bp": 52.1,
+     "modal_change_bp": 50.0,
+     "modal_prob": 45.4
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 4.6636,
+     "lower": 4.4322,
+     "upper": 4.8951,
+     "mean_change_bp": 66.4,
+     "modal_change_bp": 75.0,
+     "modal_prob": 40.0
+    },
+    {
+     "date": "2027-06-17",
+     "rate": 4.7551,
+     "lower": 4.4942,
+     "upper": 5.016,
+     "mean_change_bp": 75.5,
+     "modal_change_bp": 75.0,
+     "modal_prob": 36.5
+    },
+    {
+     "date": "2027-07-29",
+     "rate": 4.8447,
+     "lower": 4.5576,
+     "upper": 5.1318,
+     "mean_change_bp": 84.5,
+     "modal_change_bp": 75.0,
+     "modal_prob": 31.7
+    },
+    {
+     "date": "2027-09-16",
+     "rate": 4.8745,
+     "lower": 4.5762,
+     "upper": 5.1729,
+     "mean_change_bp": 87.5,
+     "modal_change_bp": 100.0,
+     "modal_prob": 30.3
+    },
+    {
+     "date": "2027-11-04",
+     "rate": 4.8864,
+     "lower": 4.5834,
+     "upper": 5.1895,
+     "mean_change_bp": 88.6,
+     "modal_change_bp": 100.0,
+     "modal_prob": 30.2
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 4.8699,
+     "lower": 4.5609,
+     "upper": 5.179,
+     "mean_change_bp": 87.0,
+     "modal_change_bp": 100.0,
+     "modal_prob": 29.3
+    }
+   ],
+   "four_week": [
+    {
+     "date": "2026-12-17",
+     "rate": 4.1907,
+     "lower": 4.0844,
+     "upper": 4.2971,
+     "mean_change_bp": 19.1,
+     "modal_change_bp": 25.0,
+     "modal_prob": 76.3
+    },
+    {
+     "date": "2027-02-04",
+     "rate": 4.3826,
+     "lower": 4.2328,
+     "upper": 4.5325,
+     "mean_change_bp": 38.3,
+     "modal_change_bp": 50.0,
+     "modal_prob": 58.6
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 4.532,
+     "lower": 4.3383,
+     "upper": 4.7256,
+     "mean_change_bp": 53.2,
+     "modal_change_bp": 50.0,
+     "modal_prob": 45.0
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 4.6812,
+     "lower": 4.452,
+     "upper": 4.9103,
+     "mean_change_bp": 68.1,
+     "modal_change_bp": 75.0,
+     "modal_prob": 41.0
+    },
+    {
+     "date": "2027-06-17",
+     "rate": 4.7676,
+     "lower": 4.5094,
+     "upper": 5.0258,
+     "mean_change_bp": 76.8,
+     "modal_change_bp": 75.0,
+     "modal_prob": 36.8
+    },
+    {
+     "date": "2027-07-29",
+     "rate": 4.8563,
+     "lower": 4.5718,
+     "upper": 5.1409,
+     "mean_change_bp": 85.6,
+     "modal_change_bp": 75.0,
+     "modal_prob": 31.4
+    },
+    {
+     "date": "2027-09-16",
+     "rate": 4.8962,
+     "lower": 4.5973,
+     "upper": 5.1951,
+     "mean_change_bp": 89.6,
+     "modal_change_bp": 100.0,
+     "modal_prob": 31.1
+    },
+    {
+     "date": "2027-11-04",
+     "rate": 4.9145,
+     "lower": 4.6086,
+     "upper": 5.2205,
+     "mean_change_bp": 91.5,
+     "modal_change_bp": 100.0,
+     "modal_prob": 30.9
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 4.9121,
+     "lower": 4.6052,
+     "upper": 5.219,
+     "mean_change_bp": 91.2,
+     "modal_change_bp": 100.0,
+     "modal_prob": 30.8
+    }
+   ]
+  },
+  "next_meeting_history": [
+   {
+    "as_of": "2026-12-04",
+    "meeting": "2026-12-17",
+    "move_bp": 20.4,
+    "level": 4.2
+   },
+   {
+    "as_of": "2026-12-07",
+    "meeting": "2026-12-17",
+    "move_bp": 20.8,
+    "level": 4.21
+   },
+   {
+    "as_of": "2026-12-08",
+    "meeting": "2026-12-17",
+    "move_bp": 20.8,
+    "level": 4.21
+   },
+   {
+    "as_of": "2026-12-09",
+    "meeting": "2026-12-17",
+    "move_bp": 20.9,
+    "level": 4.21
+   },
+   {
+    "as_of": "2026-12-10",
+    "meeting": "2026-12-17",
+    "move_bp": 21.5,
+    "level": 4.21
+   },
+   {
+    "as_of": "2026-12-11",
+    "meeting": "2026-12-17",
+    "move_bp": 18.8,
+    "level": 4.19
+   }
+  ]
+ },
+ "members": [
+  {
+   "id": "boe-bailey",
+   "name": "Andrew Bailey",
+   "surname": "Bailey",
+   "aliases": [
+    "Andrew Bailey",
+    "Governor Bailey"
+   ],
+   "ambiguous": true,
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Governor",
+   "since": "2020-03-16",
+   "term_end": "2028-03-15",
+   "stance": 0.0,
+   "blurb": "Swing vote at the centre of the committee: held through the summer, then backed the November 2026 hike. Markets price another hike on 17 Dec while many economists expect a pause, so his signal is the one to watch.",
+   "notes": [],
+   "official_role": "Governor, Bank of England",
+   "url": "https://www.bankofengland.co.uk/about/people/andrew-bailey/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-12-07T09:15:00Z",
+     "kind": "speech",
+     "title": "Modernising UK financial markets: from experimentation to adoption",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+     "venue": "Given at UK Policy Series: The Roadmap to Tokenised Markets",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-18T15:00:00Z",
+     "kind": "speech",
+     "title": "The UK’s regional growth: unlocking the economy’s full potential",
+     "url": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-the-annual-institute-of-economic-development-conference-london",
+     "venue": "Given at Institute of Economic Development Conference",
+     "tone": {
+      "score": 0.373,
+      "hawk": 3.5,
+      "dove": 1.6,
+      "hits": 4,
+      "policy_terms": 9
+     }
+    },
+    {
+     "date": "2026-11-09T17:25:00Z",
+     "kind": "speech",
+     "title": "Central Bank independence in today’s world",
+     "url": "https://www.bankofengland.co.uk/speech/2026/november/andrew-bailey-speech-at-swiss-institute-international-studies-lecture-series",
+     "venue": "Given at the SIAF Lecture Series, Zurich University",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 1.4,
+      "hits": 3,
+      "policy_terms": 9
+     }
+    },
+    {
+     "date": "2026-10-08T12:15:00Z",
+     "kind": "speech",
+     "title": "Financial resilience in an age of repeated shocks",
+     "url": "https://www.bankofengland.co.uk/speech/2026/october/andrew-bailey-speech-at-the-istanbul-economic-forum-central-bank-of-the-republic-of-turkey-istanbul",
+     "venue": "Given at the Central Bank of Turkey, İstanbul Economic Forum",
+     "tone": {
+      "score": -0.726,
+      "hawk": 1.0,
+      "dove": 6.3,
+      "hits": 7,
+      "policy_terms": 16
+     }
+    },
+    {
+     "date": "2026-09-04T08:50:00Z",
+     "kind": "speech",
+     "title": "The institutional form of independent central banks: from history to contemporary challenges",
+     "url": "https://www.bankofengland.co.uk/speech/2026/september/andrew-bailey-keynote-speech-at-lse-trium-anniversary-conference",
+     "venue": "Given at LSE TRIUM Anniversary Conference",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 5,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-07-15T09:00:00Z",
+     "kind": "speech",
+     "title": "The role of research in Prudential Regulation",
+     "url": "https://www.bankofengland.co.uk/speech/2026/july/david-bailey-speech-at-the-international-finance-and-banking-society-conference",
+     "venue": "Given at IFABS 2026 London",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-07-14T20:00:00Z",
+     "kind": "speech",
+     "title": "Growth and regulation",
+     "url": "https://www.bankofengland.co.uk/speech/2026/july/andrew-bailey-speech-at-manison-house",
+     "venue": "Given at The Financial and Professional Services Dinner, Mansion House",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 4,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-05-29T09:10:00Z",
+     "kind": "speech",
+     "title": "Remaining anchored: Monetary Policy in an unpredictable world",
+     "url": "https://www.bankofengland.co.uk/speech/2026/may/andrew-bailey-speech-at-the-reykjavik-2026-economic-conference",
+     "venue": "Given at the Reykjavík Economic Conference 2026, Iceland",
+     "tone": {
+      "score": 0.391,
+      "hawk": 11.2,
+      "dove": 4.9,
+      "hits": 16,
+      "policy_terms": 93
+     }
+    },
+    {
+     "date": "2026-05-21T15:00:00Z",
+     "kind": "speech",
+     "title": "Can AI make cutlery?",
+     "url": "https://www.bankofengland.co.uk/speech/2026/may/andrew-bailey-speech-at-cutlers-feast-sheffield",
+     "venue": "Given at the 389th Cutlers’ Feast, Cutlers’ Hall, Sheffield",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-04-28T10:45:00Z",
+     "kind": "speech",
+     "title": "Building a banking regime for the future",
+     "url": "https://www.bankofengland.co.uk/speech/2026/april/david-bailey-speech-jp-morgan-uk-banks-asset-and-liability-mgmt-conference",
+     "venue": "Given at JPM UK Banks ALM Conference",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "BofA Sees 5-4 Bank of England Rate Hike Next Week, With Bailey as Tiebreaker",
+     "url": "https://finance.biggo.com/news/916c2652-5b44-459a-ad05-88d697e5ed0f",
+     "source": "finance.biggo",
+     "published": "2026-12-10T19:35:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Modernising UK financial markets: from experimentation to adoption − speech by Andrew Bailey",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/andrew-bailey-speech-at-joint-fca-and-boe-event-at-bloomberg",
+     "source": "Bank of England",
+     "published": "2026-12-07T09:15:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Andrew Bailey: The City must drive a digital market revolution",
+     "url": "https://www.msn.com/en-gb/technology/tech-companies/andrew-bailey-the-city-must-drive-a-digital-market-revolution/ar-AA2j1ybl",
+     "source": "City A.M.",
+     "published": "2026-12-07T03:11:05Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Andrew Bailey: The City must drive a digital market revolution",
+     "url": "https://www.cityam.com/andrew-bailey-the-city-must-drive-a-digital-market-revolution/",
+     "source": "City AM",
+     "published": "2026-12-07T03:11:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+     "url": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
+     "source": "investingLive",
+     "published": "2026-12-07T02:36:35Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Bank of England’s Andrew Bailey to speak on tokenized markets",
+     "url": "https://cryptobriefing.com/bank-of-england-bailey-tokenized-markets-speech/",
+     "source": "Crypto Briefing",
+     "published": "2026-12-07T01:25:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
+     "url": "https://www.poundsterlinglive.com/economics/23951-bank-of-england-december-rate-rise-not-formality-bailey-treasury-committee",
+     "source": "Pound Sterling LIVE",
+     "published": "2026-11-27T04:30:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "Lenders may pass on UK bank tax hike to customers - BoE's Bailey",
+     "url": "https://shareprices.com/news/lenders-may-pass-on-uk-bank-tax-hike-to-customers-boes-bailey-0ou2399dadlg61i/",
+     "source": "Buy",
+     "published": "2026-11-27T00:26:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": -0.097,
+    "scale": -0.19,
+    "n": 5
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "for",
+     "action": "cut",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "for",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 84.3,
+    "days_left": 459
+   }
+  },
+  {
+   "id": "boe-breeden",
+   "name": "Sarah Breeden",
+   "surname": "Breeden",
+   "aliases": [],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Financial Stability",
+   "since": "2023-11-01",
+   "term_end": "2028-10-31",
+   "stance": -0.5,
+   "blurb": "Voted for cuts in Nov 2025 and Feb 2026, before the energy shock fed through. Now says a December hike is in play but not assured, and focuses on how far the Iran energy shock spills into wider prices.",
+   "notes": [],
+   "official_role": "Deputy Governor, Financial Stability",
+   "url": "https://www.bankofengland.co.uk/about/people/sarah-breeden/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-12-01T13:00:00Z",
+     "kind": "speech",
+     "title": "Sparks catching and damp squibs: where could we be really wrong?",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
+     "venue": "Given at the Society of Professional Economists Annual Conference",
+     "tone": {
+      "score": -0.2,
+      "hawk": 11.2,
+      "dove": 16.8,
+      "hits": 28,
+      "policy_terms": 84
+     }
+    },
+    {
+     "date": "2026-06-30T10:40:00Z",
+     "kind": "speech",
+     "title": "Agents of change",
+     "url": "https://www.bankofengland.co.uk/speech/2026/june/sarah-breeden-panel-at-the-european-central-bank-forum-on-central-banking-2026",
+     "venue": "Given at ECB Sintra Forum",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-05-19T08:10:00Z",
+     "kind": "speech",
+     "title": "Modernising money and markets",
+     "url": "https://www.bankofengland.co.uk/speech/2026/may/sarah-breeden-speech-at-city-week-the-future-of-money-in-a-digital-world",
+     "venue": "Given at City Week 2026, London",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Bank of England’s Breeden calls for large-scale tokenization",
+     "url": "https://cryptobriefing.com/bank-of-england-breeden-tokenization-scale/",
+     "source": "Crypto Briefing",
+     "published": "2026-12-07T03:14:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "BoE's Breeden: We've seen a lot of downside news on inflation since the November forecast",
+     "url": "https://investinglive.com/central-banks/boe-s-breeden-we-ve-seen-a-lot-of-downside-news-on-inflation-since-the-november-forecast/",
+     "source": "investingLive",
+     "published": "2026-12-01T13:47:12Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden",
+     "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
+     "source": "Bank of England",
+     "published": "2026-12-01T13:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Bank of England’s Breeden warns second rate hike is in play",
+     "url": "https://www.msn.com/en-gb/money/economy/bank-of-england-s-breeden-warns-second-rate-hike-is-in-play/ar-AA2iDwFR",
+     "source": "City A.M.",
+     "published": "2026-12-01T06:07:29Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Bank of England’s Breeden warns second rate hike is ‘in play’",
+     "url": "https://www.cityam.com/bank-of-englands-breeden-warns-second-rate-hike-is-in-play/",
+     "source": "City AM",
+     "published": "2026-12-01T06:07:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed",
+     "url": "https://www.wsj.com/world/uk/boes-breeden-says-another-rate-rise-isnt-assured-7b75ea4c",
+     "source": "WSJ",
+     "published": "2026-12-01T05:56:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "BOE's Breeden Says Another Rate Rise Isn't Assured",
+     "url": "https://www.marketscreener.com/news/boe-s-breeden-says-another-rate-rise-isn-t-assured-ce7851dfdf89fe2d",
+     "source": "MarketScreener",
+     "published": "2026-12-01T05:37:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "Bank of England's Breeden says a December rate hike is 'in play' but not assured",
+     "url": "https://finance.yahoo.com/economy/policy/articles/bank-englands-breeden-says-december-132712663.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-01T05:26:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.198,
+    "scale": 0.4,
+    "n": 6
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.50%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "for",
+     "action": "cut",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "for",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 62.3,
+    "days_left": 689
+   }
+  },
+  {
+   "id": "boe-dhingra",
+   "name": "Swati Dhingra",
+   "surname": "Dhingra",
+   "aliases": [],
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2022-08-09",
+   "term_end": "2028-08-08",
+   "stance": -1.5,
+   "blurb": "Long-standing dove: dissented for cuts through 2025 and as late as Feb 2026. Went along with the November hike but is the likeliest vote against further tightening.",
+   "notes": [],
+   "official_role": "External member, Monetary Policy Committee",
+   "url": "https://www.bankofengland.co.uk/about/people/swati-dhingra/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-06-24T15:00:00Z",
+     "kind": "speech",
+     "title": "Running on empty: Climate risks and the fragility of global energy and food supply chains",
+     "url": "https://www.bankofengland.co.uk/speech/2026/june/swati-dhingra-panel-at-the-world-resources-institute-workshop",
+     "venue": "Given at the World Resources Institute, London",
+     "tone": {
+      "score": 0.037,
+      "hawk": 14.0,
+      "dove": 13.0,
+      "hits": 24,
+      "policy_terms": 141
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Dhingra, BoE: Disinflasi Berada di Jalur yang Tepat, Mempertanyakan Suku Bunga Tinggi",
+     "url": "https://valbury.co.id/dhingra-boe-disinflasi-berada-di-jalur-yang-tepat-mempertanyakan-suku-bunga-tinggi/",
+     "source": "valbury",
+     "published": "2026-11-25T07:27:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Pejabat BoE Dhingra Melihat Disinflasi Berada di Jalur yang Tepat, Mempertanyakan Suku Bunga Tinggi",
+     "url": "https://www.fxstreet-id.com/news/dhingra-boe-disinflasi-berada-di-jalur-yang-tepat-mempertanyakan-suku-bunga-tinggi-202611251527",
+     "source": "FXStreet",
+     "published": "2026-11-25T07:27:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Dove",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.50%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "for",
+     "action": "cut",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "for",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "4.00%"
+    }
+   ],
+   "term": {
+    "pct": 72.4,
+    "days_left": 605
+   }
+  },
+  {
+   "id": "boe-greene",
+   "name": "Megan Greene",
+   "surname": "Greene",
+   "aliases": [
+    "Megan Greene"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2023-07-05",
+   "term_end": "2029-07-04",
+   "stance": 1.5,
+   "blurb": "Dissented for a hike in June, July and September 2026 and now says the Bank is behind the curve unless the war ends; flags wage risks.",
+   "notes": [
+    "Reappointed to Jul 2029"
+   ],
+   "official_role": "External member, Monetary Policy Committee",
+   "url": "https://www.bankofengland.co.uk/about/people/megan-greene/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-10-20T17:00:00Z",
+     "kind": "speech",
+     "title": "Learning about earnings: Can we rely on labour market slack to mitigate the latest supply shock?",
+     "url": "https://www.bankofengland.co.uk/speech/2026/october/megan-greene-speech-at-lse-economics-society-london",
+     "venue": "Given at London School of Economics",
+     "tone": {
+      "score": -0.125,
+      "hawk": 25.8,
+      "dove": 33.2,
+      "hits": 66,
+      "policy_terms": 51
+     }
+    },
+    {
+     "date": "2026-06-02T15:00:00Z",
+     "kind": "speech",
+     "title": "Here we go again? Assessing the inflation risks of the recent energy shock",
+     "url": "https://www.bankofengland.co.uk/speech/2026/june/megan-greene-speech-at-university-of-derby-business-school",
+     "venue": "Given at University of Derby Business School",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 3,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Bank of England’s Greene says UK needs faster rate hikes",
+     "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-greene-says-uk-141720581.html",
+     "source": "Yahoo Finance",
+     "published": "2026-11-24T06:17:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "BOE ‘Behind the Curve’ Unless War Miraculously Ends, Greene Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-24/boe-behind-the-curve-unless-war-miraculously-ends-greene-says-mwuqeoej",
+     "source": "Bloomberg",
+     "published": "2026-11-24T05:30:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.172,
+    "scale": 0.34,
+    "n": 3
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.25%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 57.3,
+    "days_left": 935
+   }
+  },
+  {
+   "id": "boe-lombardelli",
+   "name": "Clare Lombardelli",
+   "surname": "Lombardelli",
+   "aliases": [],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Monetary Policy",
+   "since": "2024-07-01",
+   "term_end": "2029-06-30",
+   "stance": 0.5,
+   "blurb": "Dissented against the Aug and Dec 2025 cuts; has voted with the majority in 2026. Sees a greater risk of second-round inflation and says a December rise is in play.",
+   "notes": [],
+   "official_role": "Deputy Governor, Monetary Policy",
+   "url": "https://www.bankofengland.co.uk/about/people/clare-lombardelli/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-11-10T12:30:00Z",
+     "kind": "speech",
+     "title": "The low-gear labour market",
+     "url": "https://www.bankofengland.co.uk/speech/2026/november/clare-lombardelli-speech-at-the-bank-watchers-conference",
+     "venue": "Given at the Bank of England Watchers Conference",
+     "tone": {
+      "score": -0.456,
+      "hawk": 8.0,
+      "dove": 21.4,
+      "hits": 28,
+      "policy_terms": 24
+     }
+    },
+    {
+     "date": "2026-09-24T08:00:00Z",
+     "kind": "speech",
+     "title": "The outlook for inflation",
+     "url": "https://www.bankofengland.co.uk/speech/2026/september/clare-lombardelli-speech-at-the-sixth-biennial-conference-poland",
+     "venue": "Given at the Sixth Biennial Conference on Macroeconomic Policy, Warsaw",
+     "tone": {
+      "score": 0.23,
+      "hawk": 41.5,
+      "dove": 26.0,
+      "hits": 67,
+      "policy_terms": 113
+     }
+    }
+   ],
+   "news": [],
+   "tone": {
+    "score": -0.283,
+    "scale": -0.57,
+    "n": 2
+   },
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.25%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 49.0,
+    "days_left": 931
+   }
+  },
+  {
+   "id": "boe-mann",
+   "name": "Catherine L Mann",
+   "surname": "Mann",
+   "aliases": [
+    "Catherine Mann",
+    "Catherine L. Mann"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2021-09-01",
+   "term_end": "2027-08-31",
+   "stance": 2.0,
+   "blurb": "The committee's most hawkish member: voted for hikes in July and September and for a 50bp move in November. Wants more action and less talk on inflation. Term ends Aug 2027.",
+   "notes": [
+    "Term ends Aug 2027"
+   ],
+   "official_role": "External member, Monetary Policy Committee",
+   "url": "https://www.bankofengland.co.uk/about/people/catherine-mann/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-10-01T12:00:00Z",
+     "kind": "speech",
+     "title": "Financial conditions: what’s priced in?",
+     "url": "https://www.bankofengland.co.uk/speech/2026/october/catherine-mann-nomura-investor-conference",
+     "venue": "Given at the Nomura London Macro Forum",
+     "tone": {
+      "score": 0.318,
+      "hawk": 8.7,
+      "dove": 4.5,
+      "hits": 12,
+      "policy_terms": 153
+     }
+    },
+    {
+     "date": "2026-07-02T14:00:00Z",
+     "kind": "speech",
+     "title": "Mixed signals, research findings, and policy judgements",
+     "url": "https://www.bankofengland.co.uk/speech/2026/july/catherine-l-mann-fireside-chat-at-the-natixis-cib-conference-on-private-debt",
+     "venue": "Given at the Natixis CIB Private Debt Forum",
+     "tone": {
+      "score": 0.558,
+      "hawk": 24.7,
+      "dove": 7.0,
+      "hits": 27,
+      "policy_terms": 170
+     }
+    },
+    {
+     "date": "2026-05-13T14:00:00Z",
+     "kind": "speech",
+     "title": "Old exposures, new actors: implications for monetary policy of the UK’s external imbalances",
+     "url": "https://www.bankofengland.co.uk/speech/2026/may/catherine-l-mann-speech-at-the-london-school-of-economics",
+     "venue": "Given at the London School of Economics and Political Science",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "BOE’s Mann Warns of Persistent Inflation, Signals Hikes Ahead",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/mann-says-boe-needs-more-walking-less-talking-to-halt-inflation",
+     "source": "Bloomberg",
+     "published": "2026-12-02T03:37:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.318,
+    "scale": 0.64,
+    "n": 1
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "hawk",
+     "action": "hike",
+     "detail": "4.25%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.25%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 88.0,
+    "days_left": 262
+   }
+  },
+  {
+   "id": "boe-pill",
+   "name": "Huw Pill",
+   "surname": "Pill",
+   "aliases": [
+    "Huw Pill"
+   ],
+   "ambiguous": true,
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Chief Economist",
+   "since": "2021-09-06",
+   "term_end": "2027-09-05",
+   "stance": 1.5,
+   "blurb": "Voted for a hike at every meeting from April to September 2026 before the committee moved in November. Argues action is needed to protect credibility, though after the hike he said rates are not far from a 'good place'.",
+   "notes": [
+    "Leaves Sep 2027"
+   ],
+   "official_role": "Chief Economist and Executive Director, Monetary Analysis",
+   "url": "https://www.bankofengland.co.uk/about/people/huw-pill/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-09-03T15:00:00Z",
+     "kind": "speech",
+     "title": "Homophones",
+     "url": "https://www.bankofengland.co.uk/speech/2026/september/remarks-at-the-edinburgh-chamber-of-commerce",
+     "venue": "Remarks at the Edinburgh Chamber of Commerce roundtable.",
+     "tone": {
+      "score": 0.109,
+      "hawk": 35.7,
+      "dove": 28.7,
+      "hits": 59,
+      "policy_terms": 211
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "BoE Chief Economist Pill says rates not far from \"good place\"",
+     "url": "https://www.marketscreener.com/news/boe-chief-economist-pill-says-rates-not-far-from-good-place-ce7851d2d180f427",
+     "source": "MarketScreener",
+     "published": "2026-12-06T03:17:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "BoE's Pill urges action to maintain price stability",
+     "url": "https://live.euronext.com/en/financial-news/boes-pill-urges-action-maintain-price-stability",
+     "source": "Euronext Markets Live",
+     "published": "2026-11-23T07:35:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.109,
+    "scale": 0.22,
+    "n": 1
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "hawk",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "hawk",
+     "action": "cut",
+     "detail": "4.25%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.25%"
+    }
+   ],
+   "term": {
+    "pct": 87.8,
+    "days_left": 267
+   }
+  },
+  {
+   "id": "boe-ramsden",
+   "name": "Dave Ramsden",
+   "surname": "Ramsden",
+   "aliases": [
+    "Dave Ramsden",
+    "Sir Dave Ramsden"
+   ],
+   "seat": "internal",
+   "institution": "Bank of England",
+   "role": "Deputy Governor, Markets and Banking",
+   "since": "2017-09-04",
+   "term_end": "2027-09-03",
+   "stance": -1.0,
+   "blurb": "Voted for cuts in Jun 2025, Nov 2025 and Feb 2026; with the majority since the energy shock. Leaves in September 2027.",
+   "notes": [
+    "Leaves Sep 2027"
+   ],
+   "official_role": "Deputy Governor, Markets and Banking",
+   "url": "https://www.bankofengland.co.uk/about/people/david-ramsden/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-09-28T10:00:00Z",
+     "kind": "speech",
+     "title": "Quantitative tightening: the next chapter",
+     "url": "https://www.bankofengland.co.uk/speech/2026/september/dave-ramsden-speech-on-quantitative-tightening",
+     "venue": "Given at the Bank of England, co-hosted by the Money, Macro and Finance Society",
+     "tone": {
+      "score": -0.462,
+      "hawk": 4.9,
+      "dove": 13.3,
+      "hits": 20,
+      "policy_terms": 73
+     }
+    }
+   ],
+   "news": [],
+   "tone": {
+    "score": -0.462,
+    "scale": -0.92,
+    "n": 1
+   },
+   "stance_label": "Leans dove",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.50%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "for",
+     "action": "cut",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "for",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "4.00%"
+    }
+   ],
+   "term": {
+    "pct": 92.7,
+    "days_left": 265
+   }
+  },
+  {
+   "id": "boe-taylor",
+   "name": "Alan Taylor",
+   "surname": "Taylor",
+   "aliases": [
+    "Alan Taylor"
+   ],
+   "ambiguous": true,
+   "seat": "external",
+   "institution": "Bank of England",
+   "role": "External member",
+   "since": "2024-09-02",
+   "term_end": "2027-09-01",
+   "stance": -1.5,
+   "blurb": "Dovish external: voted for faster cuts through 2025 and for a cut in Feb 2026, then with the majority as inflation rose. Not seeking a second term (leaves Sep 2027).",
+   "notes": [
+    "Not seeking a second term"
+   ],
+   "official_role": "External member, Monetary Policy Committee",
+   "url": "https://www.bankofengland.co.uk/about/people/alan-taylor/biography",
+   "voter": true,
+   "speeches": [
+    {
+     "date": "2026-09-29T15:30:00Z",
+     "kind": "speech",
+     "title": "Searching for signposts",
+     "url": "https://www.bankofengland.co.uk/speech/2026/september/searching-for-signposts-speech-by-alan-taylor",
+     "venue": "Given at the 2026 Dow Lecture, National Institute of Economic and Social Research",
+     "tone": {
+      "score": 0.011,
+      "hawk": 22.1,
+      "dove": 21.6,
+      "hits": 46,
+      "policy_terms": 227
+     }
+    },
+    {
+     "date": "2026-06-23T13:00:00Z",
+     "kind": "speech",
+     "title": "Central reservations",
+     "url": "https://www.bankofengland.co.uk/speech/2026/june/alan-taylor-speech-at-the-barclays-and-centre-for-economic-policy-research",
+     "venue": "Given at the Barclays-CEPR Monetary Policy Forum, London",
+     "tone": {
+      "score": -0.056,
+      "hawk": 10.2,
+      "dove": 11.4,
+      "hits": 22,
+      "policy_terms": 54
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Fed lifts rates a quarter point after BoE’s November hike, which Taylor calls insurance",
+     "url": "https://www.financial-news.co.uk/fed-lifts-rates-a-quarter-point-after-boes-november-hike/",
+     "source": "Financial News",
+     "published": "2026-12-12T06:44:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Alan Taylor rules out second term at BoE",
+     "url": "https://www.centralbanking.com/central-banks/governance/people/7978103/alan-taylor-rules-out-second-term-at-boe",
+     "source": "Central Banking",
+     "published": "2026-11-30T16:01:47Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Alan Taylor descarta un segundo mandato en el BoE",
+     "url": "https://www.centralbanking.com/es-la/central-banks/governance/people/7978103/alan-taylor-rules-out-second-term-at-boe",
+     "source": "Central Banking",
+     "published": "2026-11-30T08:01:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.011,
+    "scale": 0.02,
+    "n": 1
+   },
+   "stance_label": "Dove",
+   "votes": [
+    {
+     "date": "2026-11-05",
+     "vote": "for",
+     "action": "hike",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2026-09-17",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-07-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-06-18",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-04-30",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-03-19",
+     "vote": "for",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2026-02-05",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.50%"
+    },
+    {
+     "date": "2025-12-18",
+     "vote": "for",
+     "action": "cut",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-11-06",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-09-18",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "3.75%"
+    },
+    {
+     "date": "2025-08-07",
+     "vote": "for",
+     "action": "cut",
+     "detail": "4.00%"
+    },
+    {
+     "date": "2025-06-19",
+     "vote": "dove",
+     "action": "hold",
+     "detail": "4.00%"
+    }
+   ],
+   "term": {
+    "pct": 76.0,
+    "days_left": 263
+   }
+  }
+ ],
+ "departed": [],
+ "decisions": [
+  {
+   "date": "2023-12-14",
+   "action": "hold",
+   "rate": 5.25,
+   "prev_rate": 5.25,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 5.50%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 5.50%"
+    },
+    {
+     "name": "Jonathan Haskel",
+     "direction": "hawk",
+     "preference": "voted for 5.50%"
+    }
+   ]
+  },
+  {
+   "date": "2024-02-01",
+   "action": "hold",
+   "rate": 5.25,
+   "prev_rate": 5.25,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 5.50%"
+    },
+    {
+     "name": "Jonathan Haskel",
+     "direction": "hawk",
+     "preference": "voted for 5.50%"
+    }
+   ]
+  },
+  {
+   "date": "2024-03-21",
+   "action": "hold",
+   "rate": 5.25,
+   "prev_rate": 5.25,
+   "move_bp": 0,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    }
+   ]
+  },
+  {
+   "date": "2024-05-09",
+   "action": "hold",
+   "rate": 5.25,
+   "prev_rate": 5.25,
+   "move_bp": 0,
+   "tally": "7–2",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-20",
+   "action": "hold",
+   "rate": 5.25,
+   "prev_rate": 5.25,
+   "move_bp": 0,
+   "tally": "7–2",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 5.00%"
+    }
+   ]
+  },
+  {
+   "date": "2024-08-01",
+   "action": "cut",
+   "rate": 5.0,
+   "prev_rate": 5.25,
+   "move_bp": -25,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 5.25%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 5.25%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 5.25%"
+    },
+    {
+     "name": "Jonathan Haskel",
+     "direction": "hawk",
+     "preference": "voted for 5.25%"
+    }
+   ]
+  },
+  {
+   "date": "2024-09-19",
+   "action": "hold",
+   "rate": 5.0,
+   "prev_rate": 5.0,
+   "move_bp": 0,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.75%"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-07",
+   "action": "cut",
+   "rate": 4.75,
+   "prev_rate": 5.0,
+   "move_bp": -25,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 5.00%"
+    }
+   ]
+  },
+  {
+   "date": "2024-12-19",
+   "action": "hold",
+   "rate": 4.75,
+   "prev_rate": 4.75,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.50%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 4.50%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 4.50%"
+    }
+   ]
+  },
+  {
+   "date": "2025-02-06",
+   "action": "cut",
+   "rate": 4.5,
+   "prev_rate": 4.75,
+   "move_bp": -25,
+   "tally": "7–2",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.25%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "dove",
+     "preference": "voted for 4.25%"
+    }
+   ]
+  },
+  {
+   "date": "2025-03-20",
+   "action": "hold",
+   "rate": 4.5,
+   "prev_rate": 4.5,
+   "move_bp": 0,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.25%"
+    }
+   ]
+  },
+  {
+   "date": "2025-05-08",
+   "action": "cut",
+   "rate": 4.25,
+   "prev_rate": 4.5,
+   "move_bp": -25,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.50%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.50%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-19",
+   "action": "hold",
+   "rate": 4.25,
+   "prev_rate": 4.25,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2025-08-07",
+   "action": "cut",
+   "rate": 4.0,
+   "prev_rate": 4.25,
+   "move_bp": -25,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    },
+    {
+     "name": "Clare Lombardelli",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-18",
+   "action": "hold",
+   "rate": 4.0,
+   "prev_rate": 4.0,
+   "move_bp": 0,
+   "tally": "7–2",
+   "dissents": [
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-06",
+   "action": "hold",
+   "rate": 4.0,
+   "prev_rate": 4.0,
+   "move_bp": 0,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Sarah Breeden",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    },
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 3.75%"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-18",
+   "action": "cut",
+   "rate": 3.75,
+   "prev_rate": 4.0,
+   "move_bp": -25,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Clare Lombardelli",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-05",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "5–4",
+   "dissents": [
+    {
+     "name": "Sarah Breeden",
+     "direction": "dove",
+     "preference": "voted for 3.50%"
+    },
+    {
+     "name": "Swati Dhingra",
+     "direction": "dove",
+     "preference": "voted for 3.50%"
+    },
+    {
+     "name": "Dave Ramsden",
+     "direction": "dove",
+     "preference": "voted for 3.50%"
+    },
+    {
+     "name": "Alan Taylor",
+     "direction": "dove",
+     "preference": "voted for 3.50%"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "9–0",
+   "dissents": []
+  },
+  {
+   "date": "2026-04-30",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "7–2",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "action": "hold",
+   "rate": 3.75,
+   "prev_rate": 3.75,
+   "move_bp": 0,
+   "tally": "6–3",
+   "dissents": [
+    {
+     "name": "Megan Greene",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    },
+    {
+     "name": "Huw Pill",
+     "direction": "hawk",
+     "preference": "voted for 4.00%"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "action": "hike",
+   "rate": 4.0,
+   "prev_rate": 3.75,
+   "move_bp": 25,
+   "tally": "8–1",
+   "dissents": [
+    {
+     "name": "Catherine L Mann",
+     "direction": "hawk",
+     "preference": "voted for 4.25%"
+    }
+   ]
+  }
+ ],
+ "statement": {
+  "latest": {
+   "date": "2026-11-05",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+   "paragraphs": [
+    "At its meeting ending on 4 November 2026, the Monetary Policy Committee (MPC) voted by a majority of 8–1 to increase Bank Rate by 0.25 percentage points, to 4%. One member voted to increase Bank Rate by 0.5 percentage points, to 4.25%.",
+    "The conflict in the Middle East is now in its ninth month. Global energy prices have continued to rise from an already elevated level. UK CPI inflation increased to 3.5% in September. It is now expected to rise to around 5% by the middle of next year. It is then projected to fall as the impact of rising energy prices on 12-month inflation rates fades, and still restrictive monetary policy bears down on inflation.",
+    "While the direct effects of higher energy prices are clear, and will continue to feed into firm and household energy bills, there remains limited evidence of knock-on effects on other prices and wages. However, the degree of inflationary pressure in the pipeline is now sufficient to warrant an increase in Bank Rate. Activity data in recent months have generally been stronger than expected, adding to the case for modestly tighter monetary policy.",
+    "Monetary policy is not on a pre-set path. The Committee will continue to assess the evidence at each meeting, in particular how likely high energy prices are to feed through to other prices and the economy more broadly, by monitoring the evolution of underlying pay, pricing behaviour, and slack. The Committee will adjust Bank Rate as necessary to ensure CPI inflation returns to the 2% target in the medium term."
+   ],
+   "vote_detail": "Eight members (Andrew Bailey, Sarah Breeden, Swati Dhingra, Megan Greene, Clare Lombardelli, Huw Pill, Dave Ramsden and Alan Taylor) voted in favour of the proposition. Catherine L Mann voted against the proposition, preferring to increase Bank Rate by 0.5 percentage points, to 4.25%."
+  },
+  "previous": {
+   "date": "2026-09-17",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026"
+  },
+  "diff": {
+   "html": "<p>At its meeting ending on <del>16</del> <ins>4</ins> <del>September</del> <ins>November</ins> 2026, the Monetary Policy Committee (MPC) voted by a majority of <del>6</del> <ins>8</ins>–<del>3 to maintain Bank Rate at 3.75%. Three members voted</del> <ins>1</ins> to increase Bank Rate by 0.25 percentage points, to 4%.<ins> One member voted to increase Bank Rate by 0.5 percentage points, to 4.25%.</ins></p><p><del>Protracted</del> <ins>The</ins> conflict in the Middle East <del>has</del> <ins>is</ins> <del>contributed to further increases</del> <ins>now</ins> in <del>crude</del> <ins>its</ins> <del>and</del> <ins>ninth</ins> <del>refined</del> <ins>month. Global</ins> energy prices <del>since</del> <ins>have</ins> <del>the</del> <ins>continued</ins> <del>previous</del> <ins>to</ins> <del>meeting,</del> <ins>rise</ins> <del>which</del> <ins>from</ins> <del>remain</del> <ins>an</ins> <del>more</del> <ins>already</ins> <del>volatile</del> <ins>elevated</ins> <del>and higher than pre-conflict</del> <ins>level</ins>. UK CPI inflation increased to 3.<del>1</del> <ins>5</ins>% in <del>August</del> <ins>September.</ins> <del>and</del> <ins>It</ins> is <del>likely</del> <ins>now expected</ins> to rise <del>further</del> <ins>to</ins> <del>over</del> <ins>around</ins> <del>coming</del> <ins>5%</ins> <del>quarters</del> <ins>by the middle of next year</ins>. <del>Monetary policy</del> <ins>It</ins> is <del>being</del> <ins>then</ins> <del>set</del> <ins>projected</ins> to <del>ensure inflation comes down to 2% sustainably</del> <ins>fall</ins> as the <del>economy</del> <ins>impact</ins> <del>adjusts</del> <ins>of rising energy prices on 12-month inflation rates fades, and still restrictive monetary policy bears down on inflation.</p><p>While the direct effects of higher energy prices are clear, and will continue</ins> to <del>the</del> <ins>feed into firm and household</ins> energy <del>shock.</del> <ins>bills,</ins> <del>The</del> <ins>there</ins> <del>policy</del> <ins>remains</ins> <del>stance</del> <ins>limited</ins> <del>required</del> <ins>evidence</ins> <del>to</del> <ins>of</ins> <del>achieve</del> <ins>knock-on</ins> <del>this will depend</del> <ins>effects</ins> on <del>the</del> <ins>other</ins> <del>scale</del> <ins>prices</ins> and <del>duration of the shock and how it propagates through the economy.</p><p>There has been little evidence so far of material second-round effects in price and wage-setting</del> <ins>wages</ins>. However, the <del>risk</del> <ins>degree</ins> of <del>such</del> <ins>inflationary</ins> <del>effects,</del> <ins>pressure</ins> <del>against</del> <ins>in</ins> <del>which</del> <ins>the</ins> <del>policy</del> <ins>pipeline</ins> <del>needs</del> <ins>is now sufficient</ins> to <del>lean,</del> <ins>warrant</ins> <del>is</del> <ins>an</ins> <del>greater</del> <ins>increase</ins> <del>the</del> <ins>in</ins> <del>longer</del> <ins>Bank</ins> <del>higher energy prices persist or are more volatile</del> <ins>Rate</ins>. Activity <del>has</del> <ins>data in recent months have generally</ins> been<del> slightly</del> stronger than expected, <del>although soft labour market conditions, and the higher interest rates faced by households and businesses since the conflict began, will act to reduce inflation over time. Overall, the Committee judges that the risks</del> <ins>adding</ins> to the <del>inflation outlook are tilted to the upside, and more so than at the time of the July Monetary Policy Report, although there remains scope</del> <ins>case</ins> for <del>the</del> <ins>modestly</ins> <del>outlook</del> <ins>tighter</ins> <del>to</del> <ins>monetary</ins> <del>change materially as events in the Middle East unfold</del> <ins>policy</ins>.</p><p><del>The</del> <ins>Monetary</ins> <del>Committee judges that it</del> <ins>policy</ins> is <del>appropriate</del> <ins>not</ins> <del>to</del> <ins>on</ins> <del>maintain</del> <ins>a</ins> <del>Bank</del> <ins>pre-set</ins> <del>Rate at this meeting</del> <ins>path</ins>. The Committee <del>stands</del> <ins>will</ins> <del>ready</del> <ins>continue</ins> to <del>act</del> <ins>assess the evidence at each meeting, in particular how likely high energy prices are to feed through to other prices and the economy more broadly, by monitoring the evolution of underlying pay, pricing behaviour, and slack. The Committee will adjust Bank Rate</ins> as necessary to ensure <del>that </del>CPI inflation <del>remains on track</del> <ins>returns</ins> to<del> meet</del> the 2% target in the medium term.<del></p><p>At this meeting, the MPC also voted unanimously to reduce the stock of UK government bond purchases held for monetary policy purposes, and financed by the issuance of central bank reserves, to zero. This will be conducted through a multi-year plan, such that the remaining stock is unwound at an annual average pace of £46 billion by the end of 2034, through annual sales of £20 billion alongside maturing gilts.</del></p>",
+   "added_words": 178,
+   "removed_words": 276,
+   "similarity": 0.388
+  }
+ },
+ "projections": {
+  "type": "boe_mpr",
+  "caption": "Table 3.B: Summary of outputs of the central projection and scenarios",
+  "columns": [
+   "2026 Q4",
+   "2027 Q4",
+   "2028 Q4",
+   "2029 Q4"
+  ],
+  "rows": [
+   {
+    "variable": "CPI inflation",
+    "values": [
+     3.8,
+     4.0,
+     2.0,
+     1.8
+    ],
+    "previous": [
+     3.2,
+     2.1,
+     1.9,
+     null
+    ]
+   },
+   {
+    "variable": "GDP",
+    "values": [
+     2.2,
+     1.0,
+     1.4,
+     1.6
+    ],
+    "previous": [
+     1.2,
+     1.4,
+     1.7,
+     null
+    ]
+   },
+   {
+    "variable": "Excess supply/ excess demand",
+    "values": [
+     -1.0,
+     -1.2,
+     -1.3,
+     -1.1
+    ],
+    "previous": [
+     -1.3,
+     -0.9,
+     -0.7,
+     null
+    ]
+   },
+   {
+    "variable": "Unemployment rate",
+    "values": [
+     4.8,
+     5.0,
+     5.1,
+     5.0
+    ],
+    "previous": [
+     5.1,
+     5.3,
+     5.2,
+     null
+    ]
+   },
+   {
+    "variable": "Private sector regular average weekly earnings",
+    "values": [
+     3.2,
+     3.5,
+     3.4,
+     3.1
+    ],
+    "previous": [
+     3.0,
+     3.1,
+     3.1,
+     null
+    ]
+   },
+   {
+    "variable": "Energy prices – direct contribution to CPI inflation",
+    "values": [
+     1.1,
+     0.3,
+     -0.5,
+     0.0
+    ],
+    "previous": [
+     0.4,
+     -0.1,
+     -0.2,
+     null
+    ]
+   },
+   {
+    "variable": "World export prices",
+    "values": [
+     8.0,
+     1.2,
+     -0.7,
+     -0.7
+    ],
+    "previous": [
+     4.3,
+     0.5,
+     -0.2,
+     null
+    ]
+   },
+   {
+    "variable": "Bank Rate",
+    "values": [
+     3.9,
+     4.9,
+     4.9,
+     4.7
+    ],
+    "previous": [
+     3.9,
+     4.2,
+     4.1,
+     null
+    ]
+   }
+  ],
+  "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
+  "date": "2026-11",
+  "title": "Monetary Policy Report – November 2026"
+ },
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "mpr": false
+  },
+  {
+   "date": "2027-02-04",
+   "mpr": true
+  },
+  {
+   "date": "2027-03-18",
+   "mpr": false
+  },
+  {
+   "date": "2027-04-29",
+   "mpr": true
+  },
+  {
+   "date": "2027-06-17",
+   "mpr": false
+  },
+  {
+   "date": "2027-07-29",
+   "mpr": true
+  },
+  {
+   "date": "2027-09-16",
+   "mpr": false
+  },
+  {
+   "date": "2027-11-04",
+   "mpr": true
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-17",
+   "type": "meeting",
+   "text": "MPC decision (markets price ~80% odds of a hike)"
+  },
+  {
+   "date": "2027-02-04",
+   "type": "meeting",
+   "text": "MPC decision with February Monetary Policy Report"
+  },
+  {
+   "date": "2027-08-31",
+   "type": "term",
+   "text": "Catherine Mann's term ends"
+  },
+  {
+   "date": "2027-09-01",
+   "type": "term",
+   "text": "Alan Taylor leaves (not seeking a second term)"
+  },
+  {
+   "date": "2027-09-03",
+   "type": "term",
+   "text": "Dave Ramsden's term ends"
+  },
+  {
+   "date": "2027-09-05",
+   "type": "term",
+   "text": "Huw Pill's term ends: four of nine members turn over within a week"
+  }
+ ],
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current MPC (first hike since 2023 in Nov 2026). Individual votes come from the BoE's official voting-history spreadsheet.",
+ "curated_asof": "2026-12-07",
+ "errors": {},
+ "sources": [
+  "https://www.bankofengland.co.uk/about/people/monetary-policy-committee",
+  "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/mpcvoting.xlsx",
+  "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+  "https://www.bankofengland.co.uk/rss/speeches"
+ ]
+}

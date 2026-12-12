@@ -1,0 +1,3903 @@
+{
+ "bank": "fed",
+ "name": "Federal Reserve",
+ "updated": "2026-12-12T18:11:45Z",
+ "policy": {
+  "label": "4.00–4.25%",
+  "rate": 4.125,
+  "instrument": "Fed funds target range",
+  "last_decision": {
+   "date": "2026-12-09",
+   "action": "hike",
+   "move_bp": 25,
+   "range": [
+    4.0,
+    4.25
+   ],
+   "midpoint": 4.125,
+   "tally": "12–0",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "dissents": []
+  },
+  "next_meeting": {
+   "date": "2027-01-27",
+   "sep": false,
+   "unscheduled": false
+  }
+ },
+ "voting": {
+  "year": 2026,
+  "next_year": 2027,
+  "next_year_banks": [
+   "Atlanta",
+   "Chicago",
+   "New York",
+   "Richmond",
+   "San Francisco"
+  ],
+  "rotation": {
+   "2027": {
+    "members": [
+     "New York",
+     "Chicago",
+     "Richmond",
+     "Atlanta",
+     "San Francisco"
+    ],
+    "alternates": [
+     "New York",
+     "Cleveland",
+     "Boston",
+     "St. Louis",
+     "Kansas City"
+    ]
+   },
+   "2028": {
+    "members": [
+     "New York",
+     "Cleveland",
+     "Boston",
+     "St. Louis",
+     "Kansas City"
+    ],
+    "alternates": [
+     "New York",
+     "Chicago",
+     "Philadelphia",
+     "Dallas",
+     "Minneapolis"
+    ]
+   },
+   "2029": {
+    "members": [
+     "New York",
+     "Chicago",
+     "Philadelphia",
+     "Dallas",
+     "Minneapolis"
+    ],
+    "alternates": [
+     "New York",
+     "Cleveland",
+     "Richmond",
+     "Atlanta",
+     "San Francisco"
+    ]
+   }
+  },
+  "alternates": [
+   {
+    "name": "Thomas I. Barkin",
+    "institution": "Richmond",
+    "role": "",
+    "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-richmond.htm"
+   },
+   {
+    "name": "Mary C. Daly",
+    "institution": "San Francisco",
+    "role": "",
+    "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-san-francisco.htm"
+   },
+   {
+    "name": "Austan D. Goolsbee",
+    "institution": "Chicago",
+    "role": "",
+    "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-chicago.htm"
+   },
+   {
+    "name": "Sushmita Shukla",
+    "institution": "First Vice President",
+    "role": "New York",
+    "url": "https://www.newyorkfed.org/aboutthefed/orgchart/shukla.htm"
+   },
+   {
+    "name": "Cheryl Venable",
+    "institution": "Interim President",
+    "role": "Atlanta",
+    "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-atlanta.htm"
+   }
+  ],
+  "note": "All 7 governors and the New York Fed president vote every year; four of the other eleven presidents rotate annually."
+ },
+ "implied": {
+  "source": "centralbank.watch",
+  "source_url": "https://centralbank.watch/federal-reserve/",
+  "license": "CC BY 4.0",
+  "compare_url": "https://rateprobability.com/fed",
+  "as_of": "2026-12-11",
+  "fetched": "2026-12-12T18:11:51Z",
+  "current": 4.125,
+  "headline": "Markets price 42 bp of tightening in total — about 1.7 hikes — across the next 8 meetings.",
+  "total_bp": 42.0,
+  "meetings": [
+   {
+    "date": "2027-01-27",
+    "move_prob": 79.6,
+    "move_bp": 19.9,
+    "direction": "hike",
+    "level": 4.32,
+    "p_higher": 79.6,
+    "p_same": 20.5,
+    "p_lower": 0.0,
+    "vs_current_bp": 19.5
+   },
+   {
+    "date": "2027-03-17",
+    "move_prob": 62.9,
+    "move_bp": 15.7,
+    "direction": "hike",
+    "level": 4.48,
+    "p_higher": 92.4,
+    "p_same": 7.6,
+    "p_lower": 0.0,
+    "vs_current_bp": 35.5
+   },
+   {
+    "date": "2027-04-28",
+    "move_prob": 35.5,
+    "move_bp": 8.9,
+    "direction": "hike",
+    "level": 4.57,
+    "p_higher": 95.1,
+    "p_same": 4.9,
+    "p_lower": 0.0,
+    "vs_current_bp": 44.5
+   },
+   {
+    "date": "2027-06-09",
+    "move_prob": 33.0,
+    "move_bp": 8.3,
+    "direction": "hike",
+    "level": 4.65,
+    "p_higher": 96.7,
+    "p_same": 3.3,
+    "p_lower": 0.0,
+    "vs_current_bp": 52.5
+   },
+   {
+    "date": "2027-07-28",
+    "move_prob": 6.7,
+    "move_bp": 1.7,
+    "direction": "hike",
+    "level": 4.67,
+    "p_higher": 96.9,
+    "p_same": 3.1,
+    "p_lower": 0.0,
+    "vs_current_bp": 54.5
+   },
+   {
+    "date": "2027-09-15",
+    "move_prob": 2.2,
+    "move_bp": -0.5,
+    "direction": "hold",
+    "level": 4.66,
+    "p_higher": 96.5,
+    "p_same": 3.4,
+    "p_lower": 0.1,
+    "vs_current_bp": 53.5
+   },
+   {
+    "date": "2027-10-27",
+    "move_prob": 11.6,
+    "move_bp": -2.9,
+    "direction": "cut",
+    "level": 4.63,
+    "p_higher": 94.1,
+    "p_same": 5.5,
+    "p_lower": 0.5,
+    "vs_current_bp": 50.5
+   },
+   {
+    "date": "2027-12-08",
+    "move_prob": 36.7,
+    "move_bp": -9.2,
+    "direction": "cut",
+    "level": 4.54,
+    "p_higher": 85.6,
+    "p_same": 11.9,
+    "p_lower": 2.5,
+    "vs_current_bp": 41.5
+   }
+  ],
+  "paths": {
+   "one_week": [
+    {
+     "date": "2026-12-09",
+     "rate": 4.12
+    },
+    {
+     "date": "2027-01-27",
+     "rate": 4.3
+    },
+    {
+     "date": "2027-03-17",
+     "rate": 4.47
+    },
+    {
+     "date": "2027-04-28",
+     "rate": 4.55
+    },
+    {
+     "date": "2027-06-09",
+     "rate": 4.65
+    },
+    {
+     "date": "2027-07-28",
+     "rate": 4.67
+    },
+    {
+     "date": "2027-09-15",
+     "rate": 4.7
+    },
+    {
+     "date": "2027-10-27",
+     "rate": 4.67
+    },
+    {
+     "date": "2027-12-08",
+     "rate": 4.61
+    }
+   ],
+   "one_week_as_of": "2026-12-04",
+   "today": [
+    {
+     "date": "2027-01-27",
+     "rate": 4.32
+    },
+    {
+     "date": "2027-03-17",
+     "rate": 4.48
+    },
+    {
+     "date": "2027-04-28",
+     "rate": 4.57
+    },
+    {
+     "date": "2027-06-09",
+     "rate": 4.65
+    },
+    {
+     "date": "2027-07-28",
+     "rate": 4.67
+    },
+    {
+     "date": "2027-09-15",
+     "rate": 4.66
+    },
+    {
+     "date": "2027-10-27",
+     "rate": 4.63
+    },
+    {
+     "date": "2027-12-08",
+     "rate": 4.54
+    }
+   ]
+  },
+  "next_meeting_history": [
+   {
+    "as_of": "2026-12-04",
+    "meeting": "2026-12-09",
+    "move_bp": 24.3,
+    "level": 4.12
+   },
+   {
+    "as_of": "2026-12-07",
+    "meeting": "2026-12-09",
+    "move_bp": 24.5,
+    "level": 4.12
+   },
+   {
+    "as_of": "2026-12-08",
+    "meeting": "2027-01-27",
+    "move_bp": 17.6,
+    "level": 4.3
+   },
+   {
+    "as_of": "2026-12-09",
+    "meeting": "2027-01-27",
+    "move_bp": 42.1,
+    "level": 4.3
+   },
+   {
+    "as_of": "2026-12-10",
+    "meeting": "2027-01-27",
+    "move_bp": 42.1,
+    "level": 4.3
+   },
+   {
+    "as_of": "2026-12-11",
+    "meeting": "2027-01-27",
+    "move_bp": 19.9,
+    "level": 4.32
+   }
+  ]
+ },
+ "members": [
+  {
+   "id": "fed-warsh",
+   "name": "Kevin Warsh",
+   "surname": "Warsh",
+   "aliases": [
+    "Chair Warsh",
+    "Kevin Warsh"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Chair",
+   "since": "2026-05-22",
+   "term_end": "2040-01-31",
+   "leadership_term_end": "2030-05-21",
+   "stance": 1.0,
+   "blurb": "Replaced Powell as Chair in May 2026 and has led the Committee into a tightening cycle (first hike Sep 2026), openly at odds with President Trump's calls for big cuts. His early-December remarks pushed December hike odds close to 100%. Long-standing inflation hawk and balance-sheet sceptic; also stresses AI-driven productivity.",
+   "notes": [
+    "Fed Board member 2006-2011",
+    "Chairs the FOMC; votes every meeting"
+   ],
+   "official_role": "Chairman",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-11-16T17:00:00Z",
+     "kind": "speech",
+     "title": "Opening Remarks",
+     "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+     "venue": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-07-14T12:30:00Z",
+     "kind": "testimony",
+     "title": "Semiannual Monetary Policy Report to the Congress",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/warsh20260714a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 20,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Fed Chair Kevin Warsh warns of AI threats to U.S. banks",
+     "url": "https://finance-commerce.com/2026/12/fed-kevin-warsh-ai-cybersecurity-banking-threats/",
+     "source": "Finance & Commerce",
+     "published": "2026-12-11T11:39:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed Chair Kevin Warsh's message to consumers",
+     "url": "https://www.msn.com/en-us/money/economy/fed-chair-kevin-warsh-s-message-to-consumers/vi-AA2jmsv1",
+     "source": "Fox Business",
+     "published": "2026-12-11T10:09:50Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Trump blasts Fed rate hike as Warsh backs unanimous decision",
+     "url": "https://www.msn.com/en-us/money/economy/trump-blasts-fed-rate-hike-as-warsh-backs-unanimous-decision/ar-AA2jmgUR",
+     "source": "Idaho Public Press",
+     "published": "2026-12-11T07:12:49Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Warsh Wants a Less Boring Fed - and a Different Way of Running It",
+     "url": "https://www.briefs.co/news/warsh-wants-a-less-boring-fed-and-a-different-way-of-running/",
+     "source": "briefs",
+     "published": "2026-12-10T18:56:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+     "url": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-10T14:07:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Larry Kudlow: Fed chair Kevin Warsh is on the right track",
+     "url": "https://www.msn.com/en-us/money/economy/larry-kudlow-fed-chair-kevin-warsh-is-on-the-right-track/vi-AA2jiFnx",
+     "source": "Fox Business",
+     "published": "2026-12-10T14:02:39Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-criticizes-fed-rate-hike-191602592.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-10T11:16:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "How Fed chair Kevin Warsh views financial risk",
+     "url": "https://mezha.net/eng/news/mezha-e1c4ade4e40a51a2293228f8_how_fed_chair/",
+     "source": "Mezha",
+     "published": "2026-12-10T11:08:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 2
+   },
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 4.1,
+    "days_left": 4798
+   }
+  },
+  {
+   "id": "fed-jefferson",
+   "name": "Philip N. Jefferson",
+   "surname": "Jefferson",
+   "aliases": [
+    "Philip Jefferson"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Vice Chair",
+   "since": "2022-05-23",
+   "term_end": "2036-01-31",
+   "leadership_term_end": "2027-09-12",
+   "stance": 0.0,
+   "blurb": "Consensus vice chair who has voted with the majority at every 2025-26 meeting. In November he flagged AI investment as adding to inflation pressure and said inflation must be back at 2% before any rethink of the target.",
+   "notes": [
+    "Vice Chair term ends Sep 2027"
+   ],
+   "official_role": "Vice Chair",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/jefferson.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-11-19T14:25:00Z",
+     "kind": "speech",
+     "title": "Monetary Policy amid Frequent and Complex Shocks",
+     "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+     "venue": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America: Progress, Challenges, and the Road Ahead,” Brasília, Brazil",
+     "tone": {
+      "score": -0.355,
+      "hawk": 1.0,
+      "dove": 2.1,
+      "hits": 3,
+      "policy_terms": 10
+     }
+    },
+    {
+     "date": "2026-11-14T00:00:00Z",
+     "kind": "speech",
+     "title": "New Technology, Old Questions: Productivity Puzzles and the Macroeconomy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
+     "venue": "Speech At the University of California, San Diego Economic Roundtable, San Diego, California",
+     "tone": {
+      "score": -0.643,
+      "hawk": 1.0,
+      "dove": 4.6,
+      "hits": 7,
+      "policy_terms": 26
+     }
+    }
+   ],
+   "news": [],
+   "tone": {
+    "score": -0.519,
+    "scale": -1.04,
+    "n": 2
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 33.3,
+    "days_left": 3337
+   }
+  },
+  {
+   "id": "fed-bowman",
+   "name": "Michelle W. Bowman",
+   "surname": "Bowman",
+   "aliases": [
+    "Michelle Bowman"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Vice Chair for Supervision",
+   "since": "2018-11-26",
+   "term_end": "2034-01-31",
+   "leadership_term_end": "2029-06-08",
+   "stance": -0.5,
+   "blurb": "Focused on bank supervision and deregulation (Basel endgame rewrite). Leaned dovish on the labour market in 2025 but has voted with the majority through the 2026 hikes; says little publicly on rates. The Fed's inspector general is reviewing a blackout-period dinner (Nov 2026).",
+   "notes": [
+    "Low volume of rate commentary: placement is lower-confidence"
+   ],
+   "official_role": "Vice Chair for Supervision",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/bowman.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-11-30T05:00:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-25T12:25:00Z",
+     "kind": "speech",
+     "title": "Modernizing Banking Supervision: A Shared Agenda for the Americas",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+     "venue": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Brasília, Brazil (via pre-recorded video)",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 2,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-10T20:30:00Z",
+     "kind": "speech",
+     "title": "The U.S. Economy and Considerations for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
+     "venue": "Speech At the C. Peter McColough Series on International Economics Council on Foreign Relations, Washington, D.C.",
+     "tone": {
+      "score": -0.029,
+      "hawk": 5.0,
+      "dove": 5.3,
+      "hits": 10,
+      "policy_terms": 57
+     }
+    },
+    {
+     "date": "2026-10-15T02:55:00Z",
+     "kind": "speech",
+     "title": "Supervisory Modernization After Silicon Valley Bank",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm",
+     "venue": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 2,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-06-03T20:30:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260604a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 3,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-02-25T23:00:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20260226a.htm",
+     "venue": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2025-12-02T15:00:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20251202a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 5,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2025-04-09T21:38:00Z",
+     "kind": "testimony",
+     "title": "Nomination hearing",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20250410a.htm",
+     "venue": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Fed's Bowman: Stablecoin Rulemaking May Not Be Completed Before GENIUS Act Takes Effect",
+     "url": "https://panews.io/articles/01a23450-7b95-7696-8c81-84a49640410f",
+     "source": "panews.io",
+     "published": "2026-12-01T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Michelle Bowman Says Fed Stablecoin Rules Likely Won’t Be Final Before GENIUS Act",
+     "url": "https://newscord.org/article/michelle-bowman-says-fed-stablecoin-rules-likely-wont-be-final-before-genius-act--Story_20261201_FedsBowmanwarnsstablf76ca360",
+     "source": "newscord",
+     "published": "2026-12-01T15:30:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+     "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+     "source": "Cointelegraph",
+     "published": "2026-12-01T14:25:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed's Bowman Says Final Big-Bank Capital Rules Are Due by Year-End, Though No Vote Date Is Set",
+     "url": "https://www.latintimes.com/fed-basel-iii-gsib-surcharge-proposals-finalization-602058",
+     "source": "Latin Times",
+     "published": "2026-12-01T10:52:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Bowman: Fed set to finalize 'Basel' bank capital rules by end of year",
+     "url": "https://www.msn.com/en-us/money/economy/bowman-fed-set-to-finalize-basel-bank-capital-rules-by-end-of-year/ar-AA2iDqaM",
+     "source": "Reuters",
+     "published": "2026-12-01T08:08:51Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Wall Street Wins as Fed’s Bowman Nears Finalization of Basel Plan",
+     "url": "https://www.ainvest.com/news/wall-street-wins-fed-bowman-nears-finalization-basel-plan-2612/",
+     "source": "ainvest",
+     "published": "2026-11-30T15:10:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Bowman, Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+     "source": "Federal Reserve",
+     "published": "2026-11-30T05:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+     "source": "Federal Reserve",
+     "published": "2026-11-25T12:25:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": -0.029,
+    "scale": -0.06,
+    "n": 1
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "dove",
+     "detail": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting. Absent and not voting was Adriana D. Kugler",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 53.0,
+    "days_left": 2607
+   }
+  },
+  {
+   "id": "fed-barr",
+   "name": "Michael S. Barr",
+   "surname": "Barr",
+   "aliases": [
+    "Michael Barr"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2022-07-19",
+   "term_end": "2032-01-31",
+   "stance": 0.5,
+   "blurb": "Former Vice Chair for Supervision. Has backed the hikes and argued in November that inflation calls for further policy adjustment; also warns that regulatory rollbacks and Fed downsizing raise financial-stability risks.",
+   "notes": [],
+   "official_role": "Governor",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/barr.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-11-18T18:35:00Z",
+     "kind": "speech",
+     "title": "Investing in America’s Underserved Communities",
+     "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+     "venue": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 3,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-16T10:00:00Z",
+     "kind": "speech",
+     "title": "Some Potential Financial Stability Implications of Artificial Intelligence",
+     "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+     "venue": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-12T15:00:00Z",
+     "kind": "speech",
+     "title": "American Inequality and the Future of AI",
+     "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+     "venue": "Speech At Yale University, New Haven, Connecticut",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 2,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2024-05-15T14:00:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/barr20240515a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 1,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "1899-12-30T15:00:00Z",
+     "kind": "testimony",
+     "title": "Supervision and Regulation",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/barr20241120a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "From Bank Runs to Market Stress—Fed’s Michael Barr Lists AI Risks to Financial Stability",
+     "url": "https://www.theepochtimes.com/business/from-bank-runs-to-market-stress-feds-michael-barr-lists-ai-risks-to-financial-stability-6127016",
+     "source": "The Epoch Times",
+     "published": "2026-11-23T16:00:00Z",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 0.4,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "From Bank Runs to Market Stress—Fed’s Michael Barr Lists AI Risks to Financial Stability",
+     "url": "https://m.theepochtimes.com/business/from-bank-runs-to-market-stress-feds-michael-barr-lists-ai-risks-to-financial-stability-6127016",
+     "source": "theepochtimes",
+     "published": "2026-11-23T16:00:00Z",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 0.4,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": -1.0,
+    "scale": -2.0,
+    "n": 2
+   },
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 46.1,
+    "days_left": 1876
+   }
+  },
+  {
+   "id": "fed-cook",
+   "name": "Lisa D. Cook",
+   "surname": "Cook",
+   "aliases": [
+    "Lisa Cook",
+    "Governor Cook"
+   ],
+   "ambiguous": true,
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2022-05-23",
+   "term_end": "2038-01-31",
+   "stance": 1.5,
+   "blurb": "Dissented in October 2026 in favour of a hike and has said tightening could extend beyond December. Remains in office after the Supreme Court (Jun 2026, 5-4) blocked her removal pending litigation; the White House held a further hearing in November, so her seat is still contested.",
+   "notes": [
+    "Legal challenge to removal still ongoing"
+   ],
+   "official_role": "Governor",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-12-11T19:15:00Z",
+     "kind": "speech",
+     "title": "Continuous Improvement in Financial Stability Analysis",
+     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+     "venue": "Speech At the New York Association for Business Economics, New York, New York",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 2,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-20T17:15:00Z",
+     "kind": "speech",
+     "title": "The U.S. Economy in Global Context",
+     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+     "venue": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+     "tone": {
+      "score": 0.399,
+      "hawk": 13.5,
+      "dove": 5.8,
+      "hits": 18,
+      "policy_terms": 50
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Lisa Cook to skip Fed removal hearing after DOJ role draws objection",
+     "url": "https://www.msn.com/en-us/news/other/lisa-cook-to-skip-fed-removal-hearing-after-doj-role-draws-objection/ar-AA2jpWKI",
+     "source": "Arkansas Public Advocate",
+     "published": "2026-12-12T05:45:17Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes",
+     "url": "https://finance.yahoo.com/economy/policy/articles/haven-t-done-enough-fed-131830621.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-12T05:18:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "“We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes",
+     "url": "https://247wallst.com/investing/2026/12/12/we-havent-done-enough-feds-lisa-cook-wants-more-rate-hikes/",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-12T05:18:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Cook fears hearing into fraud charges ‘an ambush’",
+     "url": "https://kuwaittimes.com/article/55402/business/feds-cook-fears-hearing-into-fraud-charges-an-ambush/",
+     "source": "Kuwait Times",
+     "published": "2026-12-11T22:15:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Cook says at least two or three more rate hikes are in order",
+     "url": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
+     "source": "investingLive",
+     "published": "2026-12-11T20:22:42Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+     "source": "Federal Reserve",
+     "published": "2026-12-11T19:15:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Federal Reserve's Cook says White House hearing is an 'ambush' that she won't attend",
+     "url": "https://www.asiaone.com/world/federal-reserves-cook-says-white-house-hearing-ambush-she-wont-attend",
+     "source": "AsiaOne",
+     "published": "2026-12-11T15:44:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Why Lisa Cook is skipping the White House hearing she calls an ambush",
+     "url": "https://www.msn.com/en-us/news/other/why-lisa-cook-is-skipping-the-white-house-hearing-she-calls-an-ambush/ar-AA2jnLQz",
+     "source": "Idaho Learning News",
+     "published": "2026-12-11T14:14:40Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.634,
+    "scale": 1.27,
+    "n": 4
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "hawk",
+     "detail": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 29.0,
+    "days_left": 4068
+   }
+  },
+  {
+   "id": "fed-powell",
+   "name": "Jerome H. Powell",
+   "surname": "Powell",
+   "aliases": [
+    "Jerome Powell",
+    "Jay Powell"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor (former Chair)",
+   "since": "2012-05-25",
+   "term_end": "2028-01-31",
+   "stance": 0.0,
+   "blurb": "Chair from 2018 until May 2026; stayed on as a governor and votes with the majority. Speaks mostly on Fed independence rather than the rate path.",
+   "notes": [
+    "Chair Feb 2018 - May 2026"
+   ],
+   "official_role": "Governor",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2025-06-24T12:30:00Z",
+     "kind": "testimony",
+     "title": "Semiannual Monetary Policy Report to the Congress",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/powell20250624a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives",
+     "tone": {
+      "score": null,
+      "hawk": 1.2,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 19,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2025-02-11T15:00:00Z",
+     "kind": "testimony",
+     "title": "Semiannual Monetary Policy Report to the Congress",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/powell20250211a.htm",
+     "venue": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 1.0,
+      "dove": 1.5,
+      "hits": 2,
+      "policy_terms": 26,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2024-03-06T13:30:00Z",
+     "kind": "testimony",
+     "title": "Semiannual Monetary Policy Report to the Congress",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/powell20240306a.htm",
+     "venue": "Testimony Before the Committee on Financial Services, U.S. House of Representatives",
+     "tone": {
+      "score": null,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 35,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "1899-12-30T15:00:00Z",
+     "kind": "testimony",
+     "title": "Semiannual Monetary Policy Report to the Congress",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/powell20240709a.htm",
+     "venue": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 1.0,
+      "hits": 1,
+      "policy_terms": 27,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Trump wanted a disruptor at the Fed — instead, he got Jay Powell 2.0.",
+     "url": "https://thehill.com/opinion/finance/6273025-fed-chair-warsh-hike/",
+     "source": "The Hill",
+     "published": "2026-12-11T05:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Opinion - Trump wanted a disruptor at the Fed — instead, he got Jay Powell 2.0.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/opinion-trump-wanted-disruptor-fed-130000450.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-11T05:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Former Fed chair Jerome Powell sells another Gibson Island mansion",
+     "url": "https://www.bizjournals.com/baltimore/news/2026/12/11/jerome-powell-sells-second-gibson-island-mansion.html",
+     "source": "The Business Journals",
+     "published": "2026-12-11T02:30:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "In December 2018, Kevin Warsh urged the Fed to stop raising rates. Powell hiked anyway, and by Christmas Eve the S&P 500 was 19.8% below its record. Will Warsh’s hike kill ...",
+     "url": "https://www.msn.com/en-us/news/other/s-p-500-down-after-fed-raises-rates-under-warsh-to-4/ar-AA2jhzWA",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-10T07:56:54Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "In December 2018, Kevin Warsh Urged The Fed To Stop Raising Rates. Powell Hiked Anyway, And By Christmas Eve The S&P 500 Was 19.8% Below Its Record. Will Warsh’s Hike Kill ...",
+     "url": "https://finance.yahoo.com/economy/policy/articles/december-2018-kevin-warsh-urged-155654708.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-10T01:25:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "Trump names former Federal Reserve official Warsh as next Fed chair to replace Powell",
+     "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/01/30/trump-names-kevin-warsh-fed-chair",
+     "source": "Spectrum News",
+     "published": "2026-12-04T03:57:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "The Federal Reserve's power struggle - why replacing Jerome Powell is more complicated than it seems",
+     "url": "https://www.msn.com/en-us/news/other/the-federal-reserve-s-power-struggle-why-replacing-jerome-powell-is-more-complicated-than-it-seems/vi-AA2iy7X2",
+     "source": "How Money Works",
+     "published": "2026-11-30T05:30:27Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 2
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 92.8,
+    "days_left": 415
+   }
+  },
+  {
+   "id": "fed-waller",
+   "name": "Christopher J. Waller",
+   "surname": "Waller",
+   "aliases": [
+    "Christopher Waller",
+    "Chris Waller"
+   ],
+   "seat": "board",
+   "institution": "Board of Governors",
+   "role": "Governor",
+   "since": "2020-12-18",
+   "term_end": "2030-01-31",
+   "stance": 2.0,
+   "blurb": "Biggest turn on the Committee: dissented for a cut in January 2026, but by November was floating a half-point December hike to 'shock' inflation expectations. Now at the hawkish edge on the size of moves.",
+   "notes": [
+    "Dissented for a cut in Jan 2026"
+   ],
+   "official_role": "Governor",
+   "url": "https://www.federalreserve.gov/aboutthefed/bios/board/waller.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [
+    {
+     "date": "2026-11-20T13:25:00Z",
+     "kind": "speech",
+     "title": "Opening Remarks",
+     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+     "venue": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 13,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-17T14:10:00Z",
+     "kind": "speech",
+     "title": "Considerations at the Intersection of Payments and Tokenized Markets",
+     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+     "venue": "Speech At “Navigating the Future of Banking and Payments,” The Clearing House Annual Conference 2026, New York, New York",
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-11-10T09:00:00Z",
+     "kind": "speech",
+     "title": "The Economic Outlook and Some Thoughts on Labor Market Dynamism",
+     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+     "venue": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
+     "tone": {
+      "score": 0.412,
+      "hawk": 13.7,
+      "dove": 5.7,
+      "hits": 14,
+      "policy_terms": 59
+     }
+    },
+    {
+     "date": "2026-10-08T08:30:00Z",
+     "kind": "speech",
+     "title": "The Signaling Value of the Summary of Economic Projections",
+     "url": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
+     "venue": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of Türkiye, Istanbul, Türkiye",
+     "tone": {
+      "score": 0.52,
+      "hawk": 19.0,
+      "dove": 6.0,
+      "hits": 17,
+      "policy_terms": 70
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "US Fed’s Waller says he read email on rate demands from Trump, and ‘deleted it’",
+     "url": "https://www.straitstimes.com/business/economy/us-feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it",
+     "source": "The Straits Times",
+     "published": "2026-12-11T20:18:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'",
+     "url": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
+     "source": "investingLive",
+     "published": "2026-12-11T19:14:15Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "‘I read it and deleted it’: Fed Governor Christopher Waller reveals response to Trump’s push for interest rate cuts",
+     "url": "https://www.msn.com/en-us/news/other/i-read-it-and-deleted-it-fed-governor-christopher-waller-reveals-response-to-trump-s-push-for-interest-rate-cuts/ar-AA2jojWv",
+     "source": "Benzinga",
+     "published": "2026-12-11T18:30:21Z",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 1.5,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Natalie Harp’s Email Target, Christopher Waller, Delivers Humiliating Response",
+     "url": "https://nz.finance.yahoo.com/news/natalie-harp-email-target-christopher-060017414.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-11T15:59:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Tokenized Markets Still Demand Legal Trust, Fed's Waller Says",
+     "url": "https://thetechnews.com/posts/fed-waller-tokenized-markets-legal-trust",
+     "source": "thetechnews.com",
+     "published": "2026-12-11T15:59:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Waller makes the case for smaller, steadier rate hikes",
+     "url": "https://www.msn.com/en-us/money/economy/fed-s-waller-makes-the-case-for-smaller-steadier-rate-hikes/ar-AA2jmXBS",
+     "source": "Barron's",
+     "published": "2026-12-11T14:35:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Waller Backs a January Rate Hike After Deleting Trump's Email Demanding Cuts",
+     "url": "https://beincrypto.com/fed-waller-rate-hikes-trump-email/",
+     "source": "BeInCrypto",
+     "published": "2026-12-11T14:00:00Z",
+     "tone": {
+      "score": -0.2,
+      "hawk": 1.0,
+      "dove": 1.5,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut",
+     "url": "https://finance.yahoo.com/economy/policy/articles/fed-waller-says-deleted-trump-210723656.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-11T13:07:00Z",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 1.5,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.182,
+    "scale": 0.36,
+    "n": 6
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "dove",
+     "detail": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "dove",
+     "detail": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting. Absent and not voting was Adriana D. Kugler",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 65.6,
+    "days_left": 1146
+   }
+  },
+  {
+   "id": "fed-collins",
+   "name": "Susan M. Collins",
+   "surname": "Collins",
+   "aliases": [
+    "Susan Collins"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Boston",
+   "institution": "Federal Reserve Bank of Boston",
+   "role": "President",
+   "since": "2022-07-01",
+   "term_end": "2031-02-28",
+   "stance": 0.0,
+   "blurb": "Backs a steady, gradual path of hikes and sees risks on both sides; highlights housing costs as an inflation and hiring problem. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ],
+   "official_role": "President and Chief Executive Officer",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-boston.htm",
+   "voter": false,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [
+    {
+     "title": "Susan Collins questions Trump DOJ over funneling funds to D.C. arch, ballroom",
+     "url": "https://www.pressherald.com/2026/12/08/susan-collins-questions-trump-doj-over-funneling-funds-to-d-c-arch-ballroom/",
+     "source": "The Portland Press Herald",
+     "published": "2026-12-08T10:25:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Susan Collins, Troy Jackson teams meet to talk transition",
+     "url": "https://www.pressherald.com/2026/12/07/susan-collins-troy-jackson-teams-meet-to-talk-transition/",
+     "source": "The Portland Press Herald",
+     "published": "2026-12-07T14:01:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Troy Jackson, Susan Collins have ‘constructive’ talk on constituent casework",
+     "url": "https://www.bangordailynews.com/2026/12/07/politics/washington/troy-jackson-susan-collins-talk-constituent-casework/",
+     "source": "Bangor Daily News",
+     "published": "2026-12-07T06:17:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Troy Jackson’s and Susan Collins’ teams expected to hold first transition talks Monday",
+     "url": "https://www.bangordailynews.com/2026/12/04/politics/washington/troy-jackson-susan-collins-senate-transition-joam40zk0w/",
+     "source": "Bangor Daily News",
+     "published": "2026-12-03T22:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Susan Collins Bill on Federal Workers’ Compensation Care Heads to President After House Passage",
+     "url": "https://www.themainewire.com/2026/12/susan-collins-bill-on-federal-workers-compensation-care-heads-to-president-after-house-passage/",
+     "source": "The Maine Wire",
+     "published": "2026-12-02T03:44:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Grateful for Sen. Susan Collins’ service and legacy | Letter",
+     "url": "https://www.pressherald.com/2026/11/30/grateful-for-sen-susan-collins-service-and-legacy-letter/",
+     "source": "The Portland Press Herald",
+     "published": "2026-11-30T13:11:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Buyers' Remorse: Here's Why Maine Voters Are Starting to Regret Ousting Susan Collins",
+     "url": "https://townhall.com/news/amy-curtis/2026/11/23/mainers-regret-electing-troy-jackson-n2686912",
+     "source": "Townhall",
+     "published": "2026-11-23T00:30:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 51.4,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-williams",
+   "name": "John C. Williams",
+   "surname": "Williams",
+   "aliases": [
+    "John Williams"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "New York",
+   "institution": "Federal Reserve Bank of New York",
+   "role": "President; FOMC Vice Chair (permanent voter)",
+   "since": "2018-06-18",
+   "term_end": "2031-02-28",
+   "stance": 0.5,
+   "blurb": "Permanent voter and leadership voice. Says inflation remains too high and further hikes are possible; usually signals where the core of the Committee is heading.",
+   "notes": [],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-new-york.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": true,
+   "speeches": [],
+   "news": [
+    {
+     "title": "Russell 2000 Under Pressure as Fed's Williams Keeps Rate Hikes in Play",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/russell-2000-fed-williams-rate-hikes",
+     "source": "Admiral Markets",
+     "published": "2026-11-25T01:41:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+     "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+     "source": "CNBC",
+     "published": "2026-11-24T13:33:26Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Williams says Fed should take action ‘over time’ on inflation",
+     "url": "https://www.americanbanker.com/external-article/williams-says-fed-should-take-action-over-time-on-inflation",
+     "source": "American Banker",
+     "published": "2026-11-24T12:34:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "The New York Fed’s John Williams Won’t Rule Out Back-to-Back Rate Hikes",
+     "url": "https://247wallst.com/investing/2026/11/24/the-new-york-feds-john-williams-wont-rule-out-back-to-back-rate-hikes/",
+     "source": "24/7 Wall St.",
+     "published": "2026-11-24T06:53:00Z",
+     "tone": {
+      "score": -1.0,
+      "hawk": 0.0,
+      "dove": 3.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "US Fed’s Williams says inflation still too high, signals more rate hikes possible",
+     "url": "https://www.straitstimes.com/business/us-fed-has-work-to-do-to-lower-inflation-williams-says",
+     "source": "The Straits Times",
+     "published": "2026-11-24T01:21:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 4.5,
+      "dove": 0.0,
+      "hits": 3,
+      "policy_terms": 2
+     },
+     "scoop": false
+    },
+    {
+     "title": "Fed Rate Hike Bets Build Ahead Of December Meet: Fed’s John Williams Says Inflation Still ‘Too High’",
+     "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-bets-build-010928511.html",
+     "source": "Yahoo Finance",
+     "published": "2026-11-23T17:09:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 2
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 0.432,
+    "scale": 0.86,
+    "n": 4
+   },
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 66.8,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-paulson",
+   "name": "Anna Paulson",
+   "surname": "Paulson",
+   "aliases": [
+    "Anna Paulson"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Philadelphia",
+   "institution": "Federal Reserve Bank of Philadelphia",
+   "role": "President",
+   "since": "2025-07-01",
+   "term_end": "2031-02-28",
+   "stance": 0.5,
+   "blurb": "Leaned dovish in 2025 but now says the Fed has more tightening to do and is open to back-to-back hikes at a deliberate pace. Has voted with the majority all year.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-philadelphia.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 25.6,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-hammack",
+   "name": "Beth M. Hammack",
+   "surname": "Hammack",
+   "aliases": [
+    "Beth Hammack"
+   ],
+   "seat": "president",
+   "district": "Cleveland",
+   "institution": "Federal Reserve Bank of Cleveland",
+   "role": "President",
+   "since": "2024-08-21",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Most frequent hawkish dissenter of 2026: against the easing bias (Apr), for a hike (Jul) and for a hike again (Oct). Favours a steady pace of 25bp hikes and links the AI data-centre boom to inflation.",
+   "notes": [
+    "Voter in 2026, alternate in 2027"
+   ],
+   "official_role": "President and Chief Executive Officer",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-cleveland.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "hawk",
+     "detail": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "hawk",
+     "detail": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "hawk",
+     "detail": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 35.4,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-barkin",
+   "name": "Thomas I. Barkin",
+   "surname": "Barkin",
+   "aliases": [
+    "Tom Barkin",
+    "Thomas Barkin"
+   ],
+   "seat": "president",
+   "district": "Richmond",
+   "institution": "Federal Reserve Bank of Richmond",
+   "role": "President",
+   "since": "2018-01-01",
+   "term_end": "2031-02-28",
+   "stance": -0.5,
+   "blurb": "Accepts the inflation fight is not over but wants policy moved 'with care'; one of the more cautious voices on the pace of hikes. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ],
+   "official_role": "President and Chief Executive Officer",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-richmond.htm",
+   "voter": false,
+   "alternate": true,
+   "voter_next_year": true,
+   "speeches": [],
+   "news": [
+    {
+     "title": "Fed’s Barkin says businesses are determined to pass along broad price pressures",
+     "url": "https://www.fxstreet.com/news/feds-barkin-says-businesses-are-determined-to-pass-along-broad-price-pressures-202612111652",
+     "source": "FXStreet",
+     "published": "2026-12-11T08:52:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Barkin Warns on Inflation Pressure, Defends Fed Rate Hike Despite Stock Slump",
+     "url": "https://en.bloomingbit.io/feed/news/126431",
+     "source": "en.bloomingbit",
+     "published": "2026-12-11T04:25:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 2
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 1
+   },
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 68.0,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-venable",
+   "name": "Cheryl Venable",
+   "surname": "Venable",
+   "aliases": [
+    "Cheryl Venable"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Atlanta",
+   "institution": "Federal Reserve Bank of Atlanta",
+   "role": "Interim President (First VP)",
+   "since": "2026-03-01",
+   "term_end": null,
+   "stance": null,
+   "blurb": "First VP and COO running the Atlanta Fed since Raphael Bostic retired (Feb 2026) while the search for a permanent president continues. No public policy views on record. Atlanta holds a voting seat in 2027.",
+   "notes": [
+    "Interim: no stance placement",
+    "Atlanta votes in 2027"
+   ],
+   "official_role": "Interim President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-atlanta.htm",
+   "voter": false,
+   "alternate": true,
+   "voter_next_year": true,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Not placed",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": null
+  },
+  {
+   "id": "fed-goolsbee",
+   "name": "Austan D. Goolsbee",
+   "surname": "Goolsbee",
+   "aliases": [
+    "Austan Goolsbee"
+   ],
+   "seat": "president",
+   "district": "Chicago",
+   "institution": "Federal Reserve Bank of Chicago",
+   "role": "President",
+   "since": "2023-01-09",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Dissented against the December 2025 cut. Warns that stubborn inflation could force more aggressive hikes and has not ruled out a larger December move. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-chicago.htm",
+   "voter": false,
+   "alternate": true,
+   "voter_next_year": true,
+   "speeches": [],
+   "news": [
+    {
+     "title": "Chicago Fed President Goolsbee: 'Inflation Is Worsening ... Response May Be Too Late'",
+     "url": "https://en.fnnews.com/news/202612120332234179",
+     "source": "en.fnnews.com",
+     "published": "2026-12-11T19:54:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+     "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+     "source": "CNBC",
+     "published": "2026-12-11T16:23:44Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Chicago Fed's Goolsbee Flags Worsening Inflation in Services and AI-Linked Electronics",
+     "url": "https://www.briefs.co/news/chicago-fed-s-goolsbee-flags-worsening-inflation-in-services/",
+     "source": "briefs",
+     "published": "2026-12-11T16:21:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Fed's Goolsbee worries that inflation is getting worse; Waller presses case for more hikes",
+     "url": "https://www.msn.com/en-us/money/economy/fed-s-goolsbee-worries-that-inflation-is-getting-worse-waller-presses-case-for-more-hikes/ar-AA2jmrx8",
+     "source": "CNBC",
+     "published": "2026-12-11T11:52:02Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 2.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "Was the Fed Late to Hike Interest Rates? Chicago Fed President Goolsbee Weighs In",
+     "url": "https://www.tipranks.com/news/was-the-fed-late-to-hike-interest-rates-chicago-fed-president-goolsbee-weighs-in",
+     "source": "TipRanks",
+     "published": "2026-12-11T11:22:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "The Fed May Be Behind the Curve Again, Goolsbee Warns",
+     "url": "https://www.barrons.com/articles/fed-goolsbee-inflation-interest-rate-hikes-c93ed219",
+     "source": "Barron's",
+     "published": "2026-12-11T11:10:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "Fed’s Goolsbee: Interest Rate Hikes Could Accelerate If Inflation Worsens",
+     "url": "https://en.bitcoinsistemi.com/fed-s-goolsbee-interest-rate-hikes-could-accelerate-if-inflation-worsens/",
+     "source": "en.bitcoinsistemi",
+     "published": "2026-12-11T09:40:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 2
+     },
+     "scoop": false
+    },
+    {
+     "title": "Goolsbee: Fed May Need to Get More Aggressive if Inflation Worsens",
+     "url": "https://www.newsmax.com/finance/streettalk/austan-goolsbee-federal-reserve-inflation/2026/12/11/id/1279248/",
+     "source": "Newsmax",
+     "published": "2026-12-11T09:26:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 4
+   },
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "hawk",
+     "detail": "preferred no change to the target range for the federal funds rate at this meeting",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 48.2,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-musalem",
+   "name": "Alberto G. Musalem",
+   "surname": "Musalem",
+   "aliases": [
+    "Alberto Musalem"
+   ],
+   "seat": "president",
+   "district": "St. Louis",
+   "institution": "Federal Reserve Bank of St. Louis",
+   "role": "President",
+   "since": "2024-04-02",
+   "term_end": "2031-02-28",
+   "stance": 2.0,
+   "blurb": "Among the most hawkish presidents: said in November that up to four more hikes may be needed in the coming months. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ],
+   "official_role": "President and Chief Executive Officer",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-st-louis.htm",
+   "voter": false,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 39.0,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-kashkari",
+   "name": "Neel Kashkari",
+   "surname": "Kashkari",
+   "aliases": [],
+   "seat": "president",
+   "district": "Minneapolis",
+   "institution": "Federal Reserve Bank of Minneapolis",
+   "role": "President",
+   "since": "2016-01-01",
+   "term_end": "2031-02-28",
+   "stance": 1.0,
+   "blurb": "Dissented against the easing bias in April and for a hike in July 2026. Argues markets expect more hikes than officials currently pencil in.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-minneapolis.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "hawk",
+     "detail": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "hawk",
+     "detail": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 72.2,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-schmid",
+   "name": "Jeffrey R. Schmid",
+   "surname": "Schmid",
+   "aliases": [
+    "Jeff Schmid",
+    "Jeffrey Schmid"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Kansas City",
+   "institution": "Federal Reserve Bank of Kansas City",
+   "role": "President",
+   "since": "2023-08-21",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Dissented against the December 2025 cut. Says inflation is running too hot and warns against treating the oil shock as transitory. Non-voter until 2028.",
+   "notes": [
+    "Non-voter 2026-27; voter in 2028"
+   ],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-kansas-city.htm",
+   "voter": false,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "hawk",
+     "detail": "preferred no change to the target range for the federal funds rate at this meeting",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "for",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "for",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 44.0,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-logan",
+   "name": "Lorie K. Logan",
+   "surname": "Logan",
+   "aliases": [
+    "Lorie Logan"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "Dallas",
+   "institution": "Federal Reserve Bank of Dallas",
+   "role": "President",
+   "since": "2022-08-22",
+   "term_end": "2031-02-28",
+   "stance": 1.5,
+   "blurb": "Joined the April and July 2026 hawkish dissents. Ex-New York Fed markets chief: focuses on Treasury-market plumbing and argues US oil output cannot plug the global supply gap.",
+   "notes": [
+    "Voter in 2026, rotates off in 2027"
+   ],
+   "official_role": "President and Chief Executive Officer",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-dallas.htm",
+   "voter": true,
+   "alternate": false,
+   "voter_next_year": false,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "for",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "hawk",
+     "detail": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "hawk",
+     "detail": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "for",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 50.5,
+    "days_left": 1539
+   }
+  },
+  {
+   "id": "fed-daly",
+   "name": "Mary C. Daly",
+   "surname": "Daly",
+   "aliases": [
+    "Mary Daly"
+   ],
+   "ambiguous": true,
+   "seat": "president",
+   "district": "San Francisco",
+   "institution": "Federal Reserve Bank of San Francisco",
+   "role": "President",
+   "since": "2018-10-01",
+   "term_end": "2031-02-28",
+   "stance": 0.0,
+   "blurb": "Supports hiking but with a 'measured', thoughtful approach; says how much tightening, and when, is not yet decided. Becomes a voter in 2027.",
+   "notes": [
+    "Alternate in 2026, voter in 2027"
+   ],
+   "official_role": "President",
+   "url": "https://www.federalreserve.gov/aboutthefed/federal-reserve-system-san-francisco.htm",
+   "voter": false,
+   "alternate": true,
+   "voter_next_year": true,
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [
+    {
+     "date": "2026-12-09",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-10-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-09-16",
+     "vote": "nv",
+     "action": "hike"
+    },
+    {
+     "date": "2026-07-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-06-17",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-04-29",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-03-18",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2026-01-28",
+     "vote": "nv",
+     "action": "hold"
+    },
+    {
+     "date": "2025-12-10",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-10-29",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-09-17",
+     "vote": "nv",
+     "action": "cut"
+    },
+    {
+     "date": "2025-07-30",
+     "vote": "nv",
+     "action": "hold"
+    }
+   ],
+   "term": {
+    "pct": 66.0,
+    "days_left": 1539
+   }
+  }
+ ],
+ "departed": [],
+ "decisions": [
+  {
+   "date": "2025-07-30",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    4.25,
+    4.5
+   ],
+   "midpoint": 4.375,
+   "tally": "9–2",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+   "dissents": [
+    {
+     "name": "Michelle W. Bowman",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting. Absent and not voting was Adriana D. Kugler",
+     "direction": "dove"
+    },
+    {
+     "name": "Christopher J. Waller",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting. Absent and not voting was Adriana D. Kugler",
+     "direction": "dove"
+    }
+   ]
+  },
+  {
+   "date": "2025-09-17",
+   "action": "cut",
+   "move_bp": -25,
+   "range": [
+    4.0,
+    4.25
+   ],
+   "midpoint": 4.125,
+   "tally": "11–1",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting",
+     "direction": "dove"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-29",
+   "action": "cut",
+   "move_bp": -25,
+   "range": [
+    3.75,
+    4.0
+   ],
+   "midpoint": 3.875,
+   "tally": "10–1",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting, and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting",
+     "direction": "dove"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-10",
+   "action": "cut",
+   "move_bp": -25,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "9–3",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting",
+     "direction": "dove"
+    },
+    {
+     "name": "Austan D. Goolsbee",
+     "preference": "preferred no change to the target range for the federal funds rate at this meeting",
+     "direction": "hawk"
+    },
+    {
+     "name": "Jeffrey R. Schmid",
+     "preference": "preferred no change to the target range for the federal funds rate at this meeting",
+     "direction": "hawk"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-28",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "10–2",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "dove"
+    },
+    {
+     "name": "Christopher J. Waller",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "dove"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-18",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "11–1",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "dove"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-29",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "8–4",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+   "dissents": [
+    {
+     "name": "Stephen I. Miran",
+     "preference": "preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "dove"
+    },
+    {
+     "name": "Beth M. Hammack",
+     "preference": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "direction": "hawk"
+    },
+    {
+     "name": "Neel Kashkari",
+     "preference": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "direction": "hawk"
+    },
+    {
+     "name": "Lorie K. Logan",
+     "preference": "supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time",
+     "direction": "hawk"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-17",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "12–0",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+   "dissents": []
+  },
+  {
+   "date": "2026-07-29",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.5,
+    3.75
+   ],
+   "midpoint": 3.625,
+   "tally": "9–3",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+   "dissents": [
+    {
+     "name": "Beth M. Hammack",
+     "preference": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "hawk"
+    },
+    {
+     "name": "Neel Kashkari",
+     "preference": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "hawk"
+    },
+    {
+     "name": "Lorie K. Logan",
+     "preference": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "hawk"
+    }
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "action": "hike",
+   "move_bp": 25,
+   "range": [
+    3.75,
+    4.0
+   ],
+   "midpoint": 3.875,
+   "tally": "12–0",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+   "dissents": []
+  },
+  {
+   "date": "2026-10-28",
+   "action": "hold",
+   "move_bp": 0,
+   "range": [
+    3.75,
+    4.0
+   ],
+   "midpoint": 3.875,
+   "tally": "10–2",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+   "dissents": [
+    {
+     "name": "Lisa D. Cook",
+     "preference": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "hawk"
+    },
+    {
+     "name": "Beth M. Hammack",
+     "preference": "preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting",
+     "direction": "hawk"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "action": "hike",
+   "move_bp": 25,
+   "range": [
+    4.0,
+    4.25
+   ],
+   "midpoint": 4.125,
+   "tally": "12–0",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "dissents": []
+  }
+ ],
+ "statement": {
+  "latest": {
+   "date": "2026-12-09",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "paragraphs": [
+    "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
+    "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+    "Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+    "Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability."
+   ]
+  },
+  "previous": {
+   "date": "2026-10-28",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+  },
+  "diff": {
+   "html": "<p>The Federal Open Market Committee approved the following statement for release by a <del>10 – 2</del> <ins>12-0</ins> vote:</p><p>The Committee decided to <del>maintain</del> <ins>raise</ins> the target range for the federal funds rate <del>at</del> <ins>by</ins> <del>3-3</del> <ins>1</ins>/<ins>4 percentage point to </ins>4 to <ins>4-1/</ins>4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.</p><p>Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.</p><p>Inflation remains elevated. <del>The</del> <ins>Today's</ins> <del>accumulation</del> <ins>policy</ins> <del>of more information</del> <ins>action</ins> will help <del>the Committee determine the policy stance appropriate to ensure</del> <ins>support</ins> a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.<del></p><p>Voting against the monetary policy action were Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.</del></p>",
+   "added_words": 13,
+   "removed_words": 53,
+   "similarity": 0.805
+  }
+ },
+ "projections": {
+  "type": "sep",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+  "date": "2026-12-09",
+  "years": [
+   "2026",
+   "2027",
+   "2028",
+   "2029",
+   "Longer run"
+  ],
+  "median": {
+   "gdp": [
+    2.9,
+    2.5,
+    2.2,
+    2.3,
+    2.2
+   ],
+   "unemployment": [
+    4.1,
+    4.2,
+    4.2,
+    4.2,
+    4.2
+   ],
+   "pce": [
+    3.7,
+    2.4,
+    2.2,
+    2.0,
+    2.0
+   ],
+   "core_pce": [
+    3.3,
+    2.7,
+    2.3,
+    2.0,
+    null
+   ],
+   "fed_funds": [
+    4.1,
+    4.6,
+    4.1,
+    3.6,
+    3.4
+   ]
+  },
+  "prev_median": {
+   "gdp": [
+    2.3,
+    2.4,
+    2.2,
+    2.1,
+    2.0
+   ],
+   "unemployment": [
+    4.1,
+    4.1,
+    4.1,
+    4.1,
+    4.2
+   ],
+   "pce": [
+    3.7,
+    2.3,
+    2.1,
+    2.0,
+    2.0
+   ],
+   "core_pce": [
+    3.4,
+    2.5,
+    2.2,
+    2.0,
+    null
+   ],
+   "fed_funds": [
+    4.1,
+    4.1,
+    3.9,
+    3.6,
+    3.2
+   ]
+  },
+  "central_tendency": {
+   "gdp": [
+    "2.8–2.9",
+    "2.2–2.5",
+    "2.2–2.4",
+    "2.1–2.4",
+    "2.0–2.2"
+   ],
+   "unemployment": [
+    "4.1",
+    "4.1–4.4",
+    "4.1–4.5",
+    "4.0–4.3",
+    "4.0–4.3"
+   ],
+   "pce": [
+    "3.6–3.7",
+    "2.2–2.6",
+    "2.1–2.3",
+    "2.0–2.1",
+    "2.0"
+   ],
+   "core_pce": [
+    "3.3–3.4",
+    "2.6–2.9",
+    "2.2–2.4",
+    "2.0–2.1",
+    ""
+   ],
+   "fed_funds": [
+    "4.1",
+    "4.6–4.9",
+    "3.9–4.6",
+    "3.4–3.9",
+    "3.1–3.6"
+   ]
+  },
+  "range": {
+   "gdp": [
+    "2.7–3.2",
+    "1.5–2.7",
+    "1.6–2.6",
+    "1.8–2.5",
+    "1.7–2.5"
+   ],
+   "unemployment": [
+    "4.0–4.2",
+    "4.0–4.6",
+    "3.9–4.7",
+    "3.8–4.5",
+    "3.8–4.5"
+   ],
+   "pce": [
+    "3.2–3.8",
+    "2.0–2.6",
+    "2.0–2.4",
+    "2.0–2.1",
+    "2.0"
+   ],
+   "core_pce": [
+    "3.1–3.6",
+    "2.2–3.0",
+    "2.1–2.4",
+    "2.0–2.1",
+    ""
+   ],
+   "fed_funds": [
+    "4.1",
+    "3.6–4.9",
+    "3.6–4.9",
+    "3.1–4.1",
+    "3.0–4.0"
+   ]
+  },
+  "dots": {
+   "years": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "Longer run"
+   ],
+   "levels": [
+    {
+     "level": 4.875,
+     "counts": [
+      0,
+      8,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "level": 4.625,
+     "counts": [
+      0,
+      9,
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "level": 4.375,
+     "counts": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    {
+     "level": 4.125,
+     "counts": [
+      18,
+      0,
+      5,
+      2,
+      0
+     ]
+    },
+    {
+     "level": 4.0,
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "level": 3.875,
+     "counts": [
+      0,
+      0,
+      5,
+      6,
+      2
+     ]
+    },
+    {
+     "level": 3.625,
+     "counts": [
+      0,
+      1,
+      1,
+      4,
+      3
+     ]
+    },
+    {
+     "level": 3.5,
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    },
+    {
+     "level": 3.375,
+     "counts": [
+      0,
+      0,
+      0,
+      3,
+      3
+     ]
+    },
+    {
+     "level": 3.25,
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "level": 3.125,
+     "counts": [
+      0,
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "level": 3.0,
+     "counts": [
+      0,
+      0,
+      0,
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  "prev_label": "September projection"
+ },
+ "calendar": [
+  {
+   "date": "2027-01-27",
+   "sep": false,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-03-17",
+   "sep": true,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-04-28",
+   "sep": false,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-06-09",
+   "sep": true,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-07-28",
+   "sep": false,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-09-15",
+   "sep": true,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-10-27",
+   "sep": false,
+   "unscheduled": false
+  },
+  {
+   "date": "2027-11-17",
+   "sep": true,
+   "unscheduled": false
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-09",
+   "type": "meeting",
+   "text": "FOMC decision with new SEP and dot plot"
+  },
+  {
+   "date": "2027-01-01",
+   "type": "rotation",
+   "text": "Voter rotation: Chicago (Goolsbee), Richmond (Barkin), Atlanta (president TBD) and San Francisco (Daly) replace Cleveland, Philadelphia, Dallas and Minneapolis"
+  },
+  {
+   "date": "pending",
+   "type": "vacancy",
+   "text": "Atlanta Fed presidential search ongoing; Cheryl Venable interim"
+  },
+  {
+   "date": "pending",
+   "type": "legal",
+   "text": "Lisa Cook removal litigation still ongoing after Jun 2026 Supreme Court ruling"
+  },
+  {
+   "date": "2027-09-12",
+   "type": "term",
+   "text": "Jefferson's term as Vice Chair ends"
+  },
+  {
+   "date": "2028-01-31",
+   "type": "term",
+   "text": "Powell's Board term ends"
+  }
+ ],
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current FOMC (tightening cycle that began Sep 2026)",
+ "curated_asof": "2026-12-07",
+ "errors": {},
+ "sources": [
+  "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+  "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "https://www.federalreserve.gov/aboutthefed/bios/board/default.htm",
+  "https://www.federalreserve.gov/feeds/speeches.xml"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "alerts": [
+  {
+   "bank": "fed",
+   "type": "pricing",
+   "title": "FED: 2027-01-27 meeting now prices +18bp (-25bp)",
+   "body": "Probability of a move: 70.3%. Previous alert level: +42bp.",
+   "url": "https://centralbank.watch/federal-reserve/",
+   "time": "2026-12-09T20:06:48Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "fed",
+   "type": "decision",
+   "title": "FED decision: hike +25bp, vote 12–0",
+   "body": "No dissents.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "time": "2026-12-09T19:06:42Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  }
+ ],
+ "channels": {
+  "ntfy": false,
+  "email": false
+ }
+}

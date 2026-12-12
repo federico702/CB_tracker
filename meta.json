@@ -1,0 +1,111 @@
+{
+ "run_started": "2026-12-12T18:11:08Z",
+ "modules": {
+  "news": {
+   "ok": true,
+   "secs": 34.7,
+   "items": 1024,
+   "clusters": 300,
+   "new": 2,
+   "sources": {
+    "fed_press": 15,
+    "fed_speeches": 15,
+    "fed_testimony": 15,
+    "ecb_press": 15,
+    "ecb_blog": 15,
+    "boe_news": 50,
+    "boe_speeches": 50,
+    "ft_cb": 25,
+    "ft_econ": 25,
+    "wsj_markets": 20,
+    "wsj_world": 20,
+    "wsj_econ": 20,
+    "mw_pulse": 30,
+    "mw_top": 10,
+    "cnbc_econ": 30,
+    "cnbc_fin": 30,
+    "investinglive": 25,
+    "guardian_econ": 20,
+    "bbc_business": 54,
+    "nyt_econ": 20,
+    "politico_eu": 0,
+    "euronews_biz": 50,
+    "centralbanking": 50,
+    "sky_business": 10,
+    "bing_fed_0": 12,
+    "bing_fed_1": 9,
+    "bing_fed_2": 12,
+    "bing_fed_3": 12,
+    "bing_ecb_4": 12,
+    "bing_ecb_5": 10,
+    "bing_ecb_6": 12,
+    "bing_ecb_7": 12,
+    "bing_boe_8": 12,
+    "bing_boe_9": 9,
+    "bing_boe_10": 12,
+    "bing_fed_11": 12,
+    "bing_ecb_12": 12,
+    "bing_boe_13": 12,
+    "bing_fed_14": 10,
+    "bing_fed_15": 10,
+    "bing_fed_16": 2,
+    "bing_fed_17": 11,
+    "bing_fed_18": 11,
+    "bing_fed_19": 11,
+    "bing_ecb_20": 12,
+    "bing_ecb_21": 12,
+    "bing_ecb_22": 12
+   }
+  },
+  "fed": {
+   "ok": true,
+   "secs": 2.1,
+   "errors": {}
+  },
+  "ecb": {
+   "ok": true,
+   "secs": 5.1,
+   "errors": {}
+  },
+  "boe": {
+   "ok": true,
+   "secs": 0.4,
+   "errors": {}
+  },
+  "implied": {
+   "ok": true,
+   "secs": 2.3
+  },
+  "alerts": {
+   "ok": true,
+   "secs": 0.0,
+   "sent": 0
+  }
+ },
+ "http": {
+  "requests": 60,
+  "by_host": {
+   "www.federalreserve.gov": 6,
+   "www.ecb.europa.eu": 8,
+   "www.bankofengland.co.uk": 3,
+   "www.ft.com": 2,
+   "feeds.a.dj.com": 3,
+   "feeds.content.dowjones.io": 2,
+   "search.cnbc.com": 2,
+   "investinglive.com": 1,
+   "www.theguardian.com": 1,
+   "feeds.bbci.co.uk": 1,
+   "rss.nytimes.com": 1,
+   "www.politico.eu": 1,
+   "www.euronews.com": 1,
+   "www.centralbanking.com": 1,
+   "feeds.skynews.com": 1,
+   "www.bing.com": 23,
+   "centralbank.watch": 3
+  },
+  "failures": {
+   "www.ecb.europa.eu": 1
+  }
+ },
+ "run_finished": "2026-12-12T18:11:53Z"
+}

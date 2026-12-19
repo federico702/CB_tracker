@@ -1,0 +1,2938 @@
+{
+ "bank": "ecb",
+ "name": "European Central Bank",
+ "updated": "2026-12-19T12:54:03Z",
+ "policy": {
+  "label": "2.75%",
+  "rate": 2.75,
+  "instrument": "Deposit facility rate",
+  "mro": 2.9,
+  "mlf": 3.15,
+  "last_decision": {
+   "date": "2026-12-17",
+   "action": "hike",
+   "move_bp": 25,
+   "dfr": 2.75,
+   "mro": 2.9,
+   "mlf": 3.15,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  "next_meeting": {
+   "date": "2027-02-04"
+  }
+ },
+ "voting": {
+  "month": "December 2026",
+  "next_meeting": "2027-02-04",
+  "rotation_years": [
+   "2026"
+  ],
+  "note": "Executive Board members always vote. NCB governors rotate monthly: the five largest economies share 4 votes, the other 16 governors share 11. Individual votes are not published."
+ },
+ "implied": {
+  "source": "centralbank.watch",
+  "source_url": "https://centralbank.watch/european-central-bank/",
+  "license": "CC BY 4.0",
+  "compare_url": "https://rateprobability.com/ecb",
+  "as_of": "2026-12-18",
+  "fetched": "2026-12-19T12:24:23Z",
+  "current": 2.75,
+  "headline": "Markets price 41 bp of tightening in total — about 1.6 hikes — across the next 8 meetings.",
+  "total_bp": 41.0,
+  "meetings": [
+   {
+    "date": "2027-02-04",
+    "move_prob": 100.0,
+    "move_bp": 28.1,
+    "direction": "hike",
+    "level": 2.78,
+    "p_higher": 94.5,
+    "p_same": 5.5,
+    "p_lower": 0.0,
+    "vs_current_bp": 3.0
+   },
+   {
+    "date": "2027-03-18",
+    "move_prob": 49.6,
+    "move_bp": 12.4,
+    "direction": "hike",
+    "level": 2.91,
+    "p_higher": 97.2,
+    "p_same": 2.8,
+    "p_lower": 0.0,
+    "vs_current_bp": 16.0
+   },
+   {
+    "date": "2027-04-29",
+    "move_prob": 12.8,
+    "move_bp": 3.2,
+    "direction": "hike",
+    "level": 2.94,
+    "p_higher": 97.6,
+    "p_same": 2.4,
+    "p_lower": 0.0,
+    "vs_current_bp": 19.0
+   },
+   {
+    "date": "2027-06-10",
+    "move_prob": 9.2,
+    "move_bp": 2.3,
+    "direction": "hike",
+    "level": 2.96,
+    "p_higher": 97.8,
+    "p_same": 2.2,
+    "p_lower": 0.0,
+    "vs_current_bp": 21.0
+   },
+   {
+    "date": "2027-07-22",
+    "move_prob": 7.1,
+    "move_bp": 1.8,
+    "direction": "hike",
+    "level": 2.98,
+    "p_higher": 98.0,
+    "p_same": 2.0,
+    "p_lower": 0.0,
+    "vs_current_bp": 23.0
+   },
+   {
+    "date": "2027-09-09",
+    "move_prob": 4.6,
+    "move_bp": -1.1,
+    "direction": "cut",
+    "level": 2.97,
+    "p_higher": 96.5,
+    "p_same": 3.4,
+    "p_lower": 0.1,
+    "vs_current_bp": 22.0
+   },
+   {
+    "date": "2027-10-28",
+    "move_prob": 6.9,
+    "move_bp": -1.7,
+    "direction": "cut",
+    "level": 2.95,
+    "p_higher": 94.4,
+    "p_same": 5.3,
+    "p_lower": 0.3,
+    "vs_current_bp": 20.0
+   },
+   {
+    "date": "2027-12-16",
+    "move_prob": 17.3,
+    "move_bp": -4.3,
+    "direction": "cut",
+    "level": 2.91,
+    "p_higher": 88.7,
+    "p_same": 10.0,
+    "p_lower": 1.3,
+    "vs_current_bp": 16.0
+   }
+  ],
+  "paths": {
+   "today": [
+    {
+     "date": "2027-02-04",
+     "rate": 2.781,
+     "lower": 2.6641,
+     "upper": 2.8979,
+     "mean_change_bp": 28.1,
+     "modal_change_bp": 25.0,
+     "modal_prob": 76.6
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 2.905,
+     "lower": 2.7339,
+     "upper": 3.0762,
+     "mean_change_bp": 40.5,
+     "modal_change_bp": 50.0,
+     "modal_prob": 47.0
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 2.937,
+     "lower": 2.7465,
+     "upper": 3.1274,
+     "mean_change_bp": 43.7,
+     "modal_change_bp": 50.0,
+     "modal_prob": 46.3
+    },
+    {
+     "date": "2027-06-10",
+     "rate": 2.9601,
+     "lower": 2.7563,
+     "upper": 3.1638,
+     "mean_change_bp": 46.0,
+     "modal_change_bp": 50.0,
+     "modal_prob": 45.4
+    },
+    {
+     "date": "2027-07-22",
+     "rate": 2.9779,
+     "lower": 2.7642,
+     "upper": 3.1915,
+     "mean_change_bp": 47.8,
+     "modal_change_bp": 50.0,
+     "modal_prob": 44.5
+    },
+    {
+     "date": "2027-09-09",
+     "rate": 2.9664,
+     "lower": 2.7464,
+     "upper": 3.1863,
+     "mean_change_bp": 46.6,
+     "modal_change_bp": 50.0,
+     "modal_prob": 43.3
+    },
+    {
+     "date": "2027-10-28",
+     "rate": 2.9492,
+     "lower": 2.7204,
+     "upper": 3.1781,
+     "mean_change_bp": 44.9,
+     "modal_change_bp": 50.0,
+     "modal_prob": 41.6
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 2.9059,
+     "lower": 2.6583,
+     "upper": 3.1535,
+     "mean_change_bp": 40.6,
+     "modal_change_bp": 50.0,
+     "modal_prob": 37.3
+    }
+   ],
+   "one_week": [
+    {
+     "date": "2026-12-17",
+     "rate": 2.7278,
+     "lower": 2.6566,
+     "upper": 2.7989,
+     "mean_change_bp": 22.8,
+     "modal_change_bp": 25.0,
+     "modal_prob": 91.1
+    },
+    {
+     "date": "2027-02-04",
+     "rate": 2.7742,
+     "lower": 2.6537,
+     "upper": 2.8946,
+     "mean_change_bp": 27.4,
+     "modal_change_bp": 25.0,
+     "modal_prob": 75.8
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 2.9024,
+     "lower": 2.7288,
+     "upper": 3.076,
+     "mean_change_bp": 40.2,
+     "modal_change_bp": 50.0,
+     "modal_prob": 47.1
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 2.9509,
+     "lower": 2.7511,
+     "upper": 3.1506,
+     "mean_change_bp": 45.1,
+     "modal_change_bp": 50.0,
+     "modal_prob": 45.9
+    },
+    {
+     "date": "2027-06-10",
+     "rate": 2.9962,
+     "lower": 2.7745,
+     "upper": 3.218,
+     "mean_change_bp": 49.6,
+     "modal_change_bp": 50.0,
+     "modal_prob": 43.6
+    },
+    {
+     "date": "2027-07-22",
+     "rate": 3.0214,
+     "lower": 2.7872,
+     "upper": 3.2555,
+     "mean_change_bp": 52.1,
+     "modal_change_bp": 50.0,
+     "modal_prob": 42.0
+    },
+    {
+     "date": "2027-09-09",
+     "rate": 3.0239,
+     "lower": 2.7884,
+     "upper": 3.2593,
+     "mean_change_bp": 52.4,
+     "modal_change_bp": 50.0,
+     "modal_prob": 41.9
+    },
+    {
+     "date": "2027-10-28",
+     "rate": 3.0168,
+     "lower": 2.7777,
+     "upper": 3.2559,
+     "mean_change_bp": 51.7,
+     "modal_change_bp": 50.0,
+     "modal_prob": 41.4
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 2.9777,
+     "lower": 2.722,
+     "upper": 3.2335,
+     "mean_change_bp": 47.8,
+     "modal_change_bp": 50.0,
+     "modal_prob": 38.6
+    }
+   ],
+   "four_week": [
+    {
+     "date": "2026-12-17",
+     "rate": 2.7201,
+     "lower": 2.6391,
+     "upper": 2.8012,
+     "mean_change_bp": 22.0,
+     "modal_change_bp": 25.0,
+     "modal_prob": 88.1
+    },
+    {
+     "date": "2027-02-04",
+     "rate": 2.7823,
+     "lower": 2.6472,
+     "upper": 2.9174,
+     "mean_change_bp": 28.2,
+     "modal_change_bp": 25.0,
+     "modal_prob": 69.1
+    },
+    {
+     "date": "2027-03-18",
+     "rate": 2.9432,
+     "lower": 2.7627,
+     "upper": 3.1237,
+     "mean_change_bp": 44.3,
+     "modal_change_bp": 50.0,
+     "modal_prob": 52.3
+    },
+    {
+     "date": "2027-04-29",
+     "rate": 3.0032,
+     "lower": 2.7935,
+     "upper": 3.213,
+     "mean_change_bp": 50.3,
+     "modal_change_bp": 50.0,
+     "modal_prob": 47.0
+    },
+    {
+     "date": "2027-06-10",
+     "rate": 3.0607,
+     "lower": 2.8261,
+     "upper": 3.2954,
+     "mean_change_bp": 56.1,
+     "modal_change_bp": 50.0,
+     "modal_prob": 41.7
+    },
+    {
+     "date": "2027-07-22",
+     "rate": 3.1282,
+     "lower": 2.8686,
+     "upper": 3.3878,
+     "mean_change_bp": 62.8,
+     "modal_change_bp": 50.0,
+     "modal_prob": 35.6
+    },
+    {
+     "date": "2027-09-09",
+     "rate": 3.155,
+     "lower": 2.8842,
+     "upper": 3.4259,
+     "mean_change_bp": 65.5,
+     "modal_change_bp": 50.0,
+     "modal_prob": 33.3
+    },
+    {
+     "date": "2027-10-28",
+     "rate": 3.1787,
+     "lower": 2.8982,
+     "upper": 3.4593,
+     "mean_change_bp": 67.9,
+     "modal_change_bp": 75.0,
+     "modal_prob": 32.7
+    },
+    {
+     "date": "2027-12-16",
+     "rate": 3.1735,
+     "lower": 2.8908,
+     "upper": 3.4563,
+     "mean_change_bp": 67.4,
+     "modal_change_bp": 75.0,
+     "modal_prob": 32.3
+    }
+   ]
+  },
+  "next_meeting_history": [
+   {
+    "as_of": "2026-12-04",
+    "meeting": "2026-12-17",
+    "move_bp": 22.2,
+    "level": 2.72
+   },
+   {
+    "as_of": "2026-12-07",
+    "meeting": "2026-12-17",
+    "move_bp": 22.7,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-08",
+    "meeting": "2026-12-17",
+    "move_bp": 22.6,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-09",
+    "meeting": "2026-12-17",
+    "move_bp": 22.6,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-10",
+    "meeting": "2026-12-17",
+    "move_bp": 22.8,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-11",
+    "meeting": "2026-12-17",
+    "move_bp": 23.3,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-14",
+    "meeting": "2026-12-17",
+    "move_bp": 23.5,
+    "level": 2.74
+   },
+   {
+    "as_of": "2026-12-15",
+    "meeting": "2026-12-17",
+    "move_bp": 23.3,
+    "level": 2.73
+   },
+   {
+    "as_of": "2026-12-16",
+    "meeting": "2027-02-04",
+    "move_bp": 4.8,
+    "level": 2.78
+   },
+   {
+    "as_of": "2026-12-17",
+    "meeting": "2027-02-04",
+    "move_bp": 28.1,
+    "level": 2.78
+   },
+   {
+    "as_of": "2026-12-18",
+    "meeting": "2027-02-04",
+    "move_bp": 28.1,
+    "level": 2.78
+   }
+  ]
+ },
+ "members": [
+  {
+   "id": "ecb-lagarde",
+   "name": "Christine Lagarde",
+   "surname": "Lagarde",
+   "aliases": [],
+   "seat": "eb",
+   "country": "FR",
+   "institution": "ECB",
+   "role": "President",
+   "since": "2019-11-01",
+   "term_end": "2027-10-31",
+   "leaving": "2027-02-07",
+   "stance": 0.0,
+   "blurb": "Consensus-builder who has steered two 2026 hikes in response to the Middle East energy shock. Announced in October she will leave on 7 February 2027, nine months early, and has been picked to chair the World Economic Forum.",
+   "notes": [
+    "Leaves 7 Feb 2027; Pablo Hernández de Cos nominated as successor"
+   ],
+   "official_role": "President of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [
+    {
+     "date": "2026-11-04T11:00:00Z",
+     "kind": "blog",
+     "title": "A warning from Europe's hot summer",
+     "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261104~78299c3eaf.en.html",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "ECB raises interest rates amid 'cloud of uncertainty': President Christine Lagarde explains",
+     "url": "https://www.msn.com/en-in/money/general/ecb-raises-interest-rates-amid-cloud-of-uncertainty-president-christine-lagarde-explains/ar-AA2jV5wh",
+     "source": "Times Now",
+     "published": "2026-12-19T00:43:52Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Christine Lagarde: ECB raises rates to 2.75 percent, Bitcoin stays calm",
+     "url": "https://cryptoticker.io/en/lagarde-ecb-raises-rates-to-2-75-percent-bitcoin-calm/",
+     "source": "CryptoTicker.io",
+     "published": "2026-12-18T02:15:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Lagarde comments at ECB press conference",
+     "url": "https://www.reuters.com/markets/europe/lagarde-comments-ecb-press-conference-2026-12-17/",
+     "source": "Reuters",
+     "published": "2026-12-17T18:09:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Lagarde: ECB Is Accelerating Post-Quantum Encryption Buildout to Counter AI-Driven Security Threats",
+     "url": "https://panews.io/articles/01a286b9-047e-721c-b27e-f56449b247ce",
+     "source": "panews.io",
+     "published": "2026-12-17T17:16:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB'nin yeni başkanı De Cos, BIS'teki görevinden ayrıldı: 8 Şubat'ta Lagarde'ın koltuğunu devralacak",
+     "url": "https://istanbulticaretgazetesi.com/ecbnin-yeni-baskani-de-cos-bisteki-gorevinden-ayrildi-8-subatta-lagardein-koltugunu-devralacak",
+     "source": "İstanbul Ticaret Gazetesi",
+     "published": "2026-12-17T15:10:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB's Lagarde: Inflation to remain somewhat above target in 2028",
+     "url": "https://investinglive.com/central-banks/ecb-s-lagarde-inflation-to-remain-somewhat-above-target-in-2028/",
+     "source": "investingLive",
+     "published": "2026-12-17T14:01:30Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "source": "ECB",
+     "published": "2026-12-17T14:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "The ECB raises interest rates again, Lagarde's announcement",
+     "url": "https://www.msn.com/en-gb/video/other/the-ecb-raises-interest-rates-again-lagardes-announcement/vi-AA2jOpNr",
+     "source": "Corriere TV",
+     "published": "2026-12-17T13:31:24Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": {
+    "pct": 98.1,
+    "days_left": 50
+   }
+  },
+  {
+   "id": "ecb-vujcic",
+   "name": "Boris Vujčić",
+   "surname": "Vujčić",
+   "aliases": [
+    "Boris Vujcic",
+    "Vujcic"
+   ],
+   "seat": "eb",
+   "country": "HR",
+   "institution": "ECB",
+   "role": "Vice-President",
+   "since": "2026-06-01",
+   "term_end": "2034-05-31",
+   "stance": 1.0,
+   "blurb": "Former Croatian governor (2012-26), Vice-President since June 2026. Has hinted at further hikes (Kurier interview, late Nov) and is pushing AI adoption as a productivity story for the euro area.",
+   "notes": [],
+   "official_role": "Vice-President of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvvujcic.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [
+    {
+     "date": "2026-12-17T14:00:00Z",
+     "kind": "press",
+     "title": "Monetary policy statement (with Q&A)",
+     "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "venue": null,
+     "tone": {
+      "score": -0.368,
+      "hawk": 3.0,
+      "dove": 6.5,
+      "hits": 10,
+      "policy_terms": 59
+     }
+    },
+    {
+     "date": "2026-12-04T08:15:00Z",
+     "kind": "speech",
+     "title": "The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 1.5,
+      "hits": 1,
+      "policy_terms": 8,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-12-02T17:30:00Z",
+     "kind": "speech",
+     "title": "Effective macroprudential policy in an uncertain world",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "source": "ECB",
+     "published": "2026-12-17T14:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (17.12.2026)",
+     "url": "https://zpravy.kurzy.cz/886298-christine-lagarde-boris-vujcic-monetary-policy-statement-17-12-2026/",
+     "source": "Zprávy Kurzy.cz",
+     "published": "2026-12-17T07:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Christine Lagarde, President Of The ECB, Boris Vujčić, Vice-President Of The ECB: Monetary Policy Statement, Frankfurt am Main, 17 December 2026",
+     "url": "https://mondovisione.com/media-and-resources/news/christine-lagarde-president-of-the-ecb-boris-vuji-vice-president-of-the-ecb-20261217/",
+     "source": "Mondo Visione",
+     "published": "2026-12-16T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Exclusive: ECB vice president Vujčić urges sound policies as fringe parties gain ground across EU",
+     "url": "https://www.msn.com/en-ph/news/other/exclusive-ecb-vice-president-vuj%C4%8Di%C4%87-urges-sound-policies-as-fringe-parties-gain-ground-across-eu/vi-AA2j8Hye",
+     "source": "Euronews",
+     "published": "2026-12-08T12:10:59Z",
+     "tone": null,
+     "scoop": true
+    },
+    {
+     "title": "Exclusive: ECB Vice President Vujčić urges sound policies as fringe parties gain ground across EU",
+     "url": "https://finance.yahoo.com/economy/policy/articles/exclusive-ecb-vice-president-vuj-201059509.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-08T12:10:00Z",
+     "tone": null,
+     "scoop": true
+    },
+    {
+     "title": "Exclusive: ECB Vice President Vujčić urges sound policies as fringe parties gain ground",
+     "url": "https://mezha.net/eng/news/mezha-fb44694f87c9da62d3253cf3_exclusive-_ecb_vice/",
+     "source": "Mezha",
+     "published": "2026-12-08T00:37:00Z",
+     "tone": null,
+     "scoop": true
+    },
+    {
+     "title": "Nearly all ECB staff use bank’s own AI platform – Vujčić",
+     "url": "https://www.centralbanking.com/central-banks/7978137/nearly-all-ecb-staff-use-banks-own-ai-platform-vujcic",
+     "source": "Central Banking",
+     "published": "2026-12-04T15:38:46Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "source": "ECB",
+     "published": "2026-12-04T08:15:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": -0.368,
+    "scale": -0.74,
+    "n": 1
+   },
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": {
+    "pct": 6.9,
+    "days_left": 2720
+   }
+  },
+  {
+   "id": "ecb-cipollone",
+   "name": "Piero Cipollone",
+   "surname": "Cipollone",
+   "aliases": [],
+   "seat": "eb",
+   "country": "IT",
+   "institution": "ECB",
+   "role": "Executive Board (digital euro, payments)",
+   "since": "2023-11-01",
+   "term_end": "2031-10-31",
+   "stance": -1.0,
+   "blurb": "Runs the digital euro project; historically on the dovish side of the Board on rates, warning about over-tightening into weak growth. Recent communication is mostly about payments sovereignty.",
+   "notes": [],
+   "official_role": "Member of the Executive Board of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvcipollone.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "ECB Is Working On Launch Date for Digital Euro, Cipollone Says",
+     "url": "https://news.bloomberglaw.com/crypto/ecb-is-working-on-launch-date-for-digital-euro-cipollone-says",
+     "source": "Bloomberg Law News",
+     "published": "2026-12-11T03:06:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Piero Cipollone: Interview with The Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+     "source": "ECB",
+     "published": "2026-12-01T08:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Piero Cipollone: Interview with The Asian Banker",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+     "source": "ECB",
+     "published": "2026-11-30T10:00:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Leans dove",
+   "votes": [],
+   "term": {
+    "pct": 39.2,
+    "days_left": 1777
+   }
+  },
+  {
+   "id": "ecb-elderson",
+   "name": "Frank Elderson",
+   "surname": "Elderson",
+   "aliases": [],
+   "seat": "eb",
+   "country": "NL",
+   "institution": "ECB",
+   "role": "Executive Board; Vice-Chair of Supervision",
+   "since": "2020-12-15",
+   "term_end": "2028-12-14",
+   "stance": 0.0,
+   "blurb": "Supervision and climate portfolio; rarely comments on the rate path, so placed at the centre.",
+   "notes": [
+    "Low volume of rate commentary"
+   ],
+   "official_role": "Member of the Executive Board of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvelderson.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [
+    {
+     "date": "2026-12-10T07:00:00Z",
+     "kind": "interview",
+     "title": "Interview with Milano Finanza",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-12-09T17:30:00Z",
+     "kind": "speech",
+     "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Frank Elderson: Interview with Milano Finanza",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+     "source": "ECB",
+     "published": "2026-12-10T07:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB: Elderson urges banks to switch to post-quantum encryption as soon as possible",
+     "url": "https://en.ilsole24ore.com/art/ecb-elderson-banks-should-adopt-post-quantum-cryptography-as-soon-as-possible-AJUikwhC",
+     "source": "Il Sole 24 Ore",
+     "published": "2026-12-10T06:29:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Frank Elderson: Interview with Milano Finanza",
+     "url": "https://zpravy.kurzy.cz/885288-frank-elderson-interview-with-milano-finanza/",
+     "source": "Zprávy Kurzy.cz",
+     "published": "2026-12-10T00:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+     "source": "ECB",
+     "published": "2026-12-09T17:30:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Elderson flags AI cyber threats and cryptography risks for banks heading into 2027",
+     "url": "https://cryptobriefing.com/ecb-elderson-ai-cryptography-risks-banks/",
+     "source": "Crypto Briefing",
+     "published": "2026-12-09T09:35:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": {
+    "pct": 75.1,
+    "days_left": 726
+   }
+  },
+  {
+   "id": "ecb-lane",
+   "name": "Philip R. Lane",
+   "surname": "Lane",
+   "aliases": [
+    "Philip Lane"
+   ],
+   "ambiguous": true,
+   "seat": "eb",
+   "country": "IE",
+   "institution": "ECB",
+   "role": "Chief Economist",
+   "since": "2019-06-01",
+   "term_end": "2027-05-31",
+   "stance": 0.0,
+   "blurb": "Chief economist; frames a 25bp December hike as 'prudent' with the inflation peak still ahead in early 2027, while arguing bond markets show no sign of unanchored expectations, which argues against over-reacting.",
+   "notes": [
+    "Term ends 31 May 2027; Markus Brunnermeier nominated to take over as chief economist"
+   ],
+   "official_role": "Member of the Executive Board of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlane.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [
+    {
+     "date": "2026-12-08T07:30:00Z",
+     "kind": "interview",
+     "title": "Interview with Le Monde",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "venue": null,
+     "tone": {
+      "score": 0.228,
+      "hawk": 3.5,
+      "dove": 2.2,
+      "hits": 5,
+      "policy_terms": 14
+     }
+    },
+    {
+     "date": "2026-12-04T13:00:00Z",
+     "kind": "speech",
+     "title": "The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+     "venue": null,
+     "tone": {
+      "score": null,
+      "hawk": 0.0,
+      "dove": 0.0,
+      "hits": 0,
+      "policy_terms": 0,
+      "off_topic": true
+     }
+    },
+    {
+     "date": "2026-12-02T16:00:00Z",
+     "kind": "interview",
+     "title": "Interview with Die Zeit",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+     "venue": null,
+     "tone": {
+      "score": -0.169,
+      "hawk": 3.2,
+      "dove": 4.5,
+      "hits": 8,
+      "policy_terms": 43
+     }
+    },
+    {
+     "date": "2026-12-02T15:00:00Z",
+     "kind": "speech",
+     "title": "The euro yield curve: 2026 versus 2019",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+     "venue": null,
+     "tone": {
+      "score": -0.303,
+      "hawk": 7.7,
+      "dove": 14.4,
+      "hits": 23,
+      "policy_terms": 175
+     }
+    }
+   ],
+   "news": [
+    {
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "source": "ECB",
+     "published": "2026-12-08T07:30:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB to intervene in French bond market only in case of panic: Lane",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-to-intervene-in-french-bond-market-only-in-case-of-panic-lane/articleshow/136557051.cms",
+     "source": "The Economic Times",
+     "published": "2026-12-08T02:30:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Chief Economist Lane: A December Rate Hike Would Still Be Moderate; Intervention Only if French Bond Panic Erupts",
+     "url": "https://finance.biggo.com/news/d1c6f4da-9f9f-466e-a853-943042ea7733",
+     "source": "finance.biggo",
+     "published": "2026-12-08T01:55:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB would only help France if market panics, Lane says",
+     "url": "https://www.msn.com/en-gb/money/economy/ecb-would-only-help-france-if-market-panics-lane-says/ar-AA2j5fup",
+     "source": "Reuters",
+     "published": "2026-12-08T00:09:39Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Hike This Month Would Be Proportionate Response, Lane Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-hike-this-month-would-be-proportionate-response-lane-says",
+     "source": "Bloomberg",
+     "published": "2026-12-07T23:55:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Hike This Month Would Be Proportionate Response, Lane Says",
+     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-month-proportionate-response-075500199.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-07T23:55:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB would only help France if market panics, Lane says",
+     "url": "https://www.aol.com/articles/ecb-only-help-france-market-075458000.html",
+     "source": "AOL",
+     "published": "2026-12-07T23:54:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Lane: Eurozone growth to continue but at a moderate pace",
+     "url": "https://www.fxstreet.com/news/ecbs-lane-eurozone-growth-to-continue-but-at-a-moderate-pace-202612080748",
+     "source": "FXStreet",
+     "published": "2026-12-07T23:48:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": -0.072,
+    "scale": -0.14,
+    "n": 4
+   },
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": {
+    "pct": 94.4,
+    "days_left": 163
+   }
+  },
+  {
+   "id": "ecb-schnabel",
+   "name": "Isabel Schnabel",
+   "surname": "Schnabel",
+   "aliases": [],
+   "seat": "eb",
+   "country": "DE",
+   "institution": "ECB",
+   "role": "Executive Board (market operations)",
+   "since": "2020-01-01",
+   "term_end": "2027-12-31",
+   "leaving": "2027-01-03",
+   "stance": 1.5,
+   "blurb": "The Board's best-known hawk. Leaves on 3 January 2027 to become IMF Financial Counsellor, almost a year before her term ends; Laurence Boone is nominated to take over market operations.",
+   "notes": [
+    "Leaves 3 Jan 2027 for the IMF"
+   ],
+   "official_role": "Member of the Executive Board of the ECB",
+   "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvschnabel.en.html",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": {
+    "pct": 99.4,
+    "days_left": 15
+   }
+  },
+  {
+   "id": "ecb-wunsch",
+   "name": "Pierre Wunsch",
+   "surname": "Wunsch",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "BE",
+   "institution": "Nationale Bank van België / Banque nationale de Belgique",
+   "role": "Governor",
+   "since": "2019-01-01",
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Long-standing hawkish-leaning voice; latest remarks centre on banking resilience and capital buffers.",
+   "notes": [],
+   "official_role": "Governor, Nationale Bank van België / Banque nationale de Belgique",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "ECB’s Wunsch sees room for further rate hikes in 2027",
+     "url": "https://tradersunion.com/news/central-banks/show/4771411-ecbs-wunsch-sees-room/",
+     "source": "tradersunion",
+     "published": "2026-12-18T05:15:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Wunsch says more tightening may be needed to hit 2% target",
+     "url": "https://www.theedgesingapore.com/news/europe/ecbs-wunsch-says-more-tightening-may-be-needed-hit-2-target",
+     "source": "The Edge Singapore",
+     "published": "2026-12-17T23:00:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 2.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 2
+   },
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-radev",
+   "name": "Dimitar Radev",
+   "surname": "Radev",
+   "aliases": [
+    "Dimitar Radev"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "BG",
+   "institution": "Българска народна банка (Bulgarian National Bank)",
+   "role": "Governor",
+   "since": "2026-01-01",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "On the Council since Bulgaria joined the euro in January 2026. Calls another hike a real possibility if inflation pressure persists.",
+   "notes": [
+    "'Since' = joined the Governing Council"
+   ],
+   "official_role": "Governor, Българска народна банка (Bulgarian National Bank)",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-nagel",
+   "name": "Joachim Nagel",
+   "surname": "Nagel",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "DE",
+   "institution": "Deutsche Bundesbank",
+   "role": "President",
+   "since": "2022-01-01",
+   "term_end": "2029-12-31",
+   "stance": 2.0,
+   "blurb": "Leading hawk: called a December hike almost certain, says inflation is still too high and that rates may have to rise to a level that squeezes growth.",
+   "notes": [],
+   "official_role": "President, Deutsche Bundesbank",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Does the ECB Need Another Hike? Nagel Says It May",
+     "url": "https://www.europesays.com/3432977/",
+     "source": "europesays",
+     "published": "2026-12-09T16:00:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 2.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB to revisit reserves requirements in spring, Nagel says",
+     "url": "https://www.msn.com/en-gb/money/economy/ecb-to-revisit-reserves-requirements-in-spring-nagel-says/ar-AA2je4Pr",
+     "source": "Reuters",
+     "published": "2026-12-09T11:32:41Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB to revisit reserves requirements in spring, Nagel says",
+     "url": "https://www.aol.com/articles/ecb-revisit-reserves-requirements-spring-193241000.html",
+     "source": "AOL",
+     "published": "2026-12-09T11:32:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB to revisit reserves requirements in spring, Nagel says",
+     "url": "https://www.marketscreener.com/news/ecb-to-revisit-reserves-requirements-in-spring-nagel-says-ce7850dbda8cf326",
+     "source": "MarketScreener",
+     "published": "2026-12-08T23:01:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Rate Hike Next Week Shouldn’t Come as a Surprise, Nagel Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-rate-hike-next-week-shouldn-t-come-as-a-surprise-nagel-says",
+     "source": "Bloomberg",
+     "published": "2026-12-07T03:07:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB policymaker Joachim Nagel says it might be necessary for the central bank to add to its monetary tightening",
+     "url": "https://www.marketscreener.com/news/ecb-policymaker-joachim-nagel-says-it-might-be-necessary-for-the-central-bank-to-add-to-its-monetary-ce7851d2dd8cf023",
+     "source": "MarketScreener",
+     "published": "2026-12-04T06:32:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB may need to raise rates into restrictive territory, Nagel says",
+     "url": "https://uk.finance.yahoo.com/news/ecb-may-raise-rates-restrictive-153414730.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-03T23:34:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 0
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 3
+   },
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": {
+    "pct": 62.1,
+    "days_left": 1108
+   }
+  },
+  {
+   "id": "ecb-kaasik",
+   "name": "Ülo Kaasik",
+   "surname": "Kaasik",
+   "aliases": [
+    "Ulo Kaasik"
+   ],
+   "seat": "ncb",
+   "country": "EE",
+   "institution": "Eesti Pank",
+   "role": "Governor",
+   "since": "2026-06-07",
+   "term_end": "2033-06-06",
+   "stance": 1.5,
+   "blurb": "Former deputy governor, governor since June 2026 (seven-year term). Says the latest data show rates must rise further.",
+   "notes": [],
+   "official_role": "Governor, Eesti Pank",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": {
+    "pct": 7.6,
+    "days_left": 2361
+   }
+  },
+  {
+   "id": "ecb-makhlouf",
+   "name": "Gabriel Makhlouf",
+   "surname": "Makhlouf",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "IE",
+   "institution": "Central Bank of Ireland",
+   "role": "Governor",
+   "since": "2019-09-01",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Leaning towards a December hike and sees upside inflation risks; has publicly backed Philip Lane as a strong candidate for the presidency.",
+   "notes": [],
+   "official_role": "Governor, Central Bank of Ireland",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-stournaras",
+   "name": "Yannis Stournaras",
+   "surname": "Stournaras",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "GR",
+   "institution": "Bank of Greece",
+   "role": "Governor",
+   "since": "2014-06-20",
+   "term_end": null,
+   "stance": -0.5,
+   "blurb": "Veteran dove who nonetheless puts high odds on a December hike. Likely to push for a pause afterwards.",
+   "notes": [],
+   "official_role": "Governor, Bank of Greece",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Stournaras: Greece now exports expertise in overcoming crises",
+     "url": "https://www.euro2day.gr/en/article/2385439/stournaras-greece-now-exports-expertise-in-overcom",
+     "source": "Euro2day",
+     "published": "2026-12-16T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Stournaras: Bill on European banking integration due in early 2027",
+     "url": "https://www.euro2day.gr/en/article/2383634/stournaras-bill-on-european-banking-integration-du",
+     "source": "Euro2day",
+     "published": "2026-12-06T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure",
+     "source": "Bloomberg",
+     "published": "2026-12-03T01:57:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-escriva",
+   "name": "José Luis Escrivá",
+   "surname": "Escrivá",
+   "aliases": [
+    "Jose Luis Escriva",
+    "Escriva"
+   ],
+   "seat": "ncb",
+   "country": "ES",
+   "institution": "Banco de España",
+   "role": "Governor",
+   "since": "2024-09-11",
+   "term_end": "2030-09-10",
+   "stance": -0.5,
+   "blurb": "Former Spanish minister; recent public remarks focus on payments and tokenised markets rather than rates. Placed slightly dovish on his past record (lower-confidence).",
+   "notes": [
+    "Low volume of recent rate commentary"
+   ],
+   "official_role": "Governor, Banco de España",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": {
+    "pct": 37.9,
+    "days_left": 1361
+   }
+  },
+  {
+   "id": "ecb-moulin",
+   "name": "Emmanuel Moulin",
+   "surname": "Moulin",
+   "aliases": [],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "FR",
+   "institution": "Banque de France",
+   "role": "Governor",
+   "since": "2026-06-02",
+   "term_end": "2032-06-01",
+   "stance": 0.5,
+   "blurb": "Former French Treasury chief and Élysée secretary-general, governor since June 2026 after Villeroy left early. Says a December hike is probably necessary with inflation at 3.7%; also pushes joint EU borrowing.",
+   "notes": [],
+   "official_role": "Governor, Banque de France",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "ECB rates are still 'very moderate' after hikes, Moulin says",
+     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-rates-still-very-moderate-071735869.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-17T23:17:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB rates are still 'very moderate' after hikes, Moulin says",
+     "url": "https://www.aol.com/articles/ecb-rates-still-very-moderate-071735000.html",
+     "source": "AOL",
+     "published": "2026-12-17T23:17:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Moulin says rates are still ‘very moderate’ despite hike",
+     "url": "https://www.theedgesingapore.com/news/europe/ecbs-moulin-says-rates-are-still-very-moderate-despite-hike",
+     "source": "The Edge Singapore",
+     "published": "2026-12-17T18:29:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Rates Are Still 'Very Moderate' After Hikes, Moulin Says",
+     "url": "https://money.usnews.com/investing/news/articles/2026-12-18/ecb-rates-are-still-very-moderate-after-hikes-moulin-says",
+     "source": "U.S. News & World Report",
+     "published": "2026-12-17T18:18:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB's Moulin says rates are still 'very moderate' despite hike",
+     "url": "https://sg.finance.yahoo.com/news/ecbs-moulin-says-rates-still-002838653.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-17T16:28:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB rates are still 'very moderate' after hikes, Moulin says",
+     "url": "https://www.reuters.com/world/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-2026-12-18/",
+     "source": "Reuters",
+     "published": "2026-12-17T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Moulin: Rate of 2.75% remains very moderate compared with expected 2027 inflation",
+     "url": "https://www.fxstreet.com/news//ecbs-moulin-rate-of-275-remains-very-moderate-compared-with-expected-2027-inflation-202612180740",
+     "source": "FXStreet",
+     "published": "2026-12-17T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Moulin: Rate of 2.75% remains very moderate compared with expected 2027 inflation",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/ecbs-moulin-rate-of-275-remains-very-moderate-compared-with-expected-2027-inflation-202612180740",
+     "source": "tmgm",
+     "published": "2026-12-17T15:40:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": {
+    "pct": 9.1,
+    "days_left": 1991
+   }
+  },
+  {
+   "id": "ecb-zigman",
+   "name": "Ante Žigman",
+   "surname": "Žigman",
+   "aliases": [
+    "Ante Zigman",
+    "Zigman"
+   ],
+   "seat": "ncb",
+   "country": "HR",
+   "institution": "Hrvatska narodna banka",
+   "role": "Governor",
+   "since": "2026-06-19",
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Succeeded Vujčić at the Croatian central bank in June 2026; sees a 'rather big chance' of a December hike.",
+   "notes": [],
+   "official_role": "Governor, Hrvatska narodna banka",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Ante Žigman na AmChamu: U najcrnjem scenariju inflacija do sedam posto",
+     "url": "https://forbes.dnevnik.hr/financije/ante-zigman-na-amchamu-u-najcrnjem-scenariju-inflacija-do-sedam-posto/",
+     "source": "forbes.dnevnik",
+     "published": "2026-12-01T08:33:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Žigman: Plaće rastu brže od produktivnosti, izvoznike nosi tehnologija",
+     "url": "https://lidermedia.hr/biznis-i-politika/zigman-place-rastu-brze-od-produktivnosti-izvoznike-nosi-tehnologija/",
+     "source": "lidermedia",
+     "published": "2026-11-30T05:19:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-panetta",
+   "name": "Fabio Panetta",
+   "surname": "Panetta",
+   "aliases": [
+    "Fabio Panetta"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "IT",
+   "institution": "Banca d'Italia",
+   "role": "Governor",
+   "since": "2023-11-01",
+   "term_end": "2029-10-31",
+   "stance": 0.0,
+   "blurb": "Traditional dove who has moved to the centre: says inflation must not be allowed to take root and that more hikes may be needed, while warning on growth and payments fragmentation.",
+   "notes": [],
+   "official_role": "Governor, Banca d'Italia",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": {
+    "pct": 52.2,
+    "days_left": 1047
+   }
+  },
+  {
+   "id": "ecb-patsalides",
+   "name": "Christodoulos Patsalides",
+   "surname": "Patsalides",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "CY",
+   "institution": "Central Bank of Cyprus",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 0.5,
+   "blurb": "Warns that a lasting energy shock is feeding inflation and complicating policy alongside AI-driven change.",
+   "notes": [
+    "Governor since 2024"
+   ],
+   "official_role": "Governor, Central Bank of Cyprus",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "CBC governor Patsalides warns energy shock will keep Cyprus inflation elevated",
+     "url": "https://cyprus-mail.com/2026/12/18/cbc-governor-patsalides-warns-energy-shock-will-keep-cyprus-inflation-elevated",
+     "source": "Cyprus Mail",
+     "published": "2026-12-17T19:27:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 1
+   },
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-kazaks",
+   "name": "Mārtiņš Kazāks",
+   "surname": "Kazāks",
+   "aliases": [
+    "Martins Kazaks",
+    "Kazaks"
+   ],
+   "seat": "ncb",
+   "country": "LV",
+   "institution": "Latvijas Banka",
+   "role": "Governor",
+   "since": "2019-12-21",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Pragmatic centrist; no strong recent public positioning found on the December decision (lower-confidence placement).",
+   "notes": [
+    "Low volume of recent rate commentary"
+   ],
+   "official_role": "Governor, Latvijas Banka",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-simkus",
+   "name": "Gediminas Šimkus",
+   "surname": "Šimkus",
+   "aliases": [
+    "Gediminas Simkus",
+    "Simkus"
+   ],
+   "seat": "ncb",
+   "country": "LT",
+   "institution": "Lietuvos bankas",
+   "role": "Chairman of the Board",
+   "since": "2021-04-07",
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Calls a hike prudent as inflation broadens and says December may not be enough, but sees no rush to move again straight after. Supports higher minimum reserves for banks.",
+   "notes": [],
+   "official_role": "Chairman of the Board, Lietuvos bankas",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Šimkus: ECB kelia palūkanas, nes infliacija traukiasi lėtai",
+     "url": "https://www.tv3.lt/naujiena/verslas/simkus-ecb-kelia-palukanas-nes-infliacija-traukiasi-letai-n1578100",
+     "source": "tv3.lt",
+     "published": "2026-12-18T01:58:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Gediminas Šimkus apie didinamas palūkanų normas ir nerimą keliantį kitų metų valstybės biudžetą",
+     "url": "https://kauno.diena.lt/naujienos/verslas/ekonomika/gediminas-simkus-apie-didinamas-palukanu-normas-ir-nerima-kelianti-kitu-metu-valstybes-biudzeta-1787697",
+     "source": "Kauno diena",
+     "published": "2026-12-18T01:35:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Gediminas Šimkus: palūkanų normos didinamos dėl per lėtai mažėjančios infliacijos",
+     "url": "https://www.15min.lt/verslas/naujiena/finansai/gediminas-simkus-palukanu-normos-didinamos-del-per-letai-mazejancios-infliacijos-662-2831868",
+     "source": "15min.lt",
+     "published": "2026-12-18T01:27:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "G. Šimkus: kitų metų biudžetas neramina dėl didėjančios skolos",
+     "url": "https://www.vz.lt/finansai/2026/12/18/g-simkus-kitu-metu-biudzetas-neramina-del-didejancios-skolos-594383",
+     "source": "Verslo žinios",
+     "published": "2026-12-18T01:24:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Gediminas Šimkus",
+     "url": "https://www.delfi.lt/temos/gediminas-simkus/",
+     "source": "Delfi",
+     "published": "2026-12-08T04:57:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-reinesch",
+   "name": "Gaston Reinesch",
+   "surname": "Reinesch",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "LU",
+   "institution": "Banque centrale du Luxembourg",
+   "role": "Governor",
+   "since": "2013-01-01",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Low public profile on monetary policy; no recent positioning found, placed at the centre.",
+   "notes": [
+    "No recent rate commentary found"
+   ],
+   "official_role": "Governor, Banque centrale du Luxembourg",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-demarco",
+   "name": "Alexander Demarco",
+   "surname": "Demarco",
+   "aliases": [
+    "Alexander Demarco"
+   ],
+   "ambiguous": true,
+   "seat": "ncb",
+   "country": "MT",
+   "institution": "Central Bank of Malta",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Low public profile on monetary policy; no recent positioning found, placed at the centre.",
+   "notes": [
+    "No recent rate commentary found"
+   ],
+   "official_role": "Governor, Central Bank of Malta",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-sleijpen",
+   "name": "Olaf Sleijpen",
+   "surname": "Sleijpen",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "NL",
+   "institution": "De Nederlandsche Bank",
+   "role": "President",
+   "since": "2025-07-01",
+   "term_end": "2032-06-30",
+   "stance": 0.5,
+   "blurb": "Succeeded Klaas Knot in 2025. Recent speeches stress financial-stability risks and differences across euro countries; DNB traditionally leans hawkish (lower-confidence placement).",
+   "notes": [],
+   "official_role": "President, De Nederlandsche Bank",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": {
+    "pct": 21.0,
+    "days_left": 2020
+   }
+  },
+  {
+   "id": "ecb-kocher",
+   "name": "Martin Kocher",
+   "surname": "Kocher",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "AT",
+   "institution": "Oesterreichische Nationalbank",
+   "role": "Governor",
+   "since": "2025-09-01",
+   "term_end": "2031-08-31",
+   "stance": 1.5,
+   "blurb": "Says another hike is needed, that the ECB must not fall behind the curve, and that November's inflation dip changes nothing.",
+   "notes": [],
+   "official_role": "Governor, Oesterreichische Nationalbank",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "ECB's Kocher: We will hike interest rates further if necessary",
+     "url": "https://www.cnbc.com/video/2026/12/18/ecb-martin-kocher-we-will-hike-interest-rates-further-if-necessary.html",
+     "source": "CNBC",
+     "published": "2026-12-18T05:57:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB's Kocher sees another rate hike as things stand, urges caution",
+     "url": "https://www.devdiscourse.com/article/international/4022893-ecbs-kocher-sees-another-rate-hike-as-things-stand-urges-caution",
+     "source": "Devdiscourse",
+     "published": "2026-12-18T01:04:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB's Kocher Signals Another Rate Hike Could Come in 2027",
+     "url": "https://finance.biggo.com/news/58422ba6-f61e-42a2-b660-68514b30b278",
+     "source": "finance.biggo",
+     "published": "2026-12-17T17:35:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 3.0,
+      "dove": 0.0,
+      "hits": 2,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB Rate-Hike Case Strengthens as Kocher Says Upside Inflation Risks Remain High",
+     "url": "https://finance.biggo.com/news/6891742e-d6c7-4100-ae9c-18854e9cf863",
+     "source": "finance.biggo",
+     "published": "2026-12-02T05:35:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "November inflation drop not a game changer for ECB, Kocher says",
+     "url": "https://www.newsobserver.com/news/nation-world/national/article318353862.html",
+     "source": "The News & Observer",
+     "published": "2026-12-02T04:05:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "November inflation drop not a game changer for ECB, Kocher says",
+     "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+     "source": "Reuters",
+     "published": "2026-12-02T03:02:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "November inflation drop not a game changer for ECB, Kocher says",
+     "url": "https://www.miamiherald.com/news/nation-world/national/article318353862.html",
+     "source": "Miami Herald",
+     "published": "2026-12-01T22:22:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "November Inflation Drop Not a Game Changer for ECB, Kocher Says",
+     "url": "https://money.usnews.com/investing/news/articles/2026-12-02/november-inflation-drop-not-a-game-changer-for-ecb-kocher-says",
+     "source": "U.S. News Money",
+     "published": "2026-12-01T22:03:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 3
+   },
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": {
+    "pct": 21.6,
+    "days_left": 1716
+   }
+  },
+  {
+   "id": "ecb-santos-pereira",
+   "name": "Álvaro Santos Pereira",
+   "surname": "Santos Pereira",
+   "aliases": [
+    "Alvaro Santos Pereira",
+    "Santos Pereira"
+   ],
+   "seat": "ncb",
+   "country": "PT",
+   "institution": "Banco de Portugal",
+   "role": "Governor",
+   "since": null,
+   "term_end": null,
+   "stance": 1.0,
+   "blurb": "Ex-OECD chief economist; says energy-driven inflation pressure is significant and rising.",
+   "notes": [
+    "Governor since 2025"
+   ],
+   "official_role": "Governor, Banco de Portugal",
+   "voter": true,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "speeches": [],
+   "news": [],
+   "tone": null,
+   "stance_label": "Leans hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-dolenc",
+   "name": "Primož Dolenc",
+   "surname": "Dolenc",
+   "aliases": [
+    "Primoz Dolenc"
+   ],
+   "seat": "ncb",
+   "country": "SI",
+   "institution": "Banka Slovenije",
+   "role": "Governor",
+   "since": "2026-03-01",
+   "term_end": "2032-02-29",
+   "stance": 1.5,
+   "blurb": "Governor since March 2026 after a year as acting governor. Argues the two hikes so far are not enough.",
+   "notes": [],
+   "official_role": "Governor, Banka Slovenije",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Dolenc: Kratkoročno še pričakovati povišano inflacijo, nato sledi postopno znižanje",
+     "url": "https://www.rtvslo.si/gospodarstvo/dolenc-kratkorocno-se-pricakovati-povisano-inflacijo-nato-sledi-postopno-znizanje/803675",
+     "source": "RTV Slovenija",
+     "published": "2026-12-18T03:24:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Guverner Dolenc: Dvig obrestne mere posledica povišane inflacije",
+     "url": "https://www.24ur.com/novice/slovenija/guverner-dolenc-dvig-obrestne-mere-posledica-povisane-inflacije.html",
+     "source": "24ur.com",
+     "published": "2026-12-18T02:01:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Dolenc za Delo: nov dvig obrestnih mer bo verjetno sledil relativno hitro",
+     "url": "https://live.finance.si/dolenc-za-delo-nov-dvig-obrestnih-mer-bo-verjetno-sledil-relativno-hitro/a/9054586",
+     "source": "live",
+     "published": "2026-12-17T22:36:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Guverner Dolenc: Dvig obresti ob kratkoročno povišani inflaciji",
+     "url": "https://megafon.si/po-domace/guverner-dolenc-dvig-obresti-ob-kratkorocno-povisani-inflaciji/",
+     "source": "megafon",
+     "published": "2026-12-17T12:56:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Primož Dolenc: Verjetno bomo morali kmalu izvesti nov dvig obrestnih mer",
+     "url": "https://www.delo.si/gospodarstvo/novice/primoz-dolenc-verjetno-bomo-morali-kmalu-izvesti-nov-dvig-obrestnih-mer",
+     "source": "Delo",
+     "published": "2026-12-17T07:00:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": {
+    "pct": 13.4,
+    "days_left": 1898
+   }
+  },
+  {
+   "id": "ecb-kazimir",
+   "name": "Peter Kažimír",
+   "surname": "Kažimír",
+   "aliases": [
+    "Peter Kazimir",
+    "Kazimir"
+   ],
+   "seat": "ncb",
+   "country": "SK",
+   "institution": "Národná banka Slovenska",
+   "role": "Governor",
+   "since": "2019-06-01",
+   "term_end": null,
+   "stance": 1.5,
+   "blurb": "Says the ECB will have to raise rates again and that markets may be underestimating how much is needed.",
+   "notes": [],
+   "official_role": "Governor, Národná banka Slovenska",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "P. Kažimír: Zvýšenie sadzieb ECB bolo nevyhnutné",
+     "url": "https://www.teraz.sk/ekonomika/p-kazimir-zvysenie-sadzieb-ecb-bol/1016511-clanok.html",
+     "source": "Teraz.sk",
+     "published": "2026-12-18T03:26:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Inflačný výhľad eurozóny sa zhoršil. Kažimír považuje zvýšenie úrokových sadzieb za nevyhnutné",
+     "url": "https://www.ta3.com/ekonomika/clanok/1088927/inflacny-vyhlad-eurozony-sa-zhorsil-kazimir-povazuje-zvysenie-urokovych-sadzieb-za-nevyhnutne",
+     "source": "TA3",
+     "published": "2026-12-18T03:26:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Guvernér Kažimír: Zvýšenie sadzieb ECB bolo potrebné, ďalšie kroky sú otvorené",
+     "url": "https://nasekosice.sk/clanky/75245-guverner-kazimir-zvysenie-sadzieb-ecb-bolo-potrebne-dalsie-kroky-su-otvorene",
+     "source": "nasekosice",
+     "published": "2026-12-18T03:22:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
+     "source": "Bloomberg",
+     "published": "2026-12-18T02:00:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB's Kazimir says more policy tightening may be needed",
+     "url": "https://www.reuters.com/world/europe/ecbs-kazimir-says-more-policy-tightening-may-be-needed-2026-12-18/",
+     "source": "Reuters",
+     "published": "2026-12-18T01:50:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.5,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 2
+   },
+   "stance_label": "Hawk",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-rehn",
+   "name": "Olli Rehn",
+   "surname": "Rehn",
+   "aliases": [],
+   "seat": "ncb",
+   "country": "FI",
+   "institution": "Suomen Pankki - Finlands Bank",
+   "role": "Governor",
+   "since": "2018-07-01",
+   "term_end": null,
+   "stance": 0.0,
+   "blurb": "Usually among the doves, but now says the Council may conclude a December hike is warranted.",
+   "notes": [],
+   "official_role": "Governor, Suomen Pankki - Finlands Bank",
+   "voter": false,
+   "voter_next_meeting": null,
+   "vote_months": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "speeches": [],
+   "news": [
+    {
+     "title": "Rehn'den faiz artışı sinyali",
+     "url": "https://aposto.com/s/6b11e6c2b9ce4300082c5033",
+     "source": "aposto",
+     "published": "2026-12-03T23:59:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB Governing Council Member Olli Rehn: ECB May View Dec Rate Hike as Reasonable Decision",
+     "url": "https://www.aastocks.com/en/usq/news/comment.aspx?source=AAFN&id=NOW.1557920",
+     "source": "AASTOCKS.com",
+     "published": "2026-12-03T01:00:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 2
+     },
+     "scoop": false
+    },
+    {
+     "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+     "source": "Bloomberg",
+     "published": "2026-12-02T16:00:00Z",
+     "tone": {
+      "score": 1.0,
+      "hawk": 1.0,
+      "dove": 0.0,
+      "hits": 1,
+      "policy_terms": 1
+     },
+     "scoop": false
+    }
+   ],
+   "tone": {
+    "score": 1.0,
+    "scale": 2.0,
+    "n": 2
+   },
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  }
+ ],
+ "incoming": [
+  {
+   "id": "ecb-decos",
+   "name": "Pablo Hernández de Cos",
+   "surname": "de Cos",
+   "aliases": [
+    "Pablo Hernandez de Cos",
+    "Hernandez de Cos",
+    "De Cos"
+   ],
+   "role": "President-designate",
+   "starts": "2027-02-07",
+   "term_end": "2035-02",
+   "stance": -0.5,
+   "blurb": "BIS General Manager and Bank of Spain governor 2018-24. Picked by euro-area leaders on 26 Nov to succeed Lagarde; seen by markets as a moderate dove who backs the current 'measured' response to the energy shock. European Parliament hearing 7 Dec.",
+   "speeches": [],
+   "news": [
+    {
+     "title": "BIS Confirms De Cos’s Move to ECB as Europe Prepares Leadership Transition",
+     "url": "https://goachronicle.com/bis-confirms-de-coss-move-to-ecb-as-europe-prepares-leadership-transition/",
+     "source": "Goa Chronicle",
+     "published": "2026-12-18T16:00:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Incoming ECB president Hernández de Cos resigns from current post",
+     "url": "https://finance.yahoo.com/economy/policy/articles/incoming-ecb-president-hern-ndez-101840665.html",
+     "source": "Yahoo Finance",
+     "published": "2026-12-18T02:18:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Pablo Hernández de Cos Appointed ECB President; BIS Names Andréa M Maechler Acting GM",
+     "url": "https://ffnews.com/news/statement-from-fabio-panetta-chair-of-the-bis-board-on-the-confirmation-of-pablo-5dda25a7",
+     "source": "FF News",
+     "published": "2026-12-18T01:10:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB'nin yeni başkanı De Cos, BIS'teki görevinden ayrıldı: 8 Şubat'ta Lagarde'ın koltuğunu devralacak",
+     "url": "https://istanbulticaretgazetesi.com/ecbnin-yeni-baskani-de-cos-bisteki-gorevinden-ayrildi-8-subatta-lagardein-koltugunu-devralacak",
+     "source": "İstanbul Ticaret Gazetesi",
+     "published": "2026-12-17T15:10:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "EU leaders give final approval to Hernández de Cos as next ECB president",
+     "url": "https://www.euronews.com/2026/12/17/eu-leaders-give-final-approval-to-hernandez-de-cos-as-next-ecb-president",
+     "source": "Euronews",
+     "published": "2026-12-17T07:39:28Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Pablo Hernández de Cos of Spain has been confirmed as the new head of the ECB",
+     "url": "https://logos-pres.md/en/news/pablo-hernandez-de-cos-of-spain-has-been-confirmed-as-the-new-head-of-the-ecb/",
+     "source": "logos-pres",
+     "published": "2026-12-17T03:26:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Hernandez de Cos Named Next ECB President, Succeeding Lagarde",
+     "url": "https://menafn.com/1112131951/Hernandez-de-Cos-Named-Next-ECB-President-Succeeding-Lagarde",
+     "source": "MENAFN",
+     "published": "2026-12-17T03:20:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Pablo Hernandez de Cos officially appointed as ECB president",
+     "url": "https://www.marketscreener.com/news/pablo-hernandez-de-cos-officially-appointed-as-ecb-president-ce7850dcd08af422",
+     "source": "MarketScreener",
+     "published": "2026-12-17T02:27:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Centrist",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-boone",
+   "name": "Laurence Boone",
+   "surname": "Boone",
+   "aliases": [
+    "Laurence Boone"
+   ],
+   "role": "Executive Board nominee (market operations)",
+   "starts": null,
+   "term_end": null,
+   "stance": null,
+   "blurb": "French nominee to replace Schnabel on the Executive Board; expected to take over market operations. European Parliament hearing 7 Dec.",
+   "speeches": [],
+   "news": [
+    {
+     "title": "WVBOE approves closures of three Boone County schools",
+     "url": "https://www.wsaz.com/2026/12/16/wvboe-approves-closures-three-boone-county-schools/",
+     "source": "WSAZ",
+     "published": "2026-12-16T06:56:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "The ECB gives the green light to the appointment of Hernández de Cos as president of the institution alongside Boone and Brunnermeier",
+     "url": "https://www.elconstitucional.es/en/mqm/economy/the-ecb-gives-the-green-light-to-the-appointment-of-hernandez-cos-as-president-of-the-institution-alongside-boone-and-brunnermeier_12308_102.html",
+     "source": "elconstitucional",
+     "published": "2026-12-14T08:14:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB: Go-ahead from the Governing Council for de Cos as President, Boone and Brunnermeier on the Executive Board",
+     "url": "https://en.ilsole24ore.com/art/ecb-go-ahead-from-the-governing-council-co-chairs-boone-and-brunnermeier-on-the-board-AJRUeolC",
+     "source": "Il Sole 24 Ore",
+     "published": "2026-12-14T07:11:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Brunnermeier more hawkish than Boone before MEPs",
+     "url": "https://www.centralbanking.com/central-banks/governance/people/7978185/brunnermeier-more-hawkish-than-boone-before-meps",
+     "source": "Central Banking",
+     "published": "2026-12-09T17:02:52Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Not placed",
+   "votes": [],
+   "term": null
+  },
+  {
+   "id": "ecb-brunnermeier",
+   "name": "Markus Brunnermeier",
+   "surname": "Brunnermeier",
+   "aliases": [
+    "Markus Brunnermeier"
+   ],
+   "role": "Executive Board nominee (chief economist)",
+   "starts": "2027-06-01",
+   "term_end": null,
+   "stance": null,
+   "blurb": "Princeton economist, German nominee expected to succeed Lane as chief economist when Lane's term ends on 31 May 2027. European Parliament hearing 7 Dec.",
+   "speeches": [],
+   "news": [
+    {
+     "title": "Markus Brunnermeier elected chief economist of the European Central Bank",
+     "url": "https://www.princeton.edu/news/2026/12/17/markus-brunnermeier-elected-chief-economist-european-central-bank",
+     "source": "Princeton University",
+     "published": "2026-12-17T02:58:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "The ECB gives the green light to the appointment of Hernández de Cos as president of the institution alongside Boone and Brunnermeier",
+     "url": "https://www.elconstitucional.es/en/mqm/economy/the-ecb-gives-the-green-light-to-the-appointment-of-hernandez-cos-as-president-of-the-institution-alongside-boone-and-brunnermeier_12308_102.html",
+     "source": "elconstitucional",
+     "published": "2026-12-14T08:14:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB: Go-ahead from the Governing Council for de Cos as President, Boone and Brunnermeier on the Executive Board",
+     "url": "https://en.ilsole24ore.com/art/ecb-go-ahead-from-the-governing-council-co-chairs-boone-and-brunnermeier-on-the-board-AJRUeolC",
+     "source": "Il Sole 24 Ore",
+     "published": "2026-12-14T07:11:00Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "Brunnermeier more hawkish than Boone before MEPs",
+     "url": "https://www.centralbanking.com/central-banks/governance/people/7978185/brunnermeier-more-hawkish-than-boone-before-meps",
+     "source": "Central Banking",
+     "published": "2026-12-09T17:02:52Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB’s Brunnermeier says inflation must return to 2% in a timely manner",
+     "url": "https://investinglive.com/central-banks/ecb-s-brunnermeier-says-inflation-must-return-to-2-in-a-timely-manner/",
+     "source": "investingLive",
+     "published": "2026-12-07T17:50:33Z",
+     "tone": null,
+     "scoop": false
+    },
+    {
+     "title": "ECB's Incoming Chief Economist Brunnermeier Pushes for 'Worry-Free Inflation' as Rate Path Divides",
+     "url": "https://finance.biggo.com/news/a577186f-8d6b-4f60-b52e-ccd3d1296a39",
+     "source": "finance.biggo",
+     "published": "2026-12-07T10:55:00Z",
+     "tone": null,
+     "scoop": false
+    }
+   ],
+   "tone": null,
+   "stance_label": "Not placed",
+   "votes": [],
+   "term": null
+  }
+ ],
+ "departed": [],
+ "decisions": [
+  {
+   "date": "2025-09-11",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp250911~6afb7a9490.en.html"
+  },
+  {
+   "date": "2025-10-30",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp251030~cf0540b5c0.en.html"
+  },
+  {
+   "date": "2025-12-18",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp251218~58b0e415a6.en.html"
+  },
+  {
+   "date": "2026-02-05",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260205~001d26959b.en.html"
+  },
+  {
+   "date": "2026-03-19",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html"
+  },
+  {
+   "date": "2026-04-30",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.0,
+   "mro": 2.15,
+   "mlf": 2.4,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260430~81b7179e6f.en.html"
+  },
+  {
+   "date": "2026-06-11",
+   "action": "hike",
+   "move_bp": 25,
+   "dfr": 2.25,
+   "mro": 2.4,
+   "mlf": 2.65,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.en.html"
+  },
+  {
+   "date": "2026-07-23",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.25,
+   "mro": 2.4,
+   "mlf": 2.65,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260723~29f24d99bc.en.html"
+  },
+  {
+   "date": "2026-09-10",
+   "action": "hike",
+   "move_bp": 25,
+   "dfr": 2.5,
+   "mro": 2.65,
+   "mlf": 2.9,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260910~314e508016.en.html"
+  },
+  {
+   "date": "2026-10-29",
+   "action": "hold",
+   "move_bp": 0,
+   "dfr": 2.5,
+   "mro": 2.65,
+   "mlf": 2.9,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+  },
+  {
+   "date": "2026-12-17",
+   "action": "hike",
+   "move_bp": 25,
+   "dfr": 2.75,
+   "mro": 2.9,
+   "mlf": 3.15,
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  }
+ ],
+ "statement": {
+  "latest": {
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "paragraphs": [
+    "The Governing Council today decided to raise the three key ECB interest rates by 25 basis points. The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding. Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored. The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.",
+    "The new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation. Staff project the economy to grow by 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.",
+    "The outlook remains highly uncertain, and today’s decision incorporates a comprehensive assessment of risks surrounding the paths of inflation and growth. The risks to the growth outlook are still to the downside, particularly in the near term. While the risks to the inflation outlook are still to the upside, they have become more balanced.",
+    "The Governing Council remains well positioned to navigate the current elevated uncertainty. It will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance. In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission. The Governing Council is not pre-committing to a particular rate path.",
+    "The Governing Council decided to raise the three key ECB interest rates by 25 basis points. Accordingly, the interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will be increased to 2.75%, 2.90% and 3.15% respectively, with effect from 23 December 2026.",
+    "The APP and PEPP portfolios are declining at a measured and predictable pace, as the Eurosystem no longer reinvests the principal payments from maturing securities.",
+    "The Governing Council stands ready to adjust all of its instruments within its mandate to ensure that inflation stabilises at its 2% target in the medium term and to preserve the smooth functioning of monetary policy transmission. Moreover, the Transmission Protection Instrument is available to counter unwarranted, disorderly market dynamics that pose a serious threat to the transmission of monetary policy across all euro area countries, thus allowing the Governing Council to more effectively deliver on its price stability mandate."
+   ]
+  },
+  "previous": {
+   "date": "2026-10-29",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+  },
+  "diff": {
+   "html": "<p>The Governing Council today decided to <del>keep</del> <ins>raise</ins> the three key ECB interest rates <del>unchanged</del> <ins>by 25 basis points</ins>. <del>Energy</del> <ins>The</ins> <del>prices</del> <ins>energy</ins> <del>have</del> <ins>shock</ins> <del>continued</del> <ins>that started in March has proved more persistent over recent months. This is expected</ins> to <del>rise</del> <ins>generate stronger inflationary pressures</ins>, <del>posing</del> <ins>especially</ins> <del>upside risks to</del> <ins>in</ins> the <ins>near term. While the impact on underlying </ins>inflation<del> outlook</del> and <del>downside</del> <ins>wages</ins> <del>risks</del> <ins>has</ins> <del>to</del> <ins>been</ins> <del>the</del> <ins>limited</ins> <del>growth</del> <ins>so</ins> <del>outlook. While</del> <ins>far,</ins> the full effects of the <del>energy </del>shock are still unfolding<ins>. Supported by the global AI buildout and government spending on infrastructure and defence</ins>, <del>underlying</del> <ins>the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term</ins> inflation <del>has remained broadly stable so far and wages do not show a material response at this stage. The increased magnitude and duration of the energy shock, as</del> <ins>expectations</ins> well <del>as the implications for indirect and second-round effects, are likely to drive up inflation and lower growth. Financing conditions have tightened since the Governing Council’s last meeting, which is likely to weigh on inflation and growth</del> <ins>anchored</ins>. The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term<ins>.</p><p>The new Eurosystem staff projections see headline inflation averaging 3.1% in 2026 and 2027, 2.3% in 2028 and 2.0% in 2029. For inflation excluding energy and food, staff expect 2.4% in 2026, 2.8% in 2027, 2.4% in 2028 and 2.3% in 2029. The inflation path has been revised up compared with the September projections, mainly reflecting persistently higher energy prices, which also gradually feed into higher core inflation. Staff project the economy to grow by 1.1% in 2026 and by 1.4% in 2027, 2028 and 2029 respectively.</p><p>The outlook remains highly uncertain, and today’s decision incorporates a comprehensive assessment of risks surrounding the paths of inflation and growth. The risks to the growth outlook are still to the downside, particularly in the near term. While the risks to the inflation outlook are still to the upside, they have become more balanced</ins>.</p><p>The Governing Council remains well positioned to navigate the current elevated uncertainty. It will follow a data-dependent and meeting-by-meeting approach to determining the appropriate monetary policy stance. In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission. The Governing Council is not pre-committing to a particular rate path.</p><p>The <ins>Governing Council decided to raise the three key ECB interest rates by 25 basis points. Accordingly, the </ins>interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will <del>remain</del> <ins>be</ins> <del>unchanged</del> <ins>increased</ins> <del>at</del> <ins>to</ins> 2.<del>50</del> <ins>75</ins>%,<del> 2.65% and</del> 2.90% <ins>and 3.15% </ins>respectively<ins>, with effect from 23 December 2026</ins>.</p><p>The APP and PEPP portfolios are declining at a measured and predictable pace, as the Eurosystem no longer reinvests the principal payments from maturing securities.</p><p>The Governing Council stands ready to adjust all of its instruments within its mandate to ensure that inflation stabilises at its 2% target in the medium term and to preserve the smooth functioning of monetary policy transmission. Moreover, the Transmission Protection Instrument is available to counter unwarranted, disorderly market dynamics that pose a serious threat to the transmission of monetary policy across all euro area countries, thus allowing the Governing Council to more effectively deliver on its price stability mandate.</p>",
+   "added_words": 264,
+   "removed_words": 90,
+   "similarity": 0.611
+  }
+ },
+ "projections": {
+  "type": "ecb_staff",
+  "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+  "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026",
+  "date": "2026-12",
+  "staff": "eurosystemstaff",
+  "columns": [
+   "Revisions vs September 2026"
+  ],
+  "rows": [
+   {
+    "variable": null,
+    "year": "2025",
+    "values": [
+     2026.0,
+     2027.0,
+     2028.0,
+     2029.0,
+     2026.0,
+     2027.0,
+     2028.0
+    ]
+   }
+  ]
+ },
+ "calendar": [
+  {
+   "date": "2027-02-04"
+  },
+  {
+   "date": "2027-03-18"
+  },
+  {
+   "date": "2027-04-29"
+  },
+  {
+   "date": "2027-06-10"
+  },
+  {
+   "date": "2027-07-22"
+  },
+  {
+   "date": "2027-09-09"
+  },
+  {
+   "date": "2027-12-16"
+  },
+  {
+   "date": "2028-02-03"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-12-07",
+   "type": "appointment",
+   "text": "European Parliament hearings for de Cos, Boone and Brunnermeier"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "meeting",
+   "text": "Monetary policy meeting with new Eurosystem staff projections"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "departure",
+   "text": "Isabel Schnabel leaves the Executive Board for the IMF"
+  },
+  {
+   "date": "2027-02-07",
+   "type": "departure",
+   "text": "Christine Lagarde steps down; Pablo Hernández de Cos takes over"
+  },
+  {
+   "date": "2027-05-31",
+   "type": "term",
+   "text": "Philip Lane's term ends; Brunnermeier expected as chief economist"
+  },
+  {
+   "date": "monthly",
+   "type": "rotation",
+   "text": "NCB voting rights rotate every month (published schedule)"
+  }
+ ],
+ "scale": "-2 = most dovish, +2 = most hawkish, relative to the current Governing Council (hikes in Jun and Sep 2026). The ECB does not publish individual votes: placements rest on public statements.",
+ "curated_asof": "2026-12-07",
+ "errors": {},
+ "sources": [
+  "https://www.ecb.europa.eu/ecb/decisions/govc/html/index.en.html",
+  "https://www.ecb.europa.eu/ecb/decisions/govc/html/votingrights.en.html",
+  "https://www.ecb.europa.eu/press/projections/html/index.en.html",
+  "https://www.ecb.europa.eu/rss/press.html"
+ ]
+}

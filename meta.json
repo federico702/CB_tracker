@@ -1,0 +1,110 @@
+{
+ "run_started": "2026-12-26T23:09:25Z",
+ "modules": {
+  "news": {
+   "ok": true,
+   "secs": 34.1,
+   "items": 539,
+   "clusters": 154,
+   "new": 0,
+   "sources": {
+    "fed_press": 15,
+    "fed_speeches": 15,
+    "fed_testimony": 15,
+    "ecb_press": 15,
+    "ecb_blog": 15,
+    "boe_news": 50,
+    "boe_speeches": 50,
+    "ft_cb": 25,
+    "ft_econ": 25,
+    "wsj_markets": 20,
+    "wsj_world": 20,
+    "wsj_econ": 20,
+    "mw_pulse": 30,
+    "mw_top": 10,
+    "cnbc_econ": 30,
+    "cnbc_fin": 30,
+    "investinglive": 25,
+    "guardian_econ": 20,
+    "bbc_business": 50,
+    "nyt_econ": 20,
+    "politico_eu": "error: 403 Client Error: Forbidden for url: https://www.politico.eu/section/economy/fee",
+    "euronews_biz": 50,
+    "centralbanking": 50,
+    "sky_business": 10,
+    "bing_fed_0": 12,
+    "bing_fed_1": 10,
+    "bing_fed_2": 10,
+    "bing_fed_3": 12,
+    "bing_ecb_4": 12,
+    "bing_ecb_5": 11,
+    "bing_ecb_6": 10,
+    "bing_ecb_7": 12,
+    "bing_boe_8": 11,
+    "bing_boe_9": 11,
+    "bing_boe_10": 12,
+    "bing_fed_11": 12,
+    "bing_ecb_12": 11,
+    "bing_boe_13": 11,
+    "bing_ecb_14": 12,
+    "bing_ecb_15": 12,
+    "bing_boe_16": 12,
+    "bing_boe_17": 11,
+    "bing_boe_18": 11,
+    "bing_boe_19": 11,
+    "bing_boe_20": 12,
+    "bing_boe_21": 11,
+    "bing_boe_22": 11
+   }
+  },
+  "fed": {
+   "ok": true,
+   "secs": 1.0,
+   "errors": {}
+  },
+  "ecb": {
+   "ok": true,
+   "secs": 1.1,
+   "errors": {}
+  },
+  "boe": {
+   "ok": true,
+   "secs": 0.2,
+   "errors": {}
+  },
+  "implied": {
+   "ok": true,
+   "skipped": "not due"
+  },
+  "alerts": {
+   "ok": true,
+   "secs": 0.0,
+   "sent": 0
+  }
+ },
+ "http": {
+  "requests": 52,
+  "by_host": {
+   "www.federalreserve.gov": 5,
+   "www.ecb.europa.eu": 4,
+   "www.bankofengland.co.uk": 3,
+   "www.ft.com": 2,
+   "feeds.a.dj.com": 3,
+   "feeds.content.dowjones.io": 2,
+   "search.cnbc.com": 2,
+   "investinglive.com": 1,
+   "www.theguardian.com": 1,
+   "feeds.bbci.co.uk": 1,
+   "rss.nytimes.com": 1,
+   "www.politico.eu": 1,
+   "www.euronews.com": 1,
+   "www.centralbanking.com": 1,
+   "feeds.skynews.com": 1,
+   "www.bing.com": 23
+  },
+  "failures": {
+   "www.politico.eu": 1
+  }
+ },
+ "run_finished": "2026-12-26T23:10:02Z"
+}

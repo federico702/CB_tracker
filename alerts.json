@@ -1,0 +1,104 @@
+{
+ "alerts": [
+  {
+   "bank": "ecb",
+   "type": "pricing",
+   "title": "ECB: 2027-02-04 meeting now prices +0bp (-28bp)",
+   "body": "Probability of a move: 1.0%. Previous alert level: +28bp.",
+   "url": "https://centralbank.watch/european-central-bank/",
+   "time": "2026-12-25T02:35:57Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "ecb",
+   "type": "pricing",
+   "title": "ECB: 2027-02-04 meeting now prices +28bp (+25bp)",
+   "body": "Probability of a move: 100.0%. Previous alert level: +3bp.",
+   "url": "https://centralbank.watch/european-central-bank/",
+   "time": "2026-12-24T02:34:00Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "boe",
+   "type": "pricing",
+   "title": "BOE: 2027-02-04 meeting now prices +21bp (-12bp)",
+   "body": "Probability of a move: 83.3%. Previous alert level: +33bp.",
+   "url": "https://centralbank.watch/bank-of-england/",
+   "time": "2026-12-18T02:21:04Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "ecb",
+   "type": "pricing",
+   "title": "ECB: 2027-02-04 meeting now prices +3bp (-25bp)",
+   "body": "Probability of a move: 19.2%. Previous alert level: +28bp.",
+   "url": "https://centralbank.watch/european-central-bank/",
+   "time": "2026-12-17T14:20:22Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "ecb",
+   "type": "decision",
+   "title": "ECB decision: hike +25bp",
+   "body": "No dissents.",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "time": "2026-12-17T13:20:09Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "boe",
+   "type": "decision",
+   "title": "BOE decision: hold +0bp, vote 5–4",
+   "body": "Dissents: Megan Greene (hawk), Clare Lombardelli (hawk), Catherine L Mann (hawk), Huw Pill (hawk)",
+   "url": null,
+   "time": "2026-12-17T12:20:46Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "fed",
+   "type": "pricing",
+   "title": "FED: 2027-01-27 meeting now prices +18bp (-25bp)",
+   "body": "Probability of a move: 70.3%. Previous alert level: +42bp.",
+   "url": "https://centralbank.watch/federal-reserve/",
+   "time": "2026-12-09T20:06:48Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  },
+  {
+   "bank": "fed",
+   "type": "decision",
+   "title": "FED decision: hike +25bp, vote 12–0",
+   "body": "No dissents.",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "time": "2026-12-09T19:06:42Z",
+   "delivered": {
+    "ntfy": false,
+    "email": false
+   }
+  }
+ ],
+ "channels": {
+  "ntfy": false,
+  "email": false
+ }
+}
